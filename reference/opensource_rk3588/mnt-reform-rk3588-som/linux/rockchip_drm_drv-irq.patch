@@ -1,0 +1,13 @@
+diff --git a/drivers/gpu/drm/rockchip/rockchip_drm_drv.c b/drivers/gpu/drm/rockchip/rockchip_drm_drv.c
+index a041aa30fc32..38523597be6f 100644
+--- a/drivers/gpu/drm/rockchip/rockchip_drm_drv.c
++++ b/drivers/gpu/drm/rockchip/rockchip_drm_drv.c
+@@ -1348,7 +1348,7 @@ static int rockchip_drm_bind(struct device *dev)
+ 	 * enable drm irq mode.
+ 	 * - with irq_enabled = true, we can use the vblank feature.
+ 	 */
+-	drm_dev->irq_enabled = true;
++	//drm_dev->irq_enabled = true;
+ 
+ 	/* init kms poll for handling hpd */
+ 	drm_kms_helper_poll_init(drm_dev);

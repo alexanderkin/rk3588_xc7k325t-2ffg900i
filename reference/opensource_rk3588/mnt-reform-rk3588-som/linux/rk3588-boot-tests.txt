@@ -1,0 +1,108 @@
+
+baud rate: 1500000
+
+cd /lib/modules
+insmod drm_exec.ko; insmod drm_gpuvm.ko; insmod panthor.ko
+
+weston --tty 1
+
+
+
+
+Load address: 0x600000
+scriptaddr=0x00500000
+
+
+load usb 0 0x500000 rk3588-evb1-v10.dtb
+load usb 0 0x600000 Image
+
+booti 0x600000 - 0x500000
+
+setenv bootargs "earlycon=uart8250,mmio32,0xfeb50000 console=ttyFIQ0 irqchip.gicv3_pseudo_nmi=0 root=PARTLABEL=rootfs rootfstype=ext4 ro rootwait"
+
+
+
+
+***
+
+setenv bootargs "earlycon=uart8250,mmio32,0xfeb50000 console=ttyS2 root=/dev/sda2 ro rootwait"
+
+
+setenv bootargs "earlycon=uart8250,mmio32,0xfeb50000 keep_bootcon clk_ignore_unused root=/dev/mmcblk0p6 ro rootwait init=/bin/sh"
+
+load usb 0 $fdt_addr_r rk3588-evb1-v10.dtb; load usb 0 $kernel_addr_c Image; booti $kernel_addr_c - $fdt_addr_r
+
+***
+
+[   11.020423] rockchip-drm display-subsystem: bound fdd90000.vop (ops vop2_component_ops)
+[   11.020423] rockchip-drm display-subsystem: bound fdd90000.vop (ops vop2_component_ops)
+[   11.032580] platform display-subsystem: deferred probe pending
+[   11.032580] platform display-subsystem: deferred probe pending
+[   11.033626] i2c 3-0022: deferred probe pending
+[   11.033626] i2c 3-0022: deferred probe pending
+[   11.034436] platform rockchip-cpufreq: deferred probe pending
+[   11.034436] platform rockchip-cpufreq: deferred probe pending
+
+
+
+[   10.979964] platform rockchip-cpufreq: deferred probe pending
+[   10.979964] platform rockchip-cpufreq: deferred probe pending
+[   10.980991] platform fe2c0000.mmc: deferred probe pending
+[   10.980991] platform fe2c0000.mmc: deferred probe pending
+[   10.981952] platform fec10000.adc: deferred probe pending
+[   10.981952] platform fec10000.adc: deferred probe pending
+[   10.982913] platform analog-sound: deferred probe pending
+[   10.982913] platform analog-sound: deferred probe pending
+[   10.983877] platform fe470000.i2s: deferred probe pending
+[   10.983877] platform fe470000.i2s: deferred probe pending
+[   10.984837] platform pcie20-avdd0v85-regulator: deferred probe pending
+[   10.984837] platform pcie20-avdd0v85-regulator: deferred probe pending
+[   10.985998] platform pcie20-avdd1v8-regulator: deferred probe pending
+[   10.985998] platform pcie20-avdd1v8-regulator: deferred probe pending
+[   10.987143] platform pcie30-avdd0v75-regulator: deferred probe pending
+[   10.987143] platform pcie30-avdd0v75-regulator: deferred probe pending
+[   10.988308] platform pcie30-avdd1v8-regulator: deferred probe pending
+[   10.988308] platform pcie30-avdd1v8-regulator: deferred probe pending
+[   10.989454] platform feb20000.spi: deferred probe pending
+
+load mmc 0:3 $fdt_addr_r rk3588-firefly-aio-3588q.dtb; load mmc 0:3 $kernel_addr_c Image-5.10.110-off; booti $kernel_addr_c - $fdt_addr_r
+
+=> ext4ls mmc 0:3
+
+
+fdt_addr_r=0x0a100000
+fileaddr=0x400000
+filesize=0x68
+gatewayip=192.168.1.1
+ipaddr=192.168.1.147
+kernel_addr_c=0x05480000
+kernel_addr_r=0x00400000
+
+ramdisk_addr_r=0x0a200000
+
+
+
+earlycon=uart8250,mmio32,0xfeb50000 console=ttyFIQ0 irqchip.gicv3_pseudo_nmi=0 root=PARTLABEL=rootfs rootfstype=ext4 ro rootwait overlayroot=device:dev=PARTLABEL=userdata,fstype=ext4,mkfs=1 coherent_pool=1m systemd.gpt_auto=0 cgroup_enable=memory swapaccount=1
+
+
+
+
+== DO RELOCATE == Kernel from 0x00400000 to 0x00600000
+
+
+Starting kernel ...
+
+I/TC: Secondary CPU 1 initializing
+I/TC: Secondary CPU 1 switching to normal world boot
+I/TC: Secondary CPU 2 initializing
+I/TC: Secondary CPU 2 switching to normal world boot
+I/TC: Secondary CPU 3 initializing
+I/TC: Secondary CPU 3 switching to normal world boot
+I/TC: Secondary CPU 4 initializing
+I/TC: Secondary CPU 4 switching to normal world boot
+I/TC: Secondary CPU 5 initializing
+I/TC: Secondary CPU 5 switching to normal world boot
+I/TC: Secondary CPU 6 initializing
+I/TC: Secondary CPU 6 switching to normal world boot
+I/TC: Secondary CPU 7 initializing
+I/TC: Secondary CPU 7 switching to normal world boot

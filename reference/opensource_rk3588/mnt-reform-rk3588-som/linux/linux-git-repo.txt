@@ -1,0 +1,4 @@
+https://gitlab.freedesktop.org/panfrost/linux
+
+branch: panthor-v3+rk3588-evb1
+

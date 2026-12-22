@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="808.46436"
+   height="150.67291"
+   viewBox="0 0 757.93533 141.25585"
+   id="svg2"
+   version="1.1"
+   inkscape:version="1.3 (0e150ed6c4, 2023-07-21)"
+   sodipodi:docname="mnt-rcore.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <defs
+     id="defs4">
+    <rect
+       x="358.39999"
+       y="2.7068932"
+       width="511.60001"
+       height="147.9651"
+       id="rect1" />
+  </defs>
+  <sodipodi:namedview
+     id="base"
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:pageopacity="0.0"
+     inkscape:pageshadow="2"
+     inkscape:zoom="1.979899"
+     inkscape:cx="384.36304"
+     inkscape:cy="24.243661"
+     inkscape:document-units="px"
+     inkscape:current-layer="layer1"
+     showgrid="true"
+     objecttolerance="20"
+     inkscape:object-nodes="true"
+     inkscape:window-width="2552"
+     inkscape:window-height="1372"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     fit-margin-top="0"
+     fit-margin-left="0"
+     fit-margin-right="0"
+     fit-margin-bottom="0"
+     inkscape:showpageshadow="2"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1">
+    <inkscape:grid
+       type="xygrid"
+       id="grid4136"
+       spacingx="64"
+       spacingy="64.000001"
+       empspacing="2"
+       originx="-112"
+       originy="-857.37211"
+       units="px"
+       visible="true" />
+  </sodipodi:namedview>
+  <metadata
+     id="metadata7">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(-112,-53.734375)">
+    <path
+       id="path4138"
+       style="color:#000000;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:medium;line-height:normal;font-family:sans-serif;text-indent:0;text-align:start;text-decoration:none;text-decoration-line:none;text-decoration-style:solid;text-decoration-color:#000000;letter-spacing:normal;word-spacing:normal;text-transform:none;writing-mode:lr-tb;direction:ltr;baseline-shift:baseline;text-anchor:start;white-space:normal;clip-rule:nonzero;display:inline;overflow:visible;visibility:visible;opacity:1;isolation:auto;mix-blend-mode:normal;color-interpolation:sRGB;color-interpolation-filters:linearRGB;solid-color:#000000;solid-opacity:1;fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:32;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;color-rendering:auto;image-rendering:auto;shape-rendering:auto;text-rendering:auto;enable-background:accumulate"
+       d="M 112 53.734375 L 112 156.36133 L 143.99951 156.36133 L 143.99951 130.99023 L 208.00036 194.99109 L 208.00036 130.99023 L 271.99939 194.99109 L 271.99939 130.99023 L 336.00024 194.99109 L 336.00024 108.36206 L 383.99951 108.36206 L 383.99951 76.360717 L 304.00073 76.360717 L 304.00073 117.73523 L 239.99988 53.734375 L 239.99988 117.73523 L 176.00085 53.734375 L 176.00085 117.73523 L 112 53.734375 z M 554.5714 76.59143 C 529.97545 76.59143 507.82535 92.650237 502.70312 123.66052 C 497.48858 155.77832 514.65522 173.6831 541.28161 173.6831 C 568.36946 173.6831 584.79814 154.30194 588.72057 138.24304 L 562.87707 138.24304 C 560.24674 146.1802 553.04805 151.3479 542.75744 151.3479 C 531.08243 151.3479 525.91444 143.22666 528.54479 126.61401 C 531.452 109.4476 540.86562 98.924804 554.38646 98.924804 C 563.75416 98.924804 567.81548 104.64689 567.12328 113.32239 L 592.78002 113.32239 C 594.57972 89.880087 579.25964 76.59143 554.5714 76.59143 z M 654.89305 76.59143 C 629.78949 76.59143 607.45559 93.019758 602.47179 123.84546 C 597.11884 155.96325 615.02302 173.6831 641.60326 173.6831 C 666.52224 173.6831 688.67303 157.62282 693.84142 126.79712 C 699.19439 94.49474 681.28872 76.59143 654.89305 76.59143 z M 422.50109 77.882324 L 406.81078 172.39038 L 432.46935 172.39038 L 437.68237 141.19653 L 446.54284 141.19653 L 457.94115 172.39038 L 485.81347 172.39038 L 472.4779 137.13525 C 483.32226 132.2899 490.89044 123.10639 493.01318 110.00085 C 496.3357 89.881085 484.33603 77.882324 463.29333 77.882324 L 422.50109 77.882324 z M 713.77611 77.882324 L 698.0858 172.39038 L 723.74437 172.39038 L 728.95738 141.19653 L 737.81786 141.19653 L 749.21617 172.39038 L 777.08849 172.39038 L 763.75292 137.13525 C 774.59728 132.2899 782.16548 123.10639 784.28819 110.00085 C 787.61074 89.881085 775.61286 77.882324 754.57018 77.882324 L 713.77611 77.882324 z M 801.8242 77.882324 L 786.1339 172.39038 L 854.06053 172.39038 L 857.56883 151.71777 L 815.29893 151.71777 L 817.88255 135.47265 L 856.82909 135.47265 L 860.33739 114.80005 L 821.38902 114.80005 L 823.97447 98.556762 L 866.42747 98.556762 L 869.93577 77.882324 L 801.8242 77.882324 z M 444.8363 98.371825 L 453.87988 98.371825 C 462.73995 98.371825 467.53892 101.87911 466.24682 110.00085 C 464.95473 118.12259 459.04821 121.26001 450.00353 121.26001 L 441.00573 121.26001 L 444.8363 98.371825 z M 736.11131 98.371825 L 745.15489 98.371825 C 754.01497 98.371825 758.81575 101.87911 757.52367 110.00085 C 756.23158 118.12259 750.32321 121.26001 741.27855 121.26001 L 732.28075 121.26001 L 736.11131 98.371825 z M 653.9702 98.924804 C 665.96822 98.924804 670.58394 107.60197 667.99974 123.84546 C 665.04638 141.38103 656.00082 151.3479 642.52611 151.3479 C 630.71267 151.3479 625.36011 143.22519 628.31347 126.79712 C 631.08224 109.26154 640.31091 98.924804 653.9702 98.924804 z " />
+  </g>
+</svg>
