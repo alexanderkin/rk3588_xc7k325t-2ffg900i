@@ -30,7 +30,9 @@
 
 ## 目录结构
 - `docs/` — 全套硬件设计规格书、评审报告与双主芯片全引脚锁定表（V2.0）
-- `hardware/` — **KiCad 10.0** 工程（`.kicad_pro` / `.kicad_dru` / `.kicad_sch` / 库表）、经 1:1 自动化校验的自研核心符号库（`libs/RK3588_XC7K325T_CoreBoard.kicad_sym`，含 1088 球 `RK3588`、900 球 `XC7K325T`、183 脚 `QSH-090` 等 94 个符号）、自定义封装库（`libs/RK3588_XC7K325T_CoreBoard.pretty/`，23 个校验封装）与 3D STEP 模型（`3dmodels/`）
+- `hardware/` — **KiCad 10.0** 完整硬件工程：
+  - **17 页模块化分层原理图**（1 页顶层总图 `RK3588_XC7K325T_CoreBoard.kicad_sch` + 16 页功能子图 `01~16_*.kicad_sch`，共 567 颗器件、1,205 条连通网络，已通过 **KiCad 10.0.8 CLI 全图 ERC `0 Error / 0 Warning`** 与全网表 `0` 单脚悬空网络审计）
+  - 工程与规则（`.kicad_pro` / `.kicad_dru` / 库表）、经 1:1 校验的自研符号库（`libs/RK3588_XC7K325T_CoreBoard.kicad_sym`，109 个符号）、自定义封装库（`libs/RK3588_XC7K325T_CoreBoard.pretty/`，23 个封装）与 3D STEP 模型（`3dmodels/`）
 - `fpga/` — Vivado 引脚合规性与 MIG/PCIe/GTX 硬校验工程（`rtl/`、`constrs/`、`scripts/`、`reports/`）
 - `reference/official/` — 芯片官方 Datasheet、Package Pinout 与 User Guide（已预置 `ug476`、`TPS53355`、`TPS51200`、`W25Q256JV`、`93LC56B` 等）
 - `.agents/skills/pcb-routing-qc/` — KiCad 10 PCB 走线与 DRC 自动化质检技能
