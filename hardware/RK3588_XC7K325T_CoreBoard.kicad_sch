@@ -1,0 +1,33 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "b5835dc4-adc8-576a-b148-7c046e160129")
+	(paper "A3")
+	(title_block
+		(title "RK3588 + XC7K325T-2FFG900I CoreBoard — Top Architecture")
+		(date "2026-12-22")
+		(rev "V2.0")
+		(company "RK3588 + XC7K325T Heterogeneous CoreBoard")
+		(comment 1 "KiCad 10 | 12L 2.0mm VIPPO (100x85mm) | RK3588 8GB LPDDR4X + XC7K325T 4GB DDR3L-1600")
+		(comment 2 "Vivado 2023.1 Verified: DDR3L MIG (2.0V VCCAUX_IO) + Hard PCIe Gen2 x4 (Quad 116) + 12x GTX (Q115/117/118)")
+		(comment 3 "4x Samtec QSH-090 (720-pin) | STM32G030 5-Stage Sequencer | 0-Conflict 9-Domain RK3588 Pinmux")
+	)
+	(lib_symbols)
+	(text "RK3588 + XC7K325T-2FFG900I CoreBoard V2.0 — Modular Hardware Engineering Project\nStage 1 PASSED: Vivado 2023.1 Hard Pinout Verify (0 Error / 0 Critical Warning, Quad 116 PCIe Gen2 x4).\nStage 2 READY: 1088-ball RK3588 & 900-ball XC7K325T Verified KiCad 10 Symbol & Footprint Libraries.\nStage 3 NEXT: Full Hierarchical Schematics (Power/MCU, RK806/RK860, RK3588, XC7K325T, Memories, Clocks, PHYs, 4x QSH-090)."
+		(exclude_from_sim no)
+		(at 35.56 45.72 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+			)
+			(justify left top)
+		)
+		(uuid "b12f7835-129f-559c-951c-a69128966116")
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+)

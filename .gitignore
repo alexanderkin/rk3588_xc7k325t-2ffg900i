@@ -25,6 +25,7 @@ fpga/build_verify/
 *.str
 *.dmp
 .Xil/
+.srcs/
 *.cache/
 *.hw/
 *.ip_user_files/

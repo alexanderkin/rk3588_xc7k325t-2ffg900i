@@ -3,7 +3,7 @@
 These rules apply to all schematic, layout, and routing work in this repository (`rk3588_xc7k325t-2ffg900i`).
 
 ## 1. Workflow & Stage Gates
-- **Hardware-First Discipline**: Follow V2.0 specs under `docs/` strictly; verify all FPGA pinouts (`XC7K325T-2FFG900I` DDR3L-1600 MIG + Hard PCIe Gen2 x4 Quad 115 + 12× GTX Quad 116~118) in Vivado (`fpga/`) with **0 Error / 0 Critical Warning** before locking schematics and PCB layout.
+- **Hardware-First Discipline**: Follow V2.0 specs under `docs/` strictly; verify all FPGA pinouts (`XC7K325T-2FFG900I` DDR3L-1600 MIG + Hard PCIe Gen2 x4 Quad 116 + 12× GTX Quad 115/117/118) in Vivado (`fpga/`) with **0 Error / 0 Critical Warning** before locking schematics and PCB layout.
 - **Schematic Protection**: Once schematic sheets under `hardware/` are finalized and manually refined, NEVER overwrite them with blind generator scripts.
 - **Bare-Routing Review Mode**: Do NOT add copper pours or export Gerber/BOM/production files until the user explicitly approves bare-routing quality and requests pours/tape-out.
 - **Mandatory Post-Edit Verification**: After EVERY modification to `hardware/RK3588_XC7K325T_CoreBoard.kicad_pcb`, invoke the `pcb-routing-qc` skill (`.agents/skills/pcb-routing-qc/SKILL.md`) and run `audit_pcb_qc.py --drc` to verify **0 KiCad 10 DRC violations** and **0 geometric/routing defects** before reporting or committing.
@@ -34,7 +34,7 @@ These rules apply to all schematic, layout, and routing work in this repository 
    - **Minimize 3-Way Junctions — Solid `45°` Triangular Gusset for Unavoidable T / 45°-Y Splits**: When a 3-way junction is unavoidable, route strictly orthogonal (`0°/90°` T-junction) or `45°` Y-fork and reinforce every inner `90°` corner with a **compact solid triangular gusset** (`d ≈ 1.45 × w <= 1.70 × w` at uniform track width `w`).
    - **Minimize Bends & Eliminate Short-Range Zigzags**: `0` redundant `180°` collinear splits.
 6. **High-Speed Differential-Pair & Length-Matching Discipline**:
-   - Route differential pairs tightly coupled with matching layer/via counts wherever possible; keep `12× 12.5Gbps GTX` on `L10` (backdrill-free) and `PCIe Gen2 x4` (Quad 115 ↔ RK3588) on `L3`.
+   - Route differential pairs tightly coupled with matching layer/via counts wherever possible; keep `12× 12.5Gbps GTX` (Quad 115/117/118) on `L10` (backdrill-free) and `PCIe Gen2 x4` (Quad 116 ↔ RK3588) on `L3`.
    - **Smooth Arcs Allowed for Serpentine Length Matching**: Serpentine meanders on high-speed nets may use smooth tangent-continuous native KiCad circular arcs (`PCB_ARC`) or `135°`-mitered octilinear meanders (`0` bare `90°` or acute corners).
    - Target intra-pair skew tolerances: GTX 12.5 Gbps / PCIe / HDMI / eDP / USB3 / LPDDR4X / DDR3L `<= 5 mil` (`0.127 mm`).
 7. **3D Mechanical & DRC Compliance**:

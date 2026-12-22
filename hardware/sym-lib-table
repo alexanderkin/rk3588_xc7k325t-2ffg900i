@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "RK3588_K7_Lib")(type "KiCad")(uri "${KIPRJMOD}/libs/RK3588_XC7K325T_CoreBoard.kicad_sym")(options "")(descr "RK3588 + XC7K325T-2FFG900I CoreBoard Self-Contained Verified Symbol Library"))
+)

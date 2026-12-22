@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "RK3588_K7_FP")(type "KiCad")(uri "${KIPRJMOD}/libs/RK3588_XC7K325T_CoreBoard.pretty")(options "")(descr "RK3588 + XC7K325T-2FFG900I CoreBoard Verified Footprints"))
+)

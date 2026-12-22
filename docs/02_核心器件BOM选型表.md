@@ -36,9 +36,9 @@
 
 | 位号 | 功能模块 | 数量 | V2.0 通用主料号（原厂） | 封装与尺寸 | 关键规格参数与替换理由 | 常见替代料 |
 | :--- | :--- | :---: | :--- | :--- | :--- | :--- |
-| `U17A~B` | **PCIe 100MHz 时钟树** | **2** | **Diodes `PI6C557-05BLE`** | TSSOP-20 | **替代冷门 `9FGV0641`！** RK3588 官方 EVB 标配 4 路 100MHz HCSL，**硬件设 SSC OFF**：<br>• `#1` 供 `PCIE30_PORT0/1 + FPGA Quad 115`（严格同源常开）<br>• `#2` 供外部 `PCIe 2.1 x1 + 5G/Wi-Fi`（支持独立 `OE` 门控） | 1× `PI6C557-05BLE` + 1× `PI6C557-03BLE` |
+| `U17A~B` | **PCIe 100MHz 时钟树** | **2** | **Diodes `PI6C557-05BLE`** | TSSOP-20 | **替代冷门 `9FGV0641`！** RK3588 官方 EVB 标配 4 路 100MHz HCSL，**硬件设 SSC OFF**：<br>• `#1` 供 `PCIE30_PORT0/1 + FPGA Quad 116 (L8/L7)`（严格同源常开）<br>• `#2` 供 `PCIE20_0/2` + 外部 `PCIe 2.1 x1` & `5G/Wi-Fi`（4 路同源 0-ppm） | 1× `PI6C557-05BLE` + 1× `PI6C557-03BLE` |
 | `XO1` | **FPGA 200MHz 系统晶振** | **1** | **通用 200.000MHz LVDS 差分有源晶振**（如 Epson `SG-210STF` / `TXC` / 扬兴 `YSO210PR`） | 3225 / 5032 (6-pad) | **从原 `Si5341` 解耦！** 上电即起振无需 I2C 配置，经 **`DIFF_SSTL135` 隔直+偏置电路** 供 FPGA DDR3L-1600 MIG，大幅降低 Bring-Up 风险 | 任意工业级 ±25ppm 200MHz 3.3V/2.5V LVDS 差分晶振 |
-| `U18` | **GTX 4 路可编程时钟** | 1 | **Skyworks `Si5340A-D-GM`** (或 **`Si5340B`**) | QFN-44<br>7×7mm | **替代巨贵冷门 10 路 `Si5341`！** 4 路 <100fs 超低抖动，专供 3 个外部 GTX Quad (`116/117/118`)，封装小一半、价格省一半、现货充足 | Skyworks `Si5338A/B` / TI `CDCE6214` / 固定 156.25MHz 差分晶振（若不需变频率） |
+| `U18` | **GTX 4 路可编程时钟** | 1 | **Skyworks `Si5340A-D-GM`** (或 **`Si5340B`**) | QFN-44<br>7×7mm | **替代巨贵冷门 10 路 `Si5341`！** 4 路 <100fs 超低抖动，专供 3 个外部 GTX Quad (`115/117/118`)，封装小一半、价格省一半、现货充足 | Skyworks `Si5338A/B` / TI `CDCE6214` / 固定 156.25MHz 差分晶振（若不需变频率） |
 | `U19` | **RTC 实时时钟** | 1 | **Haoyu `HYM8563S`** 或 **NXP `PCF8563T`** | SOP-8 | **替代偏贵 `RX8010SJ`！** RK3588 SDK 官方默认标配 RTC，内核自带驱动免修改，几毛钱一颗 | `DS3231SN`（若需极高免温漂精度） |
 | `U20` | 板卡信息 EEPROM | 1 | **Microchip `AT24C256C-SSHL-T`** | SOIC-8 | 256Kbit I2C EEPROM，全行业最通用，存储 SN / 版本 / 双网口 MAC | `BL24C256A` / ST `M24256` |
 | `U21` | 安全加密芯片（选贴） | 1 | **Microchip `ATECC608B-MAHDA-T`** | UDFN-8 / SOIC-8 | 硬件加密/防抄板，**设计为选贴（DNP）**，按项目需要贴片 | — |

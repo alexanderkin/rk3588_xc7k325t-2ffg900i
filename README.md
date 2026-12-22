@@ -7,15 +7,15 @@
 - **内存与存储**：
   - CPU 侧：**8 GB 64-bit LPDDR4X**（2×`MT53E1G32D2FW`，兼容升级 16 GB）+ **32 GB eMMC 5.1**（`MTFC32GAZAQHD`）
   - FPGA 侧：**4 GB 64-bit DDR3L-1600**（4×`MT41K512M16VRP`，占 HP Bank 32/33/34，独立 `2.0V VCCAUX_IO` + `240Ω` DCI）+ **32 MB 1.8V QSPI Flash**（`W25Q256JWEIQ` / `MT25QU256ABA`，MultiBoot 双镜像）
-- **片间互联（统一 1.8V）**：`RK3588 PCIE30X4` ↔ `XC7K325T Hard PCIe (Quad 115)` Gen2 x4 高速 DMA + 运行时 `SPI0`/`I2C`/GPIO/PPS + `FSPI` ↔ `2×TMUX1574` ↔ FPGA QSPI Flash 在线高速烧写与 `PROG_B/INIT_B/DONE/PERST#` 联动
+- **片间互联（统一 1.8V）**：`RK3588 PCIE30X4` ↔ `XC7K325T Hard PCIe (Quad 116)` Gen2 x4 高速 DMA + 运行时 `SPI1_M2`/`I2C3_M0`/8×GPIO/PPS + `FSPI_M2` ↔ `2×TMUX1574` ↔ FPGA QSPI Flash 在线高速烧写与 `PROG_B/INIT_B/DONE/PERST#` 联动
 - **双千兆 PHY 与双侧独立调试口**：
   - 双 `RTL8211FDI-CG`（分别接 RK3588 `GMAC0` 与 FPGA Bank 14 1.8V RGMII，MDI 出 BTB）
-  - CPU 侧：`FUSB302BMPX`（Type-C #1 USB3.0 Device/刷机）+ `CH343P`（Type-C #2 1.5Mbps 调试串口，原生 1.8V 内置防倒灌）
+  - CPU 侧：`FUSB302BMPX`（Type-C #1 USB3.0 Device/刷机）+ `CH343P`（Type-C #2 1.5Mbps 调试串口，`VIO=VCC_3V3_S3` 内置防倒灌）
   - FPGA 侧：`FT2232HQ` + `93LC56BT` + `SN74AVC8T245`（Type-C #3 Vivado 原生 JTAG + 串口，`Ioff` 断电零倒灌）
 - **通用化时钟、遥测与全套电源**：
   - `2× PI6C557-05BLE`（8 路 100MHz HCSL，SSC OFF）+ 独立 200MHz LVDS 晶振（`DIFF_SSTL135` 偏置入 Bank 33）+ `Si5340`（4 路 <100fs GTX 时钟）+ `HYM8563S`/`PCF8563T` + `INA226` + `LM75BD` + `AT24C256`
   - `STM32G030K6T6` + `TLV70433`/`ME6203A33` 常电 3.3V + `AO4407A` 高边 P-MOS 总开关 + `TPS53353` (20A) + `TPS56C215`/`MP8774H` (12A) + `RK806-1` + `3×RK860` + `7×MP2145`（全面物料归一）+ `SY8089A` (`2.0V VCCAUX_IO`) + `TPS51200` + `2×TPS7A8500` + `LP5907-1.8`
-- **4 × 180-pin 高速 BTB 扩展**：全量引出 HDMI0、eDP1、TYPEC0、USB3 Host、USB2×2、PCIe 2.1 x1、5G/Wi-Fi 复用口、CAN×2、UART×3、I2C×4、SPI×2、GPIO×20、双千兆 MDI、双独立调试 USB、**12 路 12.5G GTX (Quad 116~118)** 与 **300 个 FPGA HR IO**（`VADJ_1` 100 IO + `VADJ_2` 100 IO + Fixed 3.3V 100 IO）
+- **4 × 180-pin 高速 BTB 扩展**：全量引出 HDMI0、eDP1、TYPEC0、USB3 Host、USB2×2、PCIe 2.1 x1、5G/Wi-Fi 复用口、CAN×2、UART×3、I2C×4、SPI×2、GPIO×20、双千兆 MDI、双独立调试 USB、**12 路 12.5G GTX (Quad 115/117/118)** 与 **300 个 FPGA HR IO**（`VADJ_1` 100 IO + `VADJ_2` 100 IO + Fixed 3.3V 100 IO）
 - **EDA 与 PCB**：**KiCad 10** + **12 层沉金盘中孔（VIPPO / 1 阶 HDI）**，成品厚 `2.0mm`
 
 ## 文档目录导航
@@ -25,10 +25,12 @@
 - [docs/03_电源树与开关机时序设计.md](docs/03_电源树与开关机时序设计.md) — 45W 功耗预算、`STM32G030` 闭环开关机与 5 级严格正/逆序上下电设计
 - [docs/04_4x180Pin_BTB引脚规划表.md](docs/04_4x180Pin_BTB引脚规划表.md) — `J1~J4` 720-pin 逐脚定义与底板开发必读清单
 - [docs/05_12层PCB叠层与Layout约束指南.md](docs/05_12层PCB叠层与Layout约束指南.md) — 12 层对称叠层、阻抗等长、布局草图、台阶散热与 11 步 Bring-Up 清单
+- [docs/06_XC7K325T_FFG900全900球锁定引脚表.md](docs/06_XC7K325T_FFG900全900球锁定引脚表.md) — **Vivado 2023.1 硬校验通过（0 Error / 0 Critical Warning）**的 XC7K325T 全 900 球锁定引脚表（4GB DDR3L-1600 MIG + Hard PCIe Quad 116 + 12×GTX + Bank 14 + 300 路 BTB IO）
+- [docs/07_RK3588_1088球引脚与IO域锁定表.md](docs/07_RK3588_1088球引脚与IO域锁定表.md) — **官方 Datasheet V2.2 全 1088 球零冲突校验通过**的 RK3588 引脚、9 大 IO 电源域电平与 Pinmux 锁定表（附机读真值表 `hardware/RK3588_locked_pinout.csv`）
 
 ## 目录结构
-- `docs/` — 全套硬件设计规格书与评审文档（V2.0）
-- `hardware/` — KiCad 10 原理图、PCB、自定义封装库（`libs/RK3588_XC7K325T_CoreBoard.pretty/`）与 3D STEP 模型（`3dmodels/`）
+- `docs/` — 全套硬件设计规格书、评审报告与双主芯片全引脚锁定表（V2.0）
+- `hardware/` — **KiCad 10.0** 工程（`.kicad_pro` / `.kicad_dru` / `.kicad_sch` / 库表）、经 1:1 自动化校验的自研核心符号库（`libs/RK3588_XC7K325T_CoreBoard.kicad_sym`，含 1088 球 `RK3588`、900 球 `XC7K325T`、183 脚 `QSH-090` 等 94 个符号）、自定义封装库（`libs/RK3588_XC7K325T_CoreBoard.pretty/`，23 个校验封装）与 3D STEP 模型（`3dmodels/`）
 - `fpga/` — Vivado 引脚合规性与 MIG/PCIe/GTX 硬校验工程（`rtl/`、`constrs/`、`scripts/`、`reports/`）
 - `reference/official/` — 芯片官方 Datasheet、Package Pinout 与 User Guide（已预置 `ug476`、`TPS53355`、`TPS51200`、`W25Q256JV`、`93LC56B` 等）
 - `.agents/skills/pcb-routing-qc/` — KiCad 10 PCB 走线与 DRC 自动化质检技能

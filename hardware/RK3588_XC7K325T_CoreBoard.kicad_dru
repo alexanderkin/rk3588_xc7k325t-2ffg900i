@@ -1,0 +1,67 @@
+(version 1)
+
+# ==============================================================================
+# RK3588 + XC7K325T-2FFG900I CoreBoard — 12-Layer 2.0mm ENIG + VIPPO DRC Rules
+# Stackup: 100mm x 85mm | 12L Mid-Loss Material (TU-872SLK / S1000-2M / M4)
+# Standards: Xilinx UG483 / UG586 / UG476 + Rockchip RK3588 HDG + IPC-2221
+# ==============================================================================
+
+# 1. Board Edge Pullback (20H Rule for Power Planes, EMI & Milling Safety)
+(rule "Edge_Pullback_Tracks_And_GND"
+    (constraint edge_clearance (min 0.30mm))
+    (condition "A.Type == 'Track' || (A.Type == 'Zone' && A.NetName == 'GND')")
+)
+
+(rule "Edge_Pullback_Power_Planes_20H"
+    (constraint edge_clearance (min 0.50mm))
+    (condition "A.Type == 'Zone' && A.NetName != 'GND'")
+)
+
+# 2. Power Plane Split Clearance (>= 0.40mm between distinct power islands)
+(rule "Power_Plane_Split_Clearance"
+    (constraint clearance (min 0.40mm))
+    (condition "A.Type == 'Zone' && B.Type == 'Zone' && A.NetClass != 'GND' && B.NetClass != 'GND'")
+)
+
+# 3. 12V Input Rail Isolation from Low-Voltage Signals/Planes
+(rule "Power_12V_To_Signal_Clearance"
+    (constraint clearance (min 0.25mm))
+    (condition "(A.NetName == 'VIN_12V' || A.NetName == '12V_MAIN') && B.Type == 'Track' && B.NetClass != 'PWR_12V'")
+)
+
+# 4. GTX 12.5Gbps Inter-Pair Crosstalk Isolation (>= 0.35mm on L10 backdrill-free)
+(rule "GTX_12G5_InterPair_Spacing"
+    (constraint clearance (min 0.35mm))
+    (condition "A.NetClass == 'GTX_100R' && B.NetClass == 'GTX_100R' && A.Type == 'Track' && B.Type == 'Track' && !A.isCoupledDiffPair(B)")
+)
+
+# 5. PCIe Gen2/Gen3 85R & High-Speed 100R/90R Inter-Pair Spacing (>= 0.25mm)
+(rule "PCIE_HS_InterPair_Spacing"
+    (constraint clearance (min 0.25mm))
+    (condition "(A.NetClass == 'PCIE_85R' || A.NetClass == 'DIFF_100R' || A.NetClass == 'USB_90R') && (B.NetClass == 'PCIE_85R' || B.NetClass == 'DIFF_100R' || B.NetClass == 'USB_90R') && A.Type == 'Track' && B.Type == 'Track' && !A.isCoupledDiffPair(B)")
+)
+
+# 6. DDR3L-1600 & LPDDR4X-4266 Anti-Crosstalk Spacing (>= 0.15mm outside BGA)
+(rule "DDR_Track_Spacing"
+    (constraint clearance (min 0.15mm))
+    (condition "(A.NetClass == 'DDR3L_SE_50R' || A.NetClass == 'DDR3L_DIFF_100R' || A.NetClass == 'LPDDR4X_SE_40R' || A.NetClass == 'LPDDR4X_DIFF_80R') && (B.NetClass == 'DDR3L_SE_50R' || B.NetClass == 'DDR3L_DIFF_100R' || B.NetClass == 'LPDDR4X_SE_40R' || B.NetClass == 'LPDDR4X_DIFF_80R') && A.Type == 'Track' && B.Type == 'Track' && !A.isCoupledDiffPair(B)")
+)
+
+# 7. Fine-Pitch BGA / QFN / BTB Local Pad Neckdown Exemption (0.65mm RK3588 / 0.50mm QSH-090)
+(rule "FinePitch_Pad_Clearance"
+    (constraint clearance (min 0.085mm))
+    (condition "A.Type == 'Pad' || B.Type == 'Pad'")
+)
+
+# 8. Silkscreen-to-Pad Clearance
+(rule "Silk_To_Pad_Clearance"
+    (constraint silk_clearance (min 0.15mm))
+    (condition "A.Type == 'Pad' || B.Type == 'Pad'")
+)
+
+# 9. Annular Ring & VIPPO Via Minimums (Strict >= 0.20 / 0.40 mm)
+(rule "VIPPO_Via_Minimum"
+    (constraint via_diameter (min 0.40mm))
+    (constraint hole_size (min 0.20mm))
+    (constraint annular_width (min 0.10mm))
+)
