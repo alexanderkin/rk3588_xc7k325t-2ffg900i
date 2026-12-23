@@ -22,4 +22,9 @@
 	(pad "7" smd roundrect (at 4.0000 -0.6350) (size 0.9000 0.5000) (layers "F.Cu" "F.Mask" "F.Paste") (roundrect_rratio 0.25) (uuid "3ea4f7fd-38da-5747-a8d9-3798972cd0fa"))
 	(pad "8" smd roundrect (at 4.0000 -1.9050) (size 0.9000 0.5000) (layers "F.Cu" "F.Mask" "F.Paste") (roundrect_rratio 0.25) (uuid "7743501e-339f-52f7-9093-72e0de85021c"))
 	(pad "9" smd rect (at 0.0000 0.0000) (size 3.4000 4.3000) (layers "F.Cu" "F.Mask" "F.Paste") (uuid "da392de2-d57e-5893-8c29-22845459b92d"))
+	(model "${KIPRJMOD}/3dmodels/WSON-8_8x6mm.step"
+		(offset (xyz 0 0 0))
+		(scale (xyz 1 1 1))
+		(rotate (xyz 0 0 0))
+	)
 )

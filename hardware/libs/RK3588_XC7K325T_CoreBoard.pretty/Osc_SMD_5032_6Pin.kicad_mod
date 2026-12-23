@@ -99,4 +99,9 @@
 		(uuid "5da0dc32-22c5-471f-985a-88e7dd04bd67")
 	)
 	(embedded_fonts no)
+	(model "${KIPRJMOD}/3dmodels/Osc_SMD_5032_6Pin.step"
+		(offset (xyz 0 0 0))
+		(scale (xyz 1 1 1))
+		(rotate (xyz 0 0 0))
+	)
 )

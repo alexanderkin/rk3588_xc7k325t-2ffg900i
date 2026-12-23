@@ -273,4 +273,9 @@
 		(uuid "3886b23f-4565-4a93-a721-d4eece1b3830")
 	)
 	(embedded_fonts no)
+	(model "${KIPRJMOD}/3dmodels/TI_DQP_LSON-22_5x6mm.step"
+		(offset (xyz 0 0 0))
+		(scale (xyz 1 1 1))
+		(rotate (xyz 0 0 0))
+	)
 )

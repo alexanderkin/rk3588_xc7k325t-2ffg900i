@@ -1002,4 +1002,9 @@
 		(uuid "7488b5cf-c6dd-4808-8df6-f97d7afefbfc")
 	)
 	(embedded_fonts no)
+	(model "${KIPRJMOD}/3dmodels/FBGA-153_eMMC_11.5x13mm.step"
+		(offset (xyz 0 0 0))
+		(scale (xyz 1 1 1))
+		(rotate (xyz 0 0 0))
+	)
 )

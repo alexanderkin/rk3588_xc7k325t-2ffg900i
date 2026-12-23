@@ -213,4 +213,9 @@
 	(pad "AB5" smd circle (at -1.2000 6.8250) (size 0.3400 0.3400) (layers "F.Cu" "F.Mask" "F.Paste") (uuid "3ef0d328-916d-5981-8755-f6cd434baa6a"))
 	(pad "AB8" smd circle (at 1.2000 6.8250) (size 0.3400 0.3400) (layers "F.Cu" "F.Mask" "F.Paste") (uuid "2456c0d3-0d54-5b18-9aa0-0721ed276b23"))
 	(pad "AB10" smd circle (at 2.8000 6.8250) (size 0.3400 0.3400) (layers "F.Cu" "F.Mask" "F.Paste") (uuid "927c1ea6-f37d-519f-a19e-f8e811ef763d"))
+	(model "${KIPRJMOD}/3dmodels/Micron_WFBGA200_LPDDR4X_10x14.5mm.step"
+		(offset (xyz 0 0 0))
+		(scale (xyz 1 1 1))
+		(rotate (xyz 0 0 0))
+	)
 )

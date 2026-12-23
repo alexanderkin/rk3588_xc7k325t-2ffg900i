@@ -660,4 +660,9 @@
 		(uuid "c0632cc7-b6f5-4925-9b10-ad5127e8281e")
 	)
 	(embedded_fonts no)
+	(model "${KIPRJMOD}/3dmodels/FBGA-96_DDR3L_9x13mm.step"
+		(offset (xyz 0 0 0))
+		(scale (xyz 1 1 1))
+		(rotate (xyz 0 0 0))
+	)
 )

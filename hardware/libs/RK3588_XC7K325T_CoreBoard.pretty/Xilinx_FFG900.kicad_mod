@@ -5484,4 +5484,9 @@
 		(uuid "4032b9b4-2ba7-4a46-a9b7-15c24f2b3833")
 	)
 	(embedded_fonts no)
+	(model "${KIPRJMOD}/3dmodels/Xilinx_FFG900_31x31mm.step"
+		(offset (xyz 0 0 0))
+		(scale (xyz 1 1 1))
+		(rotate (xyz 0 0 0))
+	)
 )

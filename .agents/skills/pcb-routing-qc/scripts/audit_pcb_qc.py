@@ -1,6 +1,6 @@
 """
 Unified PCB Routing & Geometry Quality Control (QC) Audit Script
-for XC7Z045_CoreBoard.kicad_pcb (KiCad 10).
+for RK3588_XC7K325T_CoreBoard.kicad_pcb (KiCad 10).
 
 Checks all 7 zero-tolerance hard engineering gates + 3 signal-integrity / DFM audit reports in one pass:
   1. Via spacing (same-net <0.40 / <0.50mm, diff-net drill wall <0.25mm) & dead/orphan vias
@@ -26,10 +26,10 @@ from collections import defaultdict
 
 import pcbnew
 
-DEFAULT_PCB = r"C:\Users\lt\Desktop\xc7z045-core\hardware\XC7Z045_CoreBoard.kicad_pcb"
+DEFAULT_PCB = r"C:\Users\lt\Desktop\rk3588_xc7k325t-2ffg900i\hardware\RK3588_XC7K325T_CoreBoard.kicad_pcb"
 KICAD_CLI = r"D:\Program Files\KiCad\10.0\bin\kicad-cli.exe"
 KICAD_3D_DIR = r"D:\Program Files\KiCad\10.0\share\kicad\3dmodels"
-ALLOWED_TIERED_NETS = {"GND", "VBUS_SYS", "+1.0V_INT"}
+ALLOWED_TIERED_NETS = {"GND", "VIN_12V", "12V_MAIN", "SYS_5V", "FPGA_VCCINT"}
 
 
 def to_mm(v):
@@ -189,10 +189,17 @@ def run_audit(pcb_path, run_drc=False):
 
     # Dead/orphan via check (0-layer floating vias or <=1-layer signal vias)
     plane_nets = {
-        "GND", "+1.0V_INT", "+1.35V_DDR", "+1.8V_AUX", "+2.0V_AUXIO", "+3.3V_SYS",
-        "+3.3V_STBY", "3V3_USB", "VBUS_SYS", "V_BB_12V", "V_USBC_IN", "VCCPINT",
-        "VCCBRAM", "VCCADC", "MGTAVCC", "MGTAVTT", "MGTVCCAUX", "VADJ_12", "VADJ_13",
-        "PL_DDRVTT", "PS_DDRVTT", "PHY_VDDL", "PHY_AVDD33", "PHY_DVDD12",
+        "GND", "VIN_12V", "12V_MAIN", "SYS_5V", "FPGA_VCCINT", "FPGA_1V8",
+        "FPGA_VCCAUX_IO", "FPGA_DDR3L_1V35", "FPGA_VCCO_3V3", "FPGA_VADJ_1",
+        "FPGA_VADJ_2", "MGTAVCC", "MGTAVTT", "MGTVCCAUX", "MGT_PRE_1V35",
+        "MGT_PRE_1V55", "DDR3_VTT", "DDR3_VREF", "VDD_CPU_BIG0_S0",
+        "VDD_CPU_BIG1_S0", "VDD_CPU_LIT_S0", "VDD_NPU_S0", "VDD_GPU_S0",
+        "VDD_LOGIC_S0", "VDD_DDR_S0", "VDDQ_DDR_S0", "VDD2_DDR_S3",
+        "VDD_VDENC_S0", "VCC_3V3_S3", "VCC_3V3_S0", "VCC_1V8_S3", "VCC_1V8_S0",
+        "VCC_1V1_NLDO_S3", "VCC_3V3_SB", "VCC1V8_PMU_DDR_S3", "VCC_0V75_S3",
+        "VCC_0V85_S0", "VCC_2V0_PLDO_S3", "VCCA_1V8_S0", "VCCA_3V3_S0",
+        "VCC_0V6_DDR_S3", "VDD_0V75_S0", "AVDD_0V75_S0", "AVDD_1V8_S0",
+        "RTC_VDD", "FTDI_3V3", "FTDI_VCORE", "PHY1_DVDD10", "PHY2_DVDD10",
     }
     tr_by_net_v = defaultdict(list)
     for tr in tracks:
@@ -614,7 +621,7 @@ def run_audit(pcb_path, run_drc=False):
         ref = fp.GetReference()
         models = list(fp.Models())
         if not models:
-            if not (ref.startswith("MH") or ref.startswith("TP")):
+            if not (ref.startswith("MH") or ref.startswith("TP") or (ref.startswith("H") and ref[1:].isdigit())):
                 missing_3d.append(ref)
         else:
             for m in models:
@@ -673,13 +680,13 @@ def run_audit(pcb_path, run_drc=False):
         if len(plist) < 2:
             continue
         sig_total += 1
-        if nn.startswith("GTX1"):
+        if nn.startswith(("J3_GTX", "GTX", "PCIE", "RK_PCIE", "FPGA_PCIE")):
             cat = "GTX"
-        elif "DDR3_" in nn or "PL_SYS_CLK" in nn:
+        elif "DDR3_" in nn or "DDR_CH" in nn:
             cat = "DDR3"
-        elif "ETH_" in nn or "PHY_" in nn or "USB_" in nn or "USB0_" in nn:
+        elif "MDI" in nn or "ETH" in nn or "PHY" in nn or "USB" in nn or "HDMI" in nn or "EDP" in nn or "TC0_" in nn:
             cat = "ETH/USB"
-        elif nn.startswith(("B10_", "B11_", "B12_", "B13_", "B34_", "B35_")):
+        elif nn.startswith(("B12_", "B13_", "B15_", "B16_", "B17_", "B18_", "J1_", "J2_", "J3_", "J4_")):
             cat = "BTB_IO"
         else:
             cat = "OTHER"
@@ -739,7 +746,7 @@ def run_audit(pcb_path, run_drc=False):
     # ------------------------------------------------------------------
     # 9. PLAN A NON-BGA VIPPO (VIA-IN-PAD) AUDIT
     # ------------------------------------------------------------------
-    bga_refs = {"U1", "U701", "U702", "U801", "U802", "U502"}
+    bga_refs = {"U1", "U2", "U3", "U4", "U5", "U6", "U7", "U8", "U9", "U30", "U31", "U32"}
     smd_pads = []
     for fp in footprints:
         ref = fp.GetReference()
@@ -811,13 +818,13 @@ def run_audit(pcb_path, run_drc=False):
             continue
         seen_p.add(nn)
         seen_p.add(pn)
-        if nn.startswith("GTX1"):
+        if nn.startswith(("J3_GTX", "GTX", "PCIE", "RK_PCIE", "FPGA_PCIE")):
             gtx_p.append((nn, pn))
-        elif "DDR3_CLK" in nn or "DDR3_DQS" in nn or "PL_SYS_CLK" in nn:
+        elif "DDR3_CK" in nn or "DDR3_DQS" in nn or "DDR_CH" in nn or "DDR3_SYS_CLK" in nn:
             ddr_p.append((nn, pn))
-        elif "PHY_MDI" in nn or "USB_DBG_D" in nn or "PD_D" in nn:
+        elif "MDI" in nn or "USB" in nn or "HDMI" in nn or "EDP" in nn or "TC0_" in nn:
             ethusb_p.append((nn, pn))
-        elif nn.startswith(("B10_L", "B11_L", "B12_L", "B13_L", "B34_L", "B35_L")):
+        elif nn.startswith(("B12_L", "B13_L", "B15_L", "B16_L", "B17_L", "B18_L")):
             btb_p.append((nn, pn))
 
     g_ok, g_t, g_mx = _pair_stats(gtx_p, 0.15)
@@ -925,7 +932,7 @@ def run_audit(pcb_path, run_drc=False):
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Run XC7Z045 CoreBoard PCB QC audit.")
+    parser = argparse.ArgumentParser(description="Run RK3588 + XC7K325T CoreBoard PCB QC audit.")
     parser.add_argument("--pcb", default=DEFAULT_PCB, help="Path to .kicad_pcb file")
     parser.add_argument("--drc", action="store_true", help="Also run KiCad 10 CLI DRC check")
     args = parser.parse_args()

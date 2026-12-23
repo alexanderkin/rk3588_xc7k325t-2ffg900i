@@ -112,4 +112,9 @@
 		(uuid "748439d4-def8-4931-a5d7-91392caf1232")
 	)
 	(embedded_fonts no)
+	(model "${KIPRJMOD}/3dmodels/Murata_DLW21HN_2012.step"
+		(offset (xyz 0 0 0))
+		(scale (xyz 1 1 1))
+		(rotate (xyz 0 0 0))
+	)
 )

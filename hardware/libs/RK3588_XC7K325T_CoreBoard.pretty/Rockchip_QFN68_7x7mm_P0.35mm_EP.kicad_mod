@@ -82,4 +82,9 @@
 	(pad "67" smd roundrect (at -2.4500 -3.4000) (size 0.1800 0.7000) (layers "F.Cu" "F.Mask" "F.Paste") (roundrect_rratio 0.25) (uuid "97edacec-952b-5899-97cd-e7e1b55cec63"))
 	(pad "68" smd roundrect (at -2.8000 -3.4000) (size 0.1800 0.7000) (layers "F.Cu" "F.Mask" "F.Paste") (roundrect_rratio 0.25) (uuid "0e941cae-f92e-5595-ae67-c74b2ee4e7b5"))
 	(pad "69" smd rect (at 0.0000 0.0000) (size 5.4500 5.4500) (layers "F.Cu" "F.Mask" "F.Paste") (uuid "12e99860-ccad-505a-97d1-4d01430a423d"))
+	(model "${KIPRJMOD}/3dmodels/Rockchip_QFN68_7x7mm.step"
+		(offset (xyz 0 0 0))
+		(scale (xyz 1 1 1))
+		(rotate (xyz 0 0 0))
+	)
 )

@@ -78,4 +78,9 @@
 	(pad "63" smd roundrect (at -3.2500 -4.4000) (size 0.2500 0.7500) (layers "F.Cu" "F.Mask" "F.Paste") (roundrect_rratio 0.25) (uuid "c7d5f224-0bf7-5b7f-8051-fa21eeeacb56"))
 	(pad "64" smd roundrect (at -3.7500 -4.4000) (size 0.2500 0.7500) (layers "F.Cu" "F.Mask" "F.Paste") (roundrect_rratio 0.25) (uuid "ee37c879-866b-5905-a0fe-98b34e83b932"))
 	(pad "65" smd rect (at 0.0000 0.0000) (size 7.1500 7.1500) (layers "F.Cu" "F.Mask" "F.Paste") (uuid "7ec4fb46-8921-5b8b-bce2-e6686a3311a7"))
+	(model "${KIPRJMOD}/3dmodels/FTDI_QFN64_9x9mm.step"
+		(offset (xyz 0 0 0))
+		(scale (xyz 1 1 1))
+		(rotate (xyz 0 0 0))
+	)
 )

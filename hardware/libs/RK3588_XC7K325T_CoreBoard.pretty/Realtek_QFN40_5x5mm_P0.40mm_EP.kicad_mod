@@ -54,4 +54,9 @@
 	(pad "39" smd roundrect (at -1.4000 -2.4000) (size 0.2200 0.6500) (layers "F.Cu" "F.Mask" "F.Paste") (roundrect_rratio 0.25) (uuid "129a8fe4-2be6-576e-8f4b-fa041621321b"))
 	(pad "40" smd roundrect (at -1.8000 -2.4000) (size 0.2200 0.6500) (layers "F.Cu" "F.Mask" "F.Paste") (roundrect_rratio 0.25) (uuid "8d3195c2-9ba7-5e27-a0a0-ee74cc43ecc2"))
 	(pad "41" smd rect (at 0.0000 0.0000) (size 3.4000 3.4000) (layers "F.Cu" "F.Mask" "F.Paste") (uuid "d67d09b5-7e56-5310-8df2-2d948d9d2809"))
+	(model "${KIPRJMOD}/3dmodels/Realtek_QFN40_5x5mm.step"
+		(offset (xyz 0 0 0))
+		(scale (xyz 1 1 1))
+		(rotate (xyz 0 0 0))
+	)
 )

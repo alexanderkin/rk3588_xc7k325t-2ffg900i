@@ -2,21 +2,21 @@
 name: pcb-routing-qc
 description: >-
   Run comprehensive KiCad 10 PCB routing, geometry, angle, track-width, via,
-  pad-center, 3D STEP, and DRC quality checks for XC7Z045_CoreBoard.kicad_pcb.
+  pad-center, 3D STEP, and DRC quality checks for RK3588_XC7K325T_CoreBoard.kicad_pcb.
   Use this skill after EVERY PCB routing, placement, or cleanup modification
   before reporting results or committing to Git.
 ---
 
 # PCB Routing & Geometry Quality Control (QC)
 
-This skill enforces all hardware routing standards defined in [AGENTS.md](../../../AGENTS.md) on `hardware/XC7Z045_CoreBoard.kicad_pcb`.
+This skill enforces all hardware routing standards defined in [AGENTS.md](../../../AGENTS.md) on `hardware/RK3588_XC7K325T_CoreBoard.kicad_pcb`.
 
 ## Mandatory QC Procedure
 
 After making any modification to the PCB, run the unified audit script with KiCad 10's bundled Python and `--drc`:
 
 ```powershell
-& 'D:\Program Files\KiCad\10.0\bin\python.exe' 'C:\Users\lt\Desktop\xc7z045-core\.agents\skills\pcb-routing-qc\scripts\audit_pcb_qc.py' --drc
+& 'D:\Program Files\KiCad\10.0\bin\python.exe' 'C:\Users\lt\Desktop\rk3588_xc7k325t-2ffg900i\.agents\skills\pcb-routing-qc\scripts\audit_pcb_qc.py' --drc
 ```
 
 *(Run with `BypassSandbox: true` because KiCad 10 binaries reside in `D:\Program Files\KiCad\10.0\bin\`.)*

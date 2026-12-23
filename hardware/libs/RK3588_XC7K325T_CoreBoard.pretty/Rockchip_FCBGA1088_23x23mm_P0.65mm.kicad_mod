@@ -1101,4 +1101,9 @@
 	(pad "AP32" smd circle (at 9.4250 10.7250) (size 0.3500 0.3500) (layers "F.Cu" "F.Mask" "F.Paste") (uuid "5949fd2d-a7eb-5074-b932-108c98d0139d"))
 	(pad "AP33" smd circle (at 10.0750 10.7250) (size 0.3500 0.3500) (layers "F.Cu" "F.Mask" "F.Paste") (uuid "98e74548-05c9-5ab7-ad36-9ae3f27d42c8"))
 	(pad "AP34" smd circle (at 10.7250 10.7250) (size 0.3500 0.3500) (layers "F.Cu" "F.Mask" "F.Paste") (uuid "fcd87a59-15e1-5dd7-9cf3-e95a0ee3f02f"))
+	(model "${KIPRJMOD}/3dmodels/Rockchip_RK3588_FCBGA1088_23x23mm.step"
+		(offset (xyz 0 0 0))
+		(scale (xyz 1 1 1))
+		(rotate (xyz 0 0 0))
+	)
 )

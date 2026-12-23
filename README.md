@@ -32,7 +32,8 @@
 - `docs/` — 全套硬件设计规格书、评审报告与双主芯片全引脚锁定表（V2.0）
 - `hardware/` — **KiCad 10.0** 完整硬件工程：
   - **17 页模块化分层原理图**（1 页顶层总图 `RK3588_XC7K325T_CoreBoard.kicad_sch` + 16 页功能子图 `01~16_*.kicad_sch`，共 567 颗器件、1,205 条连通网络，已通过 **KiCad 10.0.8 CLI 全图 ERC `0 Error / 0 Warning`** 与全网表 `0` 单脚悬空网络审计）
-  - 工程与规则（`.kicad_pro` / `.kicad_dru` / 库表）、经 1:1 校验的自研符号库（`libs/RK3588_XC7K325T_CoreBoard.kicad_sym`，109 个符号）、自定义封装库（`libs/RK3588_XC7K325T_CoreBoard.pretty/`，23 个封装）与 3D STEP 模型（`3dmodels/`）
+  - **12 层 `100×85mm` `2.0mm` ENIG+VIPPO PCB 布局与 3D 装配**（`RK3588_XC7K325T_CoreBoard.kicad_pcb`，571 颗封装 = 567 BOM + 4×M3 安装孔，5,063/5,063 焊盘 100% 网络绑定，**100% 3D STEP 模型覆盖（0 缺失/0 断链）**，背面除 BTB 外 0 颗 >1.5mm 限高违规，已通过 **KiCad 10.0.8 CLI DRC `0 Violations`** 与 `pcb-routing-qc` 全部门禁校验；当前待进入阶段 5 裸线布线评审）
+  - 工程与规则（`.kicad_pro` / `.kicad_dru` / 库表）、经 1:1 校验的自研符号库（`libs/RK3588_XC7K325T_CoreBoard.kicad_sym`，109 个符号）、自定义封装库（`libs/RK3588_XC7K325T_CoreBoard.pretty/`，23 个封装）与 24 个自研 3D STEP 模型（`3dmodels/`）
 - `fpga/` — Vivado 引脚合规性与 MIG/PCIe/GTX 硬校验工程（`rtl/`、`constrs/`、`scripts/`、`reports/`）
 - `reference/official/` — 芯片官方 Datasheet、Package Pinout 与 User Guide（已预置 `ug476`、`TPS53355`、`TPS51200`、`W25Q256JV`、`93LC56B` 等）
 - `.agents/skills/pcb-routing-qc/` — KiCad 10 PCB 走线与 DRC 自动化质检技能

@@ -196,4 +196,9 @@
 		(uuid "ce9cf58b-7e90-4b20-864f-75496d74f4a1")
 	)
 	(embedded_fonts no)
+	(model "${KIPRJMOD}/3dmodels/TI_UQFN16_1.8x2.6mm.step"
+		(offset (xyz 0 0 0))
+		(scale (xyz 1 1 1))
+		(rotate (xyz 0 0 0))
+	)
 )

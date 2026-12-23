@@ -25,4 +25,9 @@
 	(pad "10" smd roundrect (at 1.0000 -0.5000) (size 0.5500 0.2500) (layers "F.Cu" "F.Mask" "F.Paste") (roundrect_rratio 0.25) (uuid "5822c413-d6cb-5cb8-8cdb-4ad748888a32"))
 	(pad "11" smd roundrect (at 1.0000 -1.0000) (size 0.5500 0.2500) (layers "F.Cu" "F.Mask" "F.Paste") (roundrect_rratio 0.25) (uuid "f79f557e-e354-5b7b-89db-d77e6567c8c6"))
 	(pad "12" smd roundrect (at 0.0000 -1.5000) (size 0.2500 0.5500) (layers "F.Cu" "F.Mask" "F.Paste") (roundrect_rratio 0.25) (uuid "1a8d5ba0-e985-5f31-9a52-cd9eda17643b"))
+	(model "${KIPRJMOD}/3dmodels/MPS_QFN12_2x3mm.step"
+		(offset (xyz 0 0 0))
+		(scale (xyz 1 1 1))
+		(rotate (xyz 0 0 0))
+	)
 )

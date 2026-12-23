@@ -198,4 +198,9 @@
 	(pad "G3" smd rect (at 17.5260 0.0000) (size 14.2000 1.0000) (layers "F.Cu" "F.Mask" "F.Paste") (uuid "ff92560d-21a7-5a70-9c3d-509291b4b606"))
 	(pad "" np_thru_hole circle (at -26.2890 -1.0160) (size 1.0200 1.0200) (drill 1.0200) (layers "*.Cu" "*.Mask") (uuid "21ec9bce-0856-53e3-a540-e72ecb02d920"))
 	(pad "" np_thru_hole circle (at 26.2890 1.0160) (size 1.0200 1.0200) (drill 1.0200) (layers "*.Cu" "*.Mask") (uuid "85352479-b4f6-54b3-a4f4-b852018420d2"))
+	(model "${KIPRJMOD}/3dmodels/Samtec_QSH-090-01-L-D-A_55.5x8.5mm.step"
+		(offset (xyz 0 0 0))
+		(scale (xyz 1 1 1))
+		(rotate (xyz 0 0 0))
+	)
 )
