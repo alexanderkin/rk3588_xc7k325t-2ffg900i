@@ -5,386 +5,959 @@
 	(uuid "b5835dc4-adc8-576a-b148-7c046e160129")
 	(paper "A3")
 	(title_block
-		(title "RK3588 + XC7K325T-2FFG900I CoreBoard V2.0 — Top Hierarchy (17 Sheets)")
+		(title "RK3588 + XC7K325T CoreBoard V2.0 (Top)")
 		(date "2026-12-22")
 		(rev "V2.0")
 		(company "RK3588 + XC7K325T Heterogeneous CoreBoard")
-		(comment 1 "12L 2.0mm VIPPO (100x85mm) | RK3588 8GB LPDDR4X + XC7K325T 4GB DDR3L-1600 | 4x QSH-090 (720p)")
-		(comment 2 "Vivado 2023.1 Verified (0 Error): DDR3L MIG + Hard PCIe Gen2 x4 (Quad 116) + 12x 12.5G GTX (Q115/117/118)")
-		(comment 3 "Sheet 1 of 17 — Full Modular Architecture")
+		(comment 1 "12L 2.0mm VIPPO (100x85mm) | 8GB LPDDR4X + 4GB DDR3L | 4x QSH-090")
+		(comment 2 "Vivado 2023.1 Verified: DDR3L MIG + PCIe Gen2x4 + 12x 12.5G GTX")
+		(comment 3 "Sheet 1 of 17 — Full Modular Architecture (7x A3 + 10x A2)")
 	)
 	(lib_symbols)
-	(sheet
-		(at 25.40 35.56)
-		(size 83.82 45.72)
-		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
-		(stroke (width 0.254) (type solid) (color 40 90 160 1))
-		(fill (color 238 245 255 0.6))
-		(uuid "74a68eca-a71a-5950-b136-4237b5b394f7")
-		(property "Sheetname" "01_Power_Input_MCU_Seq"
-			(at 25.40 34.29 0)
-			(effects (font (size 1.5 1.5) (bold yes)) (justify left bottom))
-		)
-		(property "Sheetfile" "01_Power_Input_MCU_Seq.kicad_sch"
-			(at 25.40 82.55 0)
-			(effects (font (size 1.2 1.2)) (justify left top))
-		)
-		(instances (project "RK3588_XC7K325T_CoreBoard" (path "/b5835dc4-adc8-576a-b148-7c046e160129" (page "2"))))
-	)
-	(text "01 - 12V Power Input, STM32G030 5-Stage Sequencer, INA226 & SYS_5V"
+	(text "[A2] 06 - RK3588 IO Pinmux, eMMC\n5.1, XTAL & I2C"
 		(exclude_from_sim no)
-		(at 27.94 40.64 0)
-		(effects (font (size 1.2 1.2)) (justify left top))
-		(uuid "f5c10341-ae50-5c0d-9677-2a00c916886e")
-	)
-	(sheet
-		(at 119.38 35.56)
-		(size 83.82 45.72)
-		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
-		(stroke (width 0.254) (type solid) (color 40 90 160 1))
-		(fill (color 238 245 255 0.6))
-		(uuid "2896143f-c7c7-5a1b-92c9-5ab55c8b1739")
-		(property "Sheetname" "02_RK806_RK860_PMIC"
-			(at 119.38 34.29 0)
-			(effects (font (size 1.5 1.5) (bold yes)) (justify left bottom))
+		(at 119.38 83.82 0)
+		(effects
+			(font
+				(size 1.2 1.2)
+			)
+			(justify left top)
 		)
-		(property "Sheetfile" "02_RK806_RK860_PMIC.kicad_sch"
-			(at 119.38 82.55 0)
-			(effects (font (size 1.2 1.2)) (justify left top))
-		)
-		(instances (project "RK3588_XC7K325T_CoreBoard" (path "/b5835dc4-adc8-576a-b148-7c046e160129" (page "3"))))
+		(uuid "028fddcd-bbdd-5958-b077-88f0c1d3092d")
 	)
-	(text "02 - RK3588 Power Domain (RK806-1 PMIC + 3x RK860 + Pre-Reg/Load Switch)"
+	(text "[A2] 09 - XC7K325T 4GB DDR3L-1600\n(4x MT41K512M16)"
 		(exclude_from_sim no)
-		(at 121.92 40.64 0)
-		(effects (font (size 1.2 1.2)) (justify left top))
-		(uuid "63ba0e6c-3186-5325-9e07-1defef89e17c")
-	)
-	(sheet
-		(at 213.36 35.56)
-		(size 83.82 45.72)
-		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
-		(stroke (width 0.254) (type solid) (color 40 90 160 1))
-		(fill (color 238 245 255 0.6))
-		(uuid "e43ab83e-185c-52af-92ab-6810d5f9f1aa")
-		(property "Sheetname" "03_FPGA_Power_5Stage"
-			(at 213.36 34.29 0)
-			(effects (font (size 1.5 1.5) (bold yes)) (justify left bottom))
+		(at 22.86 137.16 0)
+		(effects
+			(font
+				(size 1.2 1.2)
+			)
+			(justify left top)
 		)
-		(property "Sheetfile" "03_FPGA_Power_5Stage.kicad_sch"
-			(at 213.36 82.55 0)
-			(effects (font (size 1.2 1.2)) (justify left top))
-		)
-		(instances (project "RK3588_XC7K325T_CoreBoard" (path "/b5835dc4-adc8-576a-b148-7c046e160129" (page "4"))))
+		(uuid "02df3934-c14a-5b6b-9acc-b07162cd9c9a")
 	)
-	(text "03 - XC7K325T Strict 5-Stage Sequenced Power Tree (Incl. 2.0V VCCAUX_IO & Dual VADJ)"
+	(text "[A2] 04 - RK3588 Core Power,\nSARADC & 422-Ball GND"
 		(exclude_from_sim no)
-		(at 215.90 40.64 0)
-		(effects (font (size 1.2 1.2)) (justify left top))
-		(uuid "2c11b6b4-fea6-56b6-a9d8-a09d35c0bb13")
-	)
-	(sheet
-		(at 307.34 35.56)
-		(size 83.82 45.72)
-		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
-		(stroke (width 0.254) (type solid) (color 40 90 160 1))
-		(fill (color 238 245 255 0.6))
-		(uuid "fed6c1bc-a7df-51ca-8483-c2443b75fe19")
-		(property "Sheetname" "04_RK3588_Core_Power"
-			(at 307.34 34.29 0)
-			(effects (font (size 1.5 1.5) (bold yes)) (justify left bottom))
+		(at 312.42 30.48 0)
+		(effects
+			(font
+				(size 1.2 1.2)
+			)
+			(justify left top)
 		)
-		(property "Sheetfile" "04_RK3588_Core_Power.kicad_sch"
-			(at 307.34 82.55 0)
-			(effects (font (size 1.2 1.2)) (justify left top))
-		)
-		(instances (project "RK3588_XC7K325T_CoreBoard" (path "/b5835dc4-adc8-576a-b148-7c046e160129" (page "5"))))
-	)
-	(text "04 - RK3588 Core Power Rails, SARADC/MaskROM & 422-Ball GND Matrix"
-		(exclude_from_sim no)
-		(at 309.88 40.64 0)
-		(effects (font (size 1.2 1.2)) (justify left top))
 		(uuid "27dc6ef2-4b9f-598c-8e17-e2e42eb4ea85")
 	)
-	(sheet
-		(at 25.40 93.98)
-		(size 83.82 45.72)
-		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
-		(stroke (width 0.254) (type solid) (color 40 90 160 1))
-		(fill (color 238 245 255 0.6))
-		(uuid "045de9be-71f9-5639-9404-f0e00ebd92fd")
-		(property "Sheetname" "05_RK3588_LPDDR4X_8GB"
-			(at 25.40 92.71 0)
-			(effects (font (size 1.5 1.5) (bold yes)) (justify left bottom))
-		)
-		(property "Sheetfile" "05_RK3588_LPDDR4X_8GB.kicad_sch"
-			(at 25.40 140.97 0)
-			(effects (font (size 1.2 1.2)) (justify left top))
-		)
-		(instances (project "RK3588_XC7K325T_CoreBoard" (path "/b5835dc4-adc8-576a-b148-7c046e160129" (page "6"))))
-	)
-	(text "05 - RK3588 8GB 64-Bit LPDDR4X-4266 (2x MT53E1G32D2FW-046, CH0 A/B + CH1 C/D)"
+	(text "[A2] 03 - XC7K325T 5-Stage Power\nTree & Dual VADJ"
 		(exclude_from_sim no)
-		(at 27.94 99.06 0)
-		(effects (font (size 1.2 1.2)) (justify left top))
+		(at 215.9 30.48 0)
+		(effects
+			(font
+				(size 1.2 1.2)
+			)
+			(justify left top)
+		)
+		(uuid "2c11b6b4-fea6-56b6-a9d8-a09d35c0bb13")
+	)
+	(text "[A3] 13 - BTB J1 (Left, 180P):\nRK3588 Peripherals"
+		(exclude_from_sim no)
+		(at 22.86 190.5 0)
+		(effects
+			(font
+				(size 1.2 1.2)
+			)
+			(justify left top)
+		)
+		(uuid "4010dc5d-fa74-5c5b-8399-4db5f0e98f6e")
+	)
+	(text "[A3] 16 - BTB J4 (Bottom, 180P):\nVADJ B13/15/16"
+		(exclude_from_sim no)
+		(at 312.42 190.5 0)
+		(effects
+			(font
+				(size 1.2 1.2)
+			)
+			(justify left top)
+		)
+		(uuid "4f51cb9e-3c19-5485-af8a-cc25eccedbe6")
+	)
+	(text "[A2] 02 - RK3588 PMIC (RK806-1 +\n3x RK860 + Load SW)"
+		(exclude_from_sim no)
+		(at 119.38 30.48 0)
+		(effects
+			(font
+				(size 1.2 1.2)
+			)
+			(justify left top)
+		)
+		(uuid "63ba0e6c-3186-5325-9e07-1defef89e17c")
+	)
+	(text "[A2] 08 - XC7K325T Bank0/14, QSPI\nMUX & Power/GND"
+		(exclude_from_sim no)
+		(at 312.42 83.82 0)
+		(effects
+			(font
+				(size 1.2 1.2)
+			)
+			(justify left top)
+		)
+		(uuid "86e8ed4b-6537-502d-8fa7-d4549e6494f9")
+	)
+	(text "[A3] 10 - XC7K325T 16x GTX (Q116\nPCIe + 12x 12.5G)"
+		(exclude_from_sim no)
+		(at 119.38 137.16 0)
+		(effects
+			(font
+				(size 1.2 1.2)
+			)
+			(justify left top)
+		)
+		(uuid "8e885482-6132-598e-be56-870fce081fc7")
+	)
+	(text "[A3] 15 - BTB J3 (Right, 180P):\n12x GTX, B12 & Dbg"
+		(exclude_from_sim no)
+		(at 215.9 190.5 0)
+		(effects
+			(font
+				(size 1.2 1.2)
+			)
+			(justify left top)
+		)
+		(uuid "a0149a9d-9d32-5434-86ba-c5c1a595e06a")
+	)
+	(text "RK3588 + XC7K325T-2FFG900I HETEROGENEOUS COREBOARD V2.0 — 16 MODULAR SCHEMATIC SHEETS (A3/A2)"
+		(exclude_from_sim no)
+		(at 20.32 15.24 0)
+		(effects
+			(font
+				(size 2 2)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "bcc05ee4-6bdf-55f5-b78b-a274b10c9f5f")
+	)
+	(text "[A2] 11 - XC7K325T 6x User HR\nBanks (300 IO)"
+		(exclude_from_sim no)
+		(at 215.9 137.16 0)
+		(effects
+			(font
+				(size 1.2 1.2)
+			)
+			(justify left top)
+		)
+		(uuid "c5bf1c0f-60a8-5258-9545-5406ab50a994")
+	)
+	(text "[A2] 07 - RK3588 High-Speed PHYs &\nFUSB302B"
+		(exclude_from_sim no)
+		(at 215.9 83.82 0)
+		(effects
+			(font
+				(size 1.2 1.2)
+			)
+			(justify left top)
+		)
+		(uuid "c7dd9fd9-d314-5632-8f52-a54ab9ec6360")
+	)
+	(text "[A3] 14 - BTB J2 (Top, 180P):\nPower, Ctrl & B17/18"
+		(exclude_from_sim no)
+		(at 119.38 190.5 0)
+		(effects
+			(font
+				(size 1.2 1.2)
+			)
+			(justify left top)
+		)
+		(uuid "d5893eb0-056e-5783-a29a-2f220be16a17")
+	)
+	(text "[A2] 12 - Clocks, Dual RTL8211FDI\nPHYs & Debug"
+		(exclude_from_sim no)
+		(at 312.42 137.16 0)
+		(effects
+			(font
+				(size 1.2 1.2)
+			)
+			(justify left top)
+		)
+		(uuid "eb3cab1a-21c2-5772-9572-923a75d6a222")
+	)
+	(text "[A3] 01 - 12V Input, STM32G030\nSeq, INA226 & SYS_5V"
+		(exclude_from_sim no)
+		(at 22.86 30.48 0)
+		(effects
+			(font
+				(size 1.2 1.2)
+			)
+			(justify left top)
+		)
+		(uuid "f5c10341-ae50-5c0d-9677-2a00c916886e")
+	)
+	(text "[A2] 05 - RK3588 8GB LPDDR4X-4266\n(2x 200-Ball)"
+		(exclude_from_sim no)
+		(at 22.86 83.82 0)
+		(effects
+			(font
+				(size 1.2 1.2)
+			)
+			(justify left top)
+		)
 		(uuid "ff696209-dc2b-5e14-b5bb-45dbb24a9a8c")
 	)
 	(sheet
-		(at 119.38 93.98)
-		(size 83.82 45.72)
-		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
-		(stroke (width 0.254) (type solid) (color 40 90 160 1))
-		(fill (color 238 245 255 0.6))
-		(uuid "5653d705-dab9-5f90-96e6-698816175140")
-		(property "Sheetname" "06_RK3588_eMMC_IO_Periphs"
-			(at 119.38 92.71 0)
-			(effects (font (size 1.5 1.5) (bold yes)) (justify left bottom))
-		)
-		(property "Sheetfile" "06_RK3588_eMMC_IO_Periphs.kicad_sch"
-			(at 119.38 140.97 0)
-			(effects (font (size 1.2 1.2)) (justify left top))
-		)
-		(instances (project "RK3588_XC7K325T_CoreBoard" (path "/b5835dc4-adc8-576a-b148-7c046e160129" (page "7"))))
-	)
-	(text "06 - RK3588 9-Domain IO Pinmux, 32GB eMMC 5.1, 24MHz XTAL, RTC, EEPROM & Temp Sensor"
+		(at 20.32 78.74)
+		(size 88.9 40.64)
 		(exclude_from_sim no)
-		(at 121.92 99.06 0)
-		(effects (font (size 1.2 1.2)) (justify left top))
-		(uuid "028fddcd-bbdd-5958-b077-88f0c1d3092d")
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.254)
+			(type solid)
+			(color 40 95 170 1)
+		)
+		(fill
+			(color 235 246 255 0.7)
+		)
+		(uuid "045de9be-71f9-5639-9404-f0e00ebd92fd")
+		(property "Sheetname" "05_RK3588_LPDDR4X_8GB"
+			(at 20.32 77.47 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.4 1.4)
+					(bold yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "05_RK3588_LPDDR4X_8GB.kicad_sch"
+			(at 20.32 120.65 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "RK3588_XC7K325T_CoreBoard"
+				(path "/b5835dc4-adc8-576a-b148-7c046e160129"
+					(page "6")
+				)
+			)
+		)
 	)
 	(sheet
-		(at 213.36 93.98)
-		(size 83.82 45.72)
-		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
-		(stroke (width 0.254) (type solid) (color 40 90 160 1))
-		(fill (color 238 245 255 0.6))
+		(at 213.36 78.74)
+		(size 88.9 40.64)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.254)
+			(type solid)
+			(color 40 95 170 1)
+		)
+		(fill
+			(color 235 246 255 0.7)
+		)
 		(uuid "26af749b-bebf-5954-b2ce-60c14d09b4e6")
 		(property "Sheetname" "07_RK3588_HighSpeed_PHY"
-			(at 213.36 92.71 0)
-			(effects (font (size 1.5 1.5) (bold yes)) (justify left bottom))
+			(at 213.36 77.47 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.4 1.4)
+					(bold yes)
+				)
+				(justify left bottom)
+			)
 		)
 		(property "Sheetfile" "07_RK3588_HighSpeed_PHY.kicad_sch"
-			(at 213.36 140.97 0)
-			(effects (font (size 1.2 1.2)) (justify left top))
+			(at 213.36 120.65 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+				(justify left top)
+			)
 		)
-		(instances (project "RK3588_XC7K325T_CoreBoard" (path "/b5835dc4-adc8-576a-b148-7c046e160129" (page "8"))))
-	)
-	(text "07 - RK3588 High-Speed PHYs (PCIe30x4, COMBO_PHY0/2, TYPEC0/1, HDMI0, eDP1) & FUSB302B"
-		(exclude_from_sim no)
-		(at 215.90 99.06 0)
-		(effects (font (size 1.2 1.2)) (justify left top))
-		(uuid "c7dd9fd9-d314-5632-8f52-a54ab9ec6360")
+		(instances
+			(project "RK3588_XC7K325T_CoreBoard"
+				(path "/b5835dc4-adc8-576a-b148-7c046e160129"
+					(page "8")
+				)
+			)
+		)
 	)
 	(sheet
-		(at 307.34 93.98)
-		(size 83.82 45.72)
-		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
-		(stroke (width 0.254) (type solid) (color 40 90 160 1))
-		(fill (color 238 245 255 0.6))
-		(uuid "5cb72d4c-35bf-57ee-b002-b4499815b9dd")
-		(property "Sheetname" "08_XC7K325T_Config_Bank14_Power"
-			(at 307.34 92.71 0)
-			(effects (font (size 1.5 1.5) (bold yes)) (justify left bottom))
-		)
-		(property "Sheetfile" "08_XC7K325T_Config_Bank14_Power.kicad_sch"
-			(at 307.34 140.97 0)
-			(effects (font (size 1.2 1.2)) (justify left top))
-		)
-		(instances (project "RK3588_XC7K325T_CoreBoard" (path "/b5835dc4-adc8-576a-b148-7c046e160129" (page "9"))))
-	)
-	(text "08 - XC7K325T Bank 0/XADC (CFGBVS=GND), Bank 14 (1.8V), QSPI Flash + 2x TMUX1574 & Power/GND"
+		(at 116.84 25.4)
+		(size 88.9 40.64)
 		(exclude_from_sim no)
-		(at 309.88 99.06 0)
-		(effects (font (size 1.2 1.2)) (justify left top))
-		(uuid "86e8ed4b-6537-502d-8fa7-d4549e6494f9")
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.254)
+			(type solid)
+			(color 180 100 30 1)
+		)
+		(fill
+			(color 255 244 232 0.7)
+		)
+		(uuid "2896143f-c7c7-5a1b-92c9-5ab55c8b1739")
+		(property "Sheetname" "02_RK806_RK860_PMIC"
+			(at 116.84 24.13 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.4 1.4)
+					(bold yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "02_RK806_RK860_PMIC.kicad_sch"
+			(at 116.84 67.31 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "RK3588_XC7K325T_CoreBoard"
+				(path "/b5835dc4-adc8-576a-b148-7c046e160129"
+					(page "3")
+				)
+			)
+		)
 	)
 	(sheet
-		(at 25.40 152.40)
-		(size 83.82 45.72)
-		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
-		(stroke (width 0.254) (type solid) (color 40 90 160 1))
-		(fill (color 238 245 255 0.6))
-		(uuid "66b56bb2-8e1c-5d45-ad54-15d38ec86381")
-		(property "Sheetname" "09_XC7K325T_DDR3L_4GB"
-			(at 25.40 151.13 0)
-			(effects (font (size 1.5 1.5) (bold yes)) (justify left bottom))
-		)
-		(property "Sheetfile" "09_XC7K325T_DDR3L_4GB.kicad_sch"
-			(at 25.40 199.39 0)
-			(effects (font (size 1.2 1.2)) (justify left top))
-		)
-		(instances (project "RK3588_XC7K325T_CoreBoard" (path "/b5835dc4-adc8-576a-b148-7c046e160129" (page "10"))))
-	)
-	(text "09 - XC7K325T 4GB 64-Bit DDR3L-1600 (4x MT41K512M16VRP, Vivado MIG Verified)"
+		(at 116.84 185.42)
+		(size 88.9 40.64)
 		(exclude_from_sim no)
-		(at 27.94 157.48 0)
-		(effects (font (size 1.2 1.2)) (justify left top))
-		(uuid "02df3934-c14a-5b6b-9acc-b07162cd9c9a")
-	)
-	(sheet
-		(at 119.38 152.40)
-		(size 83.82 45.72)
-		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
-		(stroke (width 0.254) (type solid) (color 40 90 160 1))
-		(fill (color 238 245 255 0.6))
-		(uuid "74dddeb2-de05-5912-bc75-205d84342fe6")
-		(property "Sheetname" "10_XC7K325T_GTX_PCIe"
-			(at 119.38 151.13 0)
-			(effects (font (size 1.5 1.5) (bold yes)) (justify left bottom))
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.254)
+			(type solid)
+			(color 115 65 165 1)
 		)
-		(property "Sheetfile" "10_XC7K325T_GTX_PCIe.kicad_sch"
-			(at 119.38 199.39 0)
-			(effects (font (size 1.2 1.2)) (justify left top))
+		(fill
+			(color 246 240 255 0.7)
 		)
-		(instances (project "RK3588_XC7K325T_CoreBoard" (path "/b5835dc4-adc8-576a-b148-7c046e160129" (page "11"))))
-	)
-	(text "10 - XC7K325T 16x GTX (Quad 116 Hard PCIe Gen2 x4 + Quads 115/117/118 12x 12.5G GTX)"
-		(exclude_from_sim no)
-		(at 121.92 157.48 0)
-		(effects (font (size 1.2 1.2)) (justify left top))
-		(uuid "8e885482-6132-598e-be56-870fce081fc7")
-	)
-	(sheet
-		(at 213.36 152.40)
-		(size 83.82 45.72)
-		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
-		(stroke (width 0.254) (type solid) (color 40 90 160 1))
-		(fill (color 238 245 255 0.6))
-		(uuid "8aa3a03f-bef5-5cc6-a3c5-648bd82e06c7")
-		(property "Sheetname" "11_XC7K325T_HR_Banks"
-			(at 213.36 151.13 0)
-			(effects (font (size 1.5 1.5) (bold yes)) (justify left bottom))
-		)
-		(property "Sheetfile" "11_XC7K325T_HR_Banks.kicad_sch"
-			(at 213.36 199.39 0)
-			(effects (font (size 1.2 1.2)) (justify left top))
-		)
-		(instances (project "RK3588_XC7K325T_CoreBoard" (path "/b5835dc4-adc8-576a-b148-7c046e160129" (page "12"))))
-	)
-	(text "11 - XC7K325T 6x User HR Banks (300 IO: B12/13 VADJ_1, B15/16 VADJ_2, B17/18 Fixed 3.3V)"
-		(exclude_from_sim no)
-		(at 215.90 157.48 0)
-		(effects (font (size 1.2 1.2)) (justify left top))
-		(uuid "c5bf1c0f-60a8-5258-9545-5406ab50a994")
-	)
-	(sheet
-		(at 307.34 152.40)
-		(size 83.82 45.72)
-		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
-		(stroke (width 0.254) (type solid) (color 40 90 160 1))
-		(fill (color 238 245 255 0.6))
-		(uuid "e44349bd-871b-5f53-9e50-a7c95f67468c")
-		(property "Sheetname" "12_Clocks_PHYs_Debug"
-			(at 307.34 151.13 0)
-			(effects (font (size 1.5 1.5) (bold yes)) (justify left bottom))
-		)
-		(property "Sheetfile" "12_Clocks_PHYs_Debug.kicad_sch"
-			(at 307.34 199.39 0)
-			(effects (font (size 1.2 1.2)) (justify left top))
-		)
-		(instances (project "RK3588_XC7K325T_CoreBoard" (path "/b5835dc4-adc8-576a-b148-7c046e160129" (page "13"))))
-	)
-	(text "12 - Decoupled Clocks (2x PI6C557, 200M XO, Si5340), Dual RTL8211FDI PHYs & Dual Debug Bridges"
-		(exclude_from_sim no)
-		(at 309.88 157.48 0)
-		(effects (font (size 1.2 1.2)) (justify left top))
-		(uuid "eb3cab1a-21c2-5772-9572-923a75d6a222")
-	)
-	(sheet
-		(at 25.40 210.82)
-		(size 83.82 45.72)
-		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
-		(stroke (width 0.254) (type solid) (color 40 90 160 1))
-		(fill (color 238 245 255 0.6))
-		(uuid "47e44ab2-e437-5ec4-be62-c54a6bd2e801")
-		(property "Sheetname" "13_BTB_J1_RK3588"
-			(at 25.40 209.55 0)
-			(effects (font (size 1.5 1.5) (bold yes)) (justify left bottom))
-		)
-		(property "Sheetfile" "13_BTB_J1_RK3588.kicad_sch"
-			(at 25.40 257.81 0)
-			(effects (font (size 1.2 1.2)) (justify left top))
-		)
-		(instances (project "RK3588_XC7K325T_CoreBoard" (path "/b5835dc4-adc8-576a-b148-7c046e160129" (page "14"))))
-	)
-	(text "13 - BTB J1 (Left, 180-Pin Samtec QSH-090): RK3588 Full Peripherals"
-		(exclude_from_sim no)
-		(at 27.94 215.90 0)
-		(effects (font (size 1.2 1.2)) (justify left top))
-		(uuid "4010dc5d-fa74-5c5b-8399-4db5f0e98f6e")
-	)
-	(sheet
-		(at 119.38 210.82)
-		(size 83.82 45.72)
-		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
-		(stroke (width 0.254) (type solid) (color 40 90 160 1))
-		(fill (color 238 245 255 0.6))
 		(uuid "3f1129e5-3877-5441-9e0f-735c1fbc4398")
 		(property "Sheetname" "14_BTB_J2_Power_Ctrl_B17_B18"
-			(at 119.38 209.55 0)
-			(effects (font (size 1.5 1.5) (bold yes)) (justify left bottom))
+			(at 116.84 184.15 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.4 1.4)
+					(bold yes)
+				)
+				(justify left bottom)
+			)
 		)
 		(property "Sheetfile" "14_BTB_J2_Power_Ctrl_B17_B18.kicad_sch"
-			(at 119.38 257.81 0)
-			(effects (font (size 1.2 1.2)) (justify left top))
+			(at 116.84 227.33 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+				(justify left top)
+			)
 		)
-		(instances (project "RK3588_XC7K325T_CoreBoard" (path "/b5835dc4-adc8-576a-b148-7c046e160129" (page "15"))))
-	)
-	(text "14 - BTB J2 (Top, 180-Pin Samtec QSH-090): Power/Control/RK GigE + FPGA Bank 17/18"
-		(exclude_from_sim no)
-		(at 121.92 215.90 0)
-		(effects (font (size 1.2 1.2)) (justify left top))
-		(uuid "d5893eb0-056e-5783-a29a-2f220be16a17")
+		(instances
+			(project "RK3588_XC7K325T_CoreBoard"
+				(path "/b5835dc4-adc8-576a-b148-7c046e160129"
+					(page "15")
+				)
+			)
+		)
 	)
 	(sheet
-		(at 213.36 210.82)
-		(size 83.82 45.72)
-		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
-		(stroke (width 0.254) (type solid) (color 40 90 160 1))
-		(fill (color 238 245 255 0.6))
-		(uuid "a7cda5a7-1988-58c1-9e86-f20389a2d88a")
-		(property "Sheetname" "15_BTB_J3_GTX_B12_FPGA_Dbg"
-			(at 213.36 209.55 0)
-			(effects (font (size 1.5 1.5) (bold yes)) (justify left bottom))
-		)
-		(property "Sheetfile" "15_BTB_J3_GTX_B12_FPGA_Dbg.kicad_sch"
-			(at 213.36 257.81 0)
-			(effects (font (size 1.2 1.2)) (justify left top))
-		)
-		(instances (project "RK3588_XC7K325T_CoreBoard" (path "/b5835dc4-adc8-576a-b148-7c046e160129" (page "16"))))
-	)
-	(text "15 - BTB J3 (Right, 180-Pin Samtec QSH-090): 12x 12.5G GTX + Bank 12 + FPGA GigE & Debug"
+		(at 20.32 185.42)
+		(size 88.9 40.64)
 		(exclude_from_sim no)
-		(at 215.90 215.90 0)
-		(effects (font (size 1.2 1.2)) (justify left top))
-		(uuid "a0149a9d-9d32-5434-86ba-c5c1a595e06a")
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.254)
+			(type solid)
+			(color 115 65 165 1)
+		)
+		(fill
+			(color 246 240 255 0.7)
+		)
+		(uuid "47e44ab2-e437-5ec4-be62-c54a6bd2e801")
+		(property "Sheetname" "13_BTB_J1_RK3588"
+			(at 20.32 184.15 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.4 1.4)
+					(bold yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "13_BTB_J1_RK3588.kicad_sch"
+			(at 20.32 227.33 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "RK3588_XC7K325T_CoreBoard"
+				(path "/b5835dc4-adc8-576a-b148-7c046e160129"
+					(page "14")
+				)
+			)
+		)
 	)
 	(sheet
-		(at 307.34 210.82)
-		(size 83.82 45.72)
-		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
-		(stroke (width 0.254) (type solid) (color 40 90 160 1))
-		(fill (color 238 245 255 0.6))
+		(at 116.84 78.74)
+		(size 88.9 40.64)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.254)
+			(type solid)
+			(color 40 95 170 1)
+		)
+		(fill
+			(color 235 246 255 0.7)
+		)
+		(uuid "5653d705-dab9-5f90-96e6-698816175140")
+		(property "Sheetname" "06_RK3588_eMMC_IO_Periphs"
+			(at 116.84 77.47 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.4 1.4)
+					(bold yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "06_RK3588_eMMC_IO_Periphs.kicad_sch"
+			(at 116.84 120.65 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "RK3588_XC7K325T_CoreBoard"
+				(path "/b5835dc4-adc8-576a-b148-7c046e160129"
+					(page "7")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 309.88 78.74)
+		(size 88.9 40.64)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.254)
+			(type solid)
+			(color 40 95 170 1)
+		)
+		(fill
+			(color 235 246 255 0.7)
+		)
+		(uuid "5cb72d4c-35bf-57ee-b002-b4499815b9dd")
+		(property "Sheetname" "08_XC7K325T_Config_Bank14_Power"
+			(at 309.88 77.47 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.4 1.4)
+					(bold yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "08_XC7K325T_Config_Bank14_Power.kicad_sch"
+			(at 309.88 120.65 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "RK3588_XC7K325T_CoreBoard"
+				(path "/b5835dc4-adc8-576a-b148-7c046e160129"
+					(page "9")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 20.32 132.08)
+		(size 88.9 40.64)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.254)
+			(type solid)
+			(color 40 140 75 1)
+		)
+		(fill
+			(color 238 252 240 0.7)
+		)
+		(uuid "66b56bb2-8e1c-5d45-ad54-15d38ec86381")
+		(property "Sheetname" "09_XC7K325T_DDR3L_4GB"
+			(at 20.32 130.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.4 1.4)
+					(bold yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "09_XC7K325T_DDR3L_4GB.kicad_sch"
+			(at 20.32 173.99 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "RK3588_XC7K325T_CoreBoard"
+				(path "/b5835dc4-adc8-576a-b148-7c046e160129"
+					(page "10")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 20.32 25.4)
+		(size 88.9 40.64)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.254)
+			(type solid)
+			(color 180 100 30 1)
+		)
+		(fill
+			(color 255 244 232 0.7)
+		)
+		(uuid "74a68eca-a71a-5950-b136-4237b5b394f7")
+		(property "Sheetname" "01_Power_Input_MCU_Seq"
+			(at 20.32 24.13 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.4 1.4)
+					(bold yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "01_Power_Input_MCU_Seq.kicad_sch"
+			(at 20.32 67.31 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "RK3588_XC7K325T_CoreBoard"
+				(path "/b5835dc4-adc8-576a-b148-7c046e160129"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 116.84 132.08)
+		(size 88.9 40.64)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.254)
+			(type solid)
+			(color 40 140 75 1)
+		)
+		(fill
+			(color 238 252 240 0.7)
+		)
+		(uuid "74dddeb2-de05-5912-bc75-205d84342fe6")
+		(property "Sheetname" "10_XC7K325T_GTX_PCIe"
+			(at 116.84 130.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.4 1.4)
+					(bold yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "10_XC7K325T_GTX_PCIe.kicad_sch"
+			(at 116.84 173.99 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "RK3588_XC7K325T_CoreBoard"
+				(path "/b5835dc4-adc8-576a-b148-7c046e160129"
+					(page "11")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 213.36 132.08)
+		(size 88.9 40.64)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.254)
+			(type solid)
+			(color 40 140 75 1)
+		)
+		(fill
+			(color 238 252 240 0.7)
+		)
+		(uuid "8aa3a03f-bef5-5cc6-a3c5-648bd82e06c7")
+		(property "Sheetname" "11_XC7K325T_HR_Banks"
+			(at 213.36 130.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.4 1.4)
+					(bold yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "11_XC7K325T_HR_Banks.kicad_sch"
+			(at 213.36 173.99 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "RK3588_XC7K325T_CoreBoard"
+				(path "/b5835dc4-adc8-576a-b148-7c046e160129"
+					(page "12")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 309.88 185.42)
+		(size 88.9 40.64)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.254)
+			(type solid)
+			(color 115 65 165 1)
+		)
+		(fill
+			(color 246 240 255 0.7)
+		)
 		(uuid "a084d58f-d0b9-57f4-a612-7b33efa54c9f")
 		(property "Sheetname" "16_BTB_J4_FPGA_VADJ_Banks"
-			(at 307.34 209.55 0)
-			(effects (font (size 1.5 1.5) (bold yes)) (justify left bottom))
+			(at 309.88 184.15 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.4 1.4)
+					(bold yes)
+				)
+				(justify left bottom)
+			)
 		)
 		(property "Sheetfile" "16_BTB_J4_FPGA_VADJ_Banks.kicad_sch"
-			(at 307.34 257.81 0)
-			(effects (font (size 1.2 1.2)) (justify left top))
+			(at 309.88 227.33 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+				(justify left top)
+			)
 		)
-		(instances (project "RK3588_XC7K325T_CoreBoard" (path "/b5835dc4-adc8-576a-b148-7c046e160129" (page "17"))))
+		(instances
+			(project "RK3588_XC7K325T_CoreBoard"
+				(path "/b5835dc4-adc8-576a-b148-7c046e160129"
+					(page "17")
+				)
+			)
+		)
 	)
-	(text "16 - BTB J4 (Bottom, 180-Pin Samtec QSH-090): FPGA VADJ Banks 13, 15, 16 (150 IO)"
+	(sheet
+		(at 213.36 185.42)
+		(size 88.9 40.64)
 		(exclude_from_sim no)
-		(at 309.88 215.90 0)
-		(effects (font (size 1.2 1.2)) (justify left top))
-		(uuid "4f51cb9e-3c19-5485-af8a-cc25eccedbe6")
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.254)
+			(type solid)
+			(color 115 65 165 1)
+		)
+		(fill
+			(color 246 240 255 0.7)
+		)
+		(uuid "a7cda5a7-1988-58c1-9e86-f20389a2d88a")
+		(property "Sheetname" "15_BTB_J3_GTX_B12_FPGA_Dbg"
+			(at 213.36 184.15 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.4 1.4)
+					(bold yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "15_BTB_J3_GTX_B12_FPGA_Dbg.kicad_sch"
+			(at 213.36 227.33 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "RK3588_XC7K325T_CoreBoard"
+				(path "/b5835dc4-adc8-576a-b148-7c046e160129"
+					(page "16")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 213.36 25.4)
+		(size 88.9 40.64)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.254)
+			(type solid)
+			(color 180 100 30 1)
+		)
+		(fill
+			(color 255 244 232 0.7)
+		)
+		(uuid "e43ab83e-185c-52af-92ab-6810d5f9f1aa")
+		(property "Sheetname" "03_FPGA_Power_5Stage"
+			(at 213.36 24.13 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.4 1.4)
+					(bold yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "03_FPGA_Power_5Stage.kicad_sch"
+			(at 213.36 67.31 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "RK3588_XC7K325T_CoreBoard"
+				(path "/b5835dc4-adc8-576a-b148-7c046e160129"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 309.88 132.08)
+		(size 88.9 40.64)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.254)
+			(type solid)
+			(color 40 140 75 1)
+		)
+		(fill
+			(color 238 252 240 0.7)
+		)
+		(uuid "e44349bd-871b-5f53-9e50-a7c95f67468c")
+		(property "Sheetname" "12_Clocks_PHYs_Debug"
+			(at 309.88 130.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.4 1.4)
+					(bold yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "12_Clocks_PHYs_Debug.kicad_sch"
+			(at 309.88 173.99 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "RK3588_XC7K325T_CoreBoard"
+				(path "/b5835dc4-adc8-576a-b148-7c046e160129"
+					(page "13")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 309.88 25.4)
+		(size 88.9 40.64)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.254)
+			(type solid)
+			(color 180 100 30 1)
+		)
+		(fill
+			(color 255 244 232 0.7)
+		)
+		(uuid "fed6c1bc-a7df-51ca-8483-c2443b75fe19")
+		(property "Sheetname" "04_RK3588_Core_Power"
+			(at 309.88 24.13 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.4 1.4)
+					(bold yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "04_RK3588_Core_Power.kicad_sch"
+			(at 309.88 67.31 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "RK3588_XC7K325T_CoreBoard"
+				(path "/b5835dc4-adc8-576a-b148-7c046e160129"
+					(page "5")
+				)
+			)
+		)
 	)
 	(sheet_instances
 		(path "/"
 			(page "1")
 		)
 	)
+	(embedded_fonts no)
 )
