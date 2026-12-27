@@ -2,7 +2,7 @@
 
 # ==============================================================================
 # RK3588 + XC7K325T-2FFG900I CoreBoard — 12-Layer 2.0mm ENIG + VIPPO DRC Rules
-# Stackup: 100mm x 85mm | 12L Mid-Loss Material (TU-872SLK / S1000-2M / M4)
+# Stackup: 126mm x 98mm | 12L Pure Through-Hole Mid-Loss Material (TU-872SLK / S1000-2M / M4)
 # Standards: Xilinx UG483 / UG586 / UG476 + Rockchip RK3588 HDG + IPC-2221
 # ==============================================================================
 
