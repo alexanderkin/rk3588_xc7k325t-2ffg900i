@@ -6242,7 +6242,7 @@
 		)
 		(uuid "ff85e447-5e73-5f00-ac70-b881e0cbc6e4")
 	)
-	(global_label "J1_EDP1_TX0_N"
+	(global_label "J1_EDP1_TX2_P"
 		(shape bidirectional)
 		(at 58.42 119.38 180)
 		(effects
@@ -6264,7 +6264,7 @@
 			)
 		)
 	)
-	(global_label "J1_HDMI0_TX0_N"
+	(global_label "J1_TC0_TX2_P"
 		(shape bidirectional)
 		(at 58.42 96.52 180)
 		(effects
@@ -6286,7 +6286,7 @@
 			)
 		)
 	)
-	(global_label "J1_MOD_TX_N"
+	(global_label "J1_USB3H_TX_P"
 		(shape bidirectional)
 		(at 187.96 147.32 180)
 		(effects
@@ -6308,7 +6308,7 @@
 			)
 		)
 	)
-	(global_label "J1_EDP1_TX2_P"
+	(global_label "J1_EDP1_TX1_N"
 		(shape bidirectional)
 		(at 58.42 132.08 180)
 		(effects
@@ -6330,7 +6330,7 @@
 			)
 		)
 	)
-	(global_label "J1_USB2H1_DM"
+	(global_label "J1_HDMI0_CLK_N"
 		(shape bidirectional)
 		(at 233.68 111.76 0)
 		(effects
@@ -6352,7 +6352,7 @@
 			)
 		)
 	)
-	(global_label "J1_USB3H_RX_N"
+	(global_label "J1_USB2H1_DP"
 		(shape bidirectional)
 		(at 233.68 96.52 0)
 		(effects
@@ -6374,7 +6374,7 @@
 			)
 		)
 	)
-	(global_label "J1_MOD_PWR_EN"
+	(global_label "J1_HDMI0_DDC_SDA"
 		(shape bidirectional)
 		(at 233.68 157.48 0)
 		(effects
@@ -6396,7 +6396,7 @@
 			)
 		)
 	)
-	(global_label "J1_I2CC_SDA"
+	(global_label "J1_HDMI0_HPD"
 		(shape bidirectional)
 		(at 363.22 119.38 0)
 		(effects
@@ -6418,7 +6418,7 @@
 			)
 		)
 	)
-	(global_label "J1_RK_GPIO1"
+	(global_label "J1_RK_GPIO5"
 		(shape bidirectional)
 		(at 363.22 134.62 0)
 		(effects
@@ -6440,7 +6440,7 @@
 			)
 		)
 	)
-	(global_label "J1_MOD_WAKE_L"
+	(global_label "J1_RK_GPIO7"
 		(shape bidirectional)
 		(at 233.68 154.94 0)
 		(effects
@@ -6462,7 +6462,7 @@
 			)
 		)
 	)
-	(global_label "J1_RK_GPIO13"
+	(global_label "J1_USB3H_VBUS_OC_L"
 		(shape bidirectional)
 		(at 363.22 149.86 0)
 		(effects
@@ -6484,7 +6484,7 @@
 			)
 		)
 	)
-	(global_label "J1_USB2H0_DM"
+	(global_label "J1_HDMI0_TX0_N"
 		(shape bidirectional)
 		(at 187.96 111.76 180)
 		(effects
@@ -6506,7 +6506,7 @@
 			)
 		)
 	)
-	(global_label "J1_HDMI0_TX2_P"
+	(global_label "J1_MOD_TX_N"
 		(shape bidirectional)
 		(at 58.42 109.22 180)
 		(effects
@@ -6528,7 +6528,7 @@
 			)
 		)
 	)
-	(global_label "J1_RK_GPIO0"
+	(global_label "J1_RK_GPIO4"
 		(shape bidirectional)
 		(at 317.5 134.62 180)
 		(effects
@@ -6550,7 +6550,7 @@
 			)
 		)
 	)
-	(global_label "J1_EDP1_TX1_P"
+	(global_label "J1_EDP1_TX0_N"
 		(shape bidirectional)
 		(at 58.42 124.46 180)
 		(effects
@@ -6594,7 +6594,7 @@
 			)
 		)
 	)
-	(global_label "J1_RK_GPIO19"
+	(global_label "J1_TC0_CC2"
 		(shape bidirectional)
 		(at 363.22 157.48 0)
 		(effects
@@ -6616,7 +6616,7 @@
 			)
 		)
 	)
-	(global_label "J1_RK_GPIO15"
+	(global_label "J1_UARTA_CTS_L"
 		(shape bidirectional)
 		(at 363.22 152.4 0)
 		(effects
@@ -6638,7 +6638,7 @@
 			)
 		)
 	)
-	(global_label "J1_RK_GPIO14"
+	(global_label "J1_UARTA_RTS_L"
 		(shape bidirectional)
 		(at 317.5 152.4 180)
 		(effects
@@ -6660,7 +6660,7 @@
 			)
 		)
 	)
-	(global_label "J1_SPI1_MOSI"
+	(global_label "J1_RK_GPIO13"
 		(shape bidirectional)
 		(at 363.22 124.46 0)
 		(effects
@@ -6682,7 +6682,7 @@
 			)
 		)
 	)
-	(global_label "J1_TC0_SBU1"
+	(global_label "J1_MOD_CLKREQ_L"
 		(shape bidirectional)
 		(at 104.14 162.56 0)
 		(effects
@@ -6726,7 +6726,7 @@
 			)
 		)
 	)
-	(global_label "J1_EDP1_TX2_N"
+	(global_label "J1_EDP1_TX1_P"
 		(shape bidirectional)
 		(at 58.42 134.62 180)
 		(effects
@@ -6748,7 +6748,7 @@
 			)
 		)
 	)
-	(global_label "J1_RK_GPIO9"
+	(global_label "J1_SPI1_MOSI"
 		(shape bidirectional)
 		(at 363.22 144.78 0)
 		(effects
@@ -6770,7 +6770,7 @@
 			)
 		)
 	)
-	(global_label "J1_HDMI0_CLK_P"
+	(global_label "J1_USB3H_RX_N"
 		(shape bidirectional)
 		(at 104.14 93.98 0)
 		(effects
@@ -6792,7 +6792,7 @@
 			)
 		)
 	)
-	(global_label "J1_MOD_W_DISABLE_L"
+	(global_label "J1_RK_GPIO19"
 		(shape bidirectional)
 		(at 233.68 160.02 0)
 		(effects
@@ -6814,7 +6814,7 @@
 			)
 		)
 	)
-	(global_label "J1_PCIE21_CLKREQ_L"
+	(global_label "J1_SPI2_MOSI"
 		(shape bidirectional)
 		(at 233.68 132.08 0)
 		(effects
@@ -6836,7 +6836,7 @@
 			)
 		)
 	)
-	(global_label "J1_RK_GPIO17"
+	(global_label "J1_UARTA_RX"
 		(shape bidirectional)
 		(at 363.22 154.94 0)
 		(effects
@@ -6858,7 +6858,7 @@
 			)
 		)
 	)
-	(global_label "J1_EDP1_TX3_N"
+	(global_label "J1_TC0_RX2_P"
 		(shape bidirectional)
 		(at 104.14 119.38 0)
 		(effects
@@ -6880,7 +6880,7 @@
 			)
 		)
 	)
-	(global_label "J1_CAN0_RX"
+	(global_label "J1_I2CD_SDA"
 		(shape bidirectional)
 		(at 363.22 99.06 0)
 		(effects
@@ -6902,7 +6902,7 @@
 			)
 		)
 	)
-	(global_label "J1_USB2H1_VBUS_EN"
+	(global_label "J1_SPI2_CS0_L"
 		(shape bidirectional)
 		(at 233.68 116.84 0)
 		(effects
@@ -6924,7 +6924,7 @@
 			)
 		)
 	)
-	(global_label "J1_EDP1_HPD"
+	(global_label "J1_PCIE21_CLKREQ_L"
 		(shape bidirectional)
 		(at 104.14 132.08 0)
 		(effects
@@ -6946,7 +6946,7 @@
 			)
 		)
 	)
-	(global_label "J1_I2CA_SDA"
+	(global_label "J1_RK_GPIO9"
 		(shape bidirectional)
 		(at 363.22 114.3 0)
 		(effects
@@ -6968,7 +6968,7 @@
 			)
 		)
 	)
-	(global_label "J1_USB3H_RX_P"
+	(global_label "J1_USB2H1_DM"
 		(shape bidirectional)
 		(at 233.68 93.98 0)
 		(effects
@@ -6990,7 +6990,7 @@
 			)
 		)
 	)
-	(global_label "J1_UARTA_CTS_L"
+	(global_label "J1_RK_GPIO11"
 		(shape bidirectional)
 		(at 363.22 106.68 0)
 		(effects
@@ -7012,7 +7012,7 @@
 			)
 		)
 	)
-	(global_label "J1_HDMI0_TX1_N"
+	(global_label "J1_TC0_TX1_P"
 		(shape bidirectional)
 		(at 58.42 104.14 180)
 		(effects
@@ -7034,7 +7034,7 @@
 			)
 		)
 	)
-	(global_label "J1_PCIE21_PERST_L"
+	(global_label "J1_MOD_RST_L"
 		(shape bidirectional)
 		(at 187.96 139.7 180)
 		(effects
@@ -7078,7 +7078,7 @@
 			)
 		)
 	)
-	(global_label "J1_TC0_VBUS_DET"
+	(global_label "J1_CAN1_TX"
 		(shape bidirectional)
 		(at 58.42 165.1 180)
 		(effects
@@ -7100,7 +7100,7 @@
 			)
 		)
 	)
-	(global_label "J1_USB3H_TX_N"
+	(global_label "J1_USB3H_DP"
 		(shape bidirectional)
 		(at 187.96 96.52 180)
 		(effects
@@ -7122,7 +7122,7 @@
 			)
 		)
 	)
-	(global_label "J1_I2CB_SDA"
+	(global_label "J1_EDP1_HPD"
 		(shape bidirectional)
 		(at 363.22 116.84 0)
 		(effects
@@ -7144,7 +7144,7 @@
 			)
 		)
 	)
-	(global_label "J1_EDP1_AUX_N"
+	(global_label "J1_TC0_RX1_P"
 		(shape bidirectional)
 		(at 104.14 127 0)
 		(effects
@@ -7188,7 +7188,7 @@
 			)
 		)
 	)
-	(global_label "J1_RK_GPIO5"
+	(global_label "J1_SPI1_CS0_L"
 		(shape bidirectional)
 		(at 363.22 139.7 0)
 		(effects
@@ -7210,7 +7210,7 @@
 			)
 		)
 	)
-	(global_label "J1_RK_GPIO4"
+	(global_label "J1_SPI1_MISO"
 		(shape bidirectional)
 		(at 317.5 139.7 180)
 		(effects
@@ -7232,7 +7232,7 @@
 			)
 		)
 	)
-	(global_label "J1_I2CD_SDA"
+	(global_label "J1_RK_GPIO15"
 		(shape bidirectional)
 		(at 363.22 121.92 0)
 		(effects
@@ -7254,7 +7254,7 @@
 			)
 		)
 	)
-	(global_label "J1_TC0_TX2_N"
+	(global_label "J1_HDMI0_TX2_N"
 		(shape bidirectional)
 		(at 58.42 152.4 180)
 		(effects
@@ -7276,7 +7276,7 @@
 			)
 		)
 	)
-	(global_label "J1_PCIE21_REFCLK_P"
+	(global_label "J1_PCIE21_TX_N"
 		(shape bidirectional)
 		(at 187.96 132.08 180)
 		(effects
@@ -7298,7 +7298,7 @@
 			)
 		)
 	)
-	(global_label "J1_USB3H_DP"
+	(global_label "J1_HDMI0_TX1_P"
 		(shape bidirectional)
 		(at 187.96 101.6 180)
 		(effects
@@ -7320,7 +7320,7 @@
 			)
 		)
 	)
-	(global_label "J1_HDMI0_CEC"
+	(global_label "J1_MOD_WAKE_L"
 		(shape bidirectional)
 		(at 104.14 106.68 0)
 		(effects
@@ -7342,7 +7342,7 @@
 			)
 		)
 	)
-	(global_label "J1_TC0_CC1"
+	(global_label "J1_TC0_VBUS_DET"
 		(shape bidirectional)
 		(at 58.42 162.56 180)
 		(effects
@@ -7364,7 +7364,7 @@
 			)
 		)
 	)
-	(global_label "J1_HDMI0_DDC_SDA"
+	(global_label "J1_MOD_W_DISABLE_L"
 		(shape bidirectional)
 		(at 104.14 104.14 0)
 		(effects
@@ -7408,7 +7408,7 @@
 			)
 		)
 	)
-	(global_label "J1_RK_GPIO18"
+	(global_label "J1_TC0_CC1"
 		(shape bidirectional)
 		(at 317.5 157.48 180)
 		(effects
@@ -7430,7 +7430,7 @@
 			)
 		)
 	)
-	(global_label "J1_MOD_TX_P"
+	(global_label "J1_USB3H_TX_N"
 		(shape bidirectional)
 		(at 187.96 144.78 180)
 		(effects
@@ -7452,7 +7452,7 @@
 			)
 		)
 	)
-	(global_label "J1_I2CB_SCL"
+	(global_label "J1_RK_GPIO0"
 		(shape bidirectional)
 		(at 317.5 116.84 180)
 		(effects
@@ -7474,7 +7474,7 @@
 			)
 		)
 	)
-	(global_label "J1_USB2H1_DP"
+	(global_label "J1_HDMI0_CLK_P"
 		(shape bidirectional)
 		(at 233.68 109.22 0)
 		(effects
@@ -7496,7 +7496,7 @@
 			)
 		)
 	)
-	(global_label "J1_MOD_RST_L"
+	(global_label "J1_SPI2_MISO"
 		(shape bidirectional)
 		(at 187.96 162.56 180)
 		(effects
@@ -7518,7 +7518,7 @@
 			)
 		)
 	)
-	(global_label "J1_EDP1_BL_PWM"
+	(global_label "J1_TC0_SBU1"
 		(shape bidirectional)
 		(at 104.14 134.62 0)
 		(effects
@@ -7540,7 +7540,7 @@
 			)
 		)
 	)
-	(global_label "J1_TC0_USB2_DM"
+	(global_label "J1_USB2H0_DP"
 		(shape bidirectional)
 		(at 58.42 160.02 180)
 		(effects
@@ -7562,7 +7562,7 @@
 			)
 		)
 	)
-	(global_label "J1_SPI2_MOSI"
+	(global_label "J1_CAN0_RX"
 		(shape bidirectional)
 		(at 363.22 129.54 0)
 		(effects
@@ -7584,7 +7584,7 @@
 			)
 		)
 	)
-	(global_label "J1_EDP1_TX1_N"
+	(global_label "J1_EDP1_TX0_P"
 		(shape bidirectional)
 		(at 58.42 127 180)
 		(effects
@@ -7606,7 +7606,7 @@
 			)
 		)
 	)
-	(global_label "J1_PCIE21_TX_N"
+	(global_label "J1_PCIE21_REFCLK_N"
 		(shape bidirectional)
 		(at 187.96 127 180)
 		(effects
@@ -7628,7 +7628,7 @@
 			)
 		)
 	)
-	(global_label "J1_MOD_CLKREQ_L"
+	(global_label "J1_RK_GPIO17"
 		(shape bidirectional)
 		(at 233.68 152.4 0)
 		(effects
@@ -7650,7 +7650,7 @@
 			)
 		)
 	)
-	(global_label "J1_RK_GPIO11"
+	(global_label "J1_USB2H1_VBUS_EN"
 		(shape bidirectional)
 		(at 363.22 147.32 0)
 		(effects
@@ -7672,7 +7672,7 @@
 			)
 		)
 	)
-	(global_label "J1_TC0_CC2"
+	(global_label "J1_MOD_PWR_EN"
 		(shape bidirectional)
 		(at 104.14 160.02 0)
 		(effects
@@ -7694,7 +7694,7 @@
 			)
 		)
 	)
-	(global_label "J1_HDMI0_TX2_N"
+	(global_label "J1_MOD_TX_P"
 		(shape bidirectional)
 		(at 58.42 111.76 180)
 		(effects
@@ -7716,7 +7716,7 @@
 			)
 		)
 	)
-	(global_label "J1_USB2H0_VBUS_EN"
+	(global_label "J1_I2CB_SCL"
 		(shape bidirectional)
 		(at 187.96 116.84 180)
 		(effects
@@ -7738,7 +7738,7 @@
 			)
 		)
 	)
-	(global_label "J1_RK_GPIO7"
+	(global_label "J1_UARTB_RX"
 		(shape bidirectional)
 		(at 363.22 142.24 0)
 		(effects
@@ -7760,7 +7760,7 @@
 			)
 		)
 	)
-	(global_label "J1_TC0_RX1_N"
+	(global_label "J1_EDP1_AUX_P"
 		(shape bidirectional)
 		(at 104.14 144.78 0)
 		(effects
@@ -7782,7 +7782,7 @@
 			)
 		)
 	)
-	(global_label "J1_USB3H_VBUS_OC_L"
+	(global_label "J1_HDMI0_CEC"
 		(shape bidirectional)
 		(at 233.68 104.14 0)
 		(effects
@@ -7804,7 +7804,7 @@
 			)
 		)
 	)
-	(global_label "J1_UARTA_RX"
+	(global_label "J1_EDP1_BL_PWM"
 		(shape bidirectional)
 		(at 363.22 104.14 0)
 		(effects
@@ -7826,7 +7826,7 @@
 			)
 		)
 	)
-	(global_label "J1_SPI2_CLK"
+	(global_label "J1_CAN0_TX"
 		(shape bidirectional)
 		(at 317.5 129.54 180)
 		(effects
@@ -7848,7 +7848,7 @@
 			)
 		)
 	)
-	(global_label "J1_HDMI0_CLK_N"
+	(global_label "J1_USB3H_RX_P"
 		(shape bidirectional)
 		(at 104.14 96.52 0)
 		(effects
@@ -7870,7 +7870,7 @@
 			)
 		)
 	)
-	(global_label "J1_UARTA_TX"
+	(global_label "J1_I2CD_SCL"
 		(shape bidirectional)
 		(at 317.5 104.14 180)
 		(effects
@@ -7892,7 +7892,7 @@
 			)
 		)
 	)
-	(global_label "J1_TC0_RX2_N"
+	(global_label "J1_EDP1_TX3_P"
 		(shape bidirectional)
 		(at 104.14 152.4 0)
 		(effects
@@ -7914,7 +7914,7 @@
 			)
 		)
 	)
-	(global_label "J1_HDMI0_DDC_SCL"
+	(global_label "J1_I2CB_SDA"
 		(shape bidirectional)
 		(at 104.14 101.6 0)
 		(effects
@@ -7936,7 +7936,7 @@
 			)
 		)
 	)
-	(global_label "J1_SPI1_CLK"
+	(global_label "J1_RK_GPIO14"
 		(shape bidirectional)
 		(at 317.5 124.46 180)
 		(effects
@@ -7958,7 +7958,7 @@
 			)
 		)
 	)
-	(global_label "J1_TC0_TX1_N"
+	(global_label "J1_TC0_USB2_DP"
 		(shape bidirectional)
 		(at 58.42 144.78 180)
 		(effects
@@ -7980,7 +7980,7 @@
 			)
 		)
 	)
-	(global_label "J1_HDMI0_TX1_P"
+	(global_label "J1_TC0_TX1_N"
 		(shape bidirectional)
 		(at 58.42 101.6 180)
 		(effects
@@ -8002,7 +8002,7 @@
 			)
 		)
 	)
-	(global_label "J1_I2CA_SCL"
+	(global_label "J1_RK_GPIO6"
 		(shape bidirectional)
 		(at 317.5 114.3 180)
 		(effects
@@ -8024,7 +8024,7 @@
 			)
 		)
 	)
-	(global_label "J1_UARTB_TX"
+	(global_label "J1_UARTC_TX"
 		(shape bidirectional)
 		(at 317.5 109.22 180)
 		(effects
@@ -8046,7 +8046,7 @@
 			)
 		)
 	)
-	(global_label "J1_SPI1_MISO"
+	(global_label "J1_I2CC_SCL"
 		(shape bidirectional)
 		(at 317.5 127 180)
 		(effects
@@ -8068,7 +8068,7 @@
 			)
 		)
 	)
-	(global_label "J1_I2CC_SCL"
+	(global_label "J1_RK_GPIO12"
 		(shape bidirectional)
 		(at 317.5 119.38 180)
 		(effects
@@ -8090,7 +8090,7 @@
 			)
 		)
 	)
-	(global_label "J1_EDP1_TX3_P"
+	(global_label "J1_TC0_RX2_N"
 		(shape bidirectional)
 		(at 104.14 116.84 0)
 		(effects
@@ -8112,7 +8112,7 @@
 			)
 		)
 	)
-	(global_label "J1_TC0_TX2_P"
+	(global_label "J1_HDMI0_TX2_P"
 		(shape bidirectional)
 		(at 58.42 149.86 180)
 		(effects
@@ -8134,7 +8134,7 @@
 			)
 		)
 	)
-	(global_label "J1_TC0_RX1_P"
+	(global_label "J1_EDP1_AUX_N"
 		(shape bidirectional)
 		(at 104.14 142.24 0)
 		(effects
@@ -8156,7 +8156,7 @@
 			)
 		)
 	)
-	(global_label "J1_RK_GPIO10"
+	(global_label "J1_USB2H0_VBUS_EN"
 		(shape bidirectional)
 		(at 317.5 147.32 180)
 		(effects
@@ -8178,7 +8178,7 @@
 			)
 		)
 	)
-	(global_label "J1_EDP1_AUX_P"
+	(global_label "J1_TC0_RX1_N"
 		(shape bidirectional)
 		(at 104.14 124.46 0)
 		(effects
@@ -8200,7 +8200,7 @@
 			)
 		)
 	)
-	(global_label "J1_USB3H_VBUS_EN"
+	(global_label "J1_MOD_PERST_L"
 		(shape bidirectional)
 		(at 187.96 106.68 180)
 		(effects
@@ -8244,7 +8244,7 @@
 			)
 		)
 	)
-	(global_label "J1_UARTB_RX"
+	(global_label "J1_UARTC_RX"
 		(shape bidirectional)
 		(at 363.22 109.22 0)
 		(effects
@@ -8266,7 +8266,7 @@
 			)
 		)
 	)
-	(global_label "J1_TC0_RX2_P"
+	(global_label "J1_EDP1_TX3_N"
 		(shape bidirectional)
 		(at 104.14 149.86 0)
 		(effects
@@ -8288,7 +8288,7 @@
 			)
 		)
 	)
-	(global_label "J1_CAN1_RX"
+	(global_label "J1_EDP1_BL_EN"
 		(shape bidirectional)
 		(at 363.22 101.6 0)
 		(effects
@@ -8310,7 +8310,7 @@
 			)
 		)
 	)
-	(global_label "J1_PCIE21_WAKE_L"
+	(global_label "J1_HDMI0_DDC_SCL"
 		(shape bidirectional)
 		(at 233.68 134.62 0)
 		(effects
@@ -8332,7 +8332,7 @@
 			)
 		)
 	)
-	(global_label "J1_PCIE21_TX_P"
+	(global_label "J1_PCIE21_REFCLK_P"
 		(shape bidirectional)
 		(at 187.96 124.46 180)
 		(effects
@@ -8354,7 +8354,7 @@
 			)
 		)
 	)
-	(global_label "J1_TC0_TX1_P"
+	(global_label "J1_TC0_USB2_DM"
 		(shape bidirectional)
 		(at 58.42 142.24 180)
 		(effects
@@ -8376,7 +8376,7 @@
 			)
 		)
 	)
-	(global_label "J1_RK_GPIO2"
+	(global_label "J1_UARTB_TX"
 		(shape bidirectional)
 		(at 317.5 137.16 180)
 		(effects
@@ -8398,7 +8398,7 @@
 			)
 		)
 	)
-	(global_label "J1_SPI1_CS0_L"
+	(global_label "J1_I2CC_SDA"
 		(shape bidirectional)
 		(at 363.22 127 0)
 		(effects
@@ -8420,7 +8420,7 @@
 			)
 		)
 	)
-	(global_label "J1_HDMI0_HPD"
+	(global_label "J1_PCIE21_WAKE_L"
 		(shape bidirectional)
 		(at 104.14 109.22 0)
 		(effects
@@ -8442,7 +8442,7 @@
 			)
 		)
 	)
-	(global_label "J1_USB2H0_DP"
+	(global_label "J1_HDMI0_TX0_P"
 		(shape bidirectional)
 		(at 187.96 109.22 180)
 		(effects
@@ -8464,7 +8464,7 @@
 			)
 		)
 	)
-	(global_label "J1_MOD_PERST_L"
+	(global_label "J1_PCIE21_PERST_L"
 		(shape bidirectional)
 		(at 187.96 160.02 180)
 		(effects
@@ -8508,7 +8508,7 @@
 			)
 		)
 	)
-	(global_label "J1_I2CD_SCL"
+	(global_label "J1_RK_GPIO16"
 		(shape bidirectional)
 		(at 317.5 121.92 180)
 		(effects
@@ -8530,7 +8530,7 @@
 			)
 		)
 	)
-	(global_label "J1_UARTA_RTS_L"
+	(global_label "J1_RK_GPIO8"
 		(shape bidirectional)
 		(at 317.5 106.68 180)
 		(effects
@@ -8552,7 +8552,7 @@
 			)
 		)
 	)
-	(global_label "J1_RK_GPIO8"
+	(global_label "J1_RK_GPIO2"
 		(shape bidirectional)
 		(at 317.5 144.78 180)
 		(effects
@@ -8574,7 +8574,7 @@
 			)
 		)
 	)
-	(global_label "J1_PCIE21_REFCLK_N"
+	(global_label "J1_PCIE21_TX_P"
 		(shape bidirectional)
 		(at 187.96 134.62 180)
 		(effects
@@ -8596,7 +8596,7 @@
 			)
 		)
 	)
-	(global_label "J1_USB3H_TX_P"
+	(global_label "J1_USB3H_DM"
 		(shape bidirectional)
 		(at 187.96 93.98 180)
 		(effects
@@ -8618,7 +8618,7 @@
 			)
 		)
 	)
-	(global_label "J1_EDP1_TX0_P"
+	(global_label "J1_EDP1_TX2_N"
 		(shape bidirectional)
 		(at 58.42 116.84 180)
 		(effects
@@ -8640,7 +8640,7 @@
 			)
 		)
 	)
-	(global_label "J1_UARTC_RX"
+	(global_label "J1_RK_GPIO1"
 		(shape bidirectional)
 		(at 363.22 111.76 0)
 		(effects
@@ -8662,7 +8662,7 @@
 			)
 		)
 	)
-	(global_label "J1_RK_GPIO16"
+	(global_label "J1_UARTA_TX"
 		(shape bidirectional)
 		(at 317.5 154.94 180)
 		(effects
@@ -8684,7 +8684,7 @@
 			)
 		)
 	)
-	(global_label "J1_TC0_USB2_DP"
+	(global_label "J1_USB2H0_DM"
 		(shape bidirectional)
 		(at 58.42 157.48 180)
 		(effects
@@ -8706,7 +8706,7 @@
 			)
 		)
 	)
-	(global_label "J1_CAN0_TX"
+	(global_label "J1_SPI2_CLK"
 		(shape bidirectional)
 		(at 317.5 99.06 180)
 		(effects
@@ -8728,7 +8728,7 @@
 			)
 		)
 	)
-	(global_label "J1_HDMI0_TX0_P"
+	(global_label "J1_TC0_TX2_N"
 		(shape bidirectional)
 		(at 58.42 93.98 180)
 		(effects
@@ -8750,7 +8750,7 @@
 			)
 		)
 	)
-	(global_label "J1_SPI2_CS0_L"
+	(global_label "J1_I2CA_SDA"
 		(shape bidirectional)
 		(at 363.22 132.08 0)
 		(effects
@@ -8772,7 +8772,7 @@
 			)
 		)
 	)
-	(global_label "J1_CAN1_TX"
+	(global_label "J1_RK_GPIO18"
 		(shape bidirectional)
 		(at 317.5 101.6 180)
 		(effects
@@ -8794,7 +8794,7 @@
 			)
 		)
 	)
-	(global_label "J1_RK_GPIO6"
+	(global_label "J1_SPI1_CLK"
 		(shape bidirectional)
 		(at 317.5 142.24 180)
 		(effects
@@ -8838,7 +8838,7 @@
 			)
 		)
 	)
-	(global_label "J1_UARTC_TX"
+	(global_label "J1_RK_GPIO10"
 		(shape bidirectional)
 		(at 317.5 111.76 180)
 		(effects
@@ -8882,7 +8882,7 @@
 			)
 		)
 	)
-	(global_label "J1_RK_GPIO12"
+	(global_label "J1_USB3H_VBUS_EN"
 		(shape bidirectional)
 		(at 317.5 149.86 180)
 		(effects
@@ -8904,7 +8904,7 @@
 			)
 		)
 	)
-	(global_label "J1_USB3H_DM"
+	(global_label "J1_HDMI0_TX1_N"
 		(shape bidirectional)
 		(at 187.96 104.14 180)
 		(effects
@@ -8926,7 +8926,7 @@
 			)
 		)
 	)
-	(global_label "J1_EDP1_BL_EN"
+	(global_label "J1_CAN1_RX"
 		(shape bidirectional)
 		(at 104.14 137.16 0)
 		(effects
@@ -8948,7 +8948,7 @@
 			)
 		)
 	)
-	(global_label "J1_SPI2_MISO"
+	(global_label "J1_I2CA_SCL"
 		(shape bidirectional)
 		(at 317.5 132.08 180)
 		(effects

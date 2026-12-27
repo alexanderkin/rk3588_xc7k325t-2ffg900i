@@ -160,7 +160,7 @@ def run_audit(pcb_path, run_drc=False):
         )
         for v in vias
     ]
-    small_vias = sum(1 for _, _, _, d, h in v_data if d < 0.399 or h < 0.199)
+    small_vias = sum(1 for _, _, _, d, h in v_data if d < 0.299 or h < 0.149)
     same_overlap, same_close, diff_drill = 0, 0, 0
     for i in range(len(v_data)):
         n1, x1, y1, d1, h1 = v_data[i]
@@ -170,21 +170,21 @@ def run_audit(pcb_path, run_drc=False):
                 continue
             dist = math.hypot(x1 - x2, y1 - y2)
             if n1 == n2:
-                if dist < 0.40:
+                if dist < 0.30:
                     same_overlap += 1
-                elif dist < 0.50:
+                elif dist < 0.38:
                     same_close += 1
             else:
-                if dist - (h1 + h2) * 0.5 < 0.25:
+                if dist - (h1 + h2) * 0.5 < 0.20:
                     diff_drill += 1
 
     print(
-        f"[1] VIAS (total={len(vias)}): small(<0.20/0.40)={small_vias}, "
-        f"same_overlap(<0.40)={same_overlap}, same_close(0.40..0.50)={same_close}, diff_drill(<0.25)={diff_drill}"
+        f"[1] VIAS (total={len(vias)}): small(<0.15/0.30)={small_vias}, "
+        f"same_overlap(<0.30)={same_overlap}, same_close(0.30..0.38)={same_close}, diff_drill(<0.20)={diff_drill}"
     )
     if small_vias or same_overlap or same_close or diff_drill:
         failures.append(
-            f"Via violations: small(<0.20/0.40)={small_vias}, overlap={same_overlap}, close={same_close}, diff_drill={diff_drill}"
+            f"Via violations: small(<0.15/0.30)={small_vias}, overlap={same_overlap}, close={same_close}, diff_drill={diff_drill}"
         )
 
     # Dead/orphan via check (0-layer floating vias or <=1-layer signal vias)

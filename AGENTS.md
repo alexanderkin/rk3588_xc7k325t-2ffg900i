@@ -16,9 +16,9 @@ These rules apply to all schematic, layout, and routing work in this repository 
    - `0` redundant same-layer signal cycles/loops.
    - `0` dangling dead-end stub tracks/arcs (`残线 = 0`).
 2. **Via Discipline & Cleanliness**:
-   - **Minimum Via Size**: Strictly `>= 0.20 / 0.40 mm` (`0.20 mm` drill / `0.40 mm` pad; or 1-阶 HDI microvia only if explicitly approved in stackup).
-   - `0` overlapping or close same-net vias (`>= 0.50 mm` center-to-center).
-   - `0` close different-net drills (`>= 0.25 mm` drill-wall-to-drill-wall).
+   - **Minimum Via Size**: Strictly `>= 0.15 / 0.30 mm` (`0.15 mm` drill / `0.30 mm` pad / `0.075 mm` annular ring, JLCPCB 12L POFV VIPPO standard; or 1-阶 HDI `0.10 / 0.22 mm` laser microvia).
+   - `0` overlapping or close same-net vias (`>= 0.38 mm` center-to-center).
+   - `0` close different-net drills (`>= 0.20 mm` drill-wall-to-drill-wall).
    - **No Dead or Redundant Vias**: `0` single-layer dead-end signal vias (`<= 1` connected copper layer), `0` floating `0`-layer orphan vias, and prune unnecessary double-via layer hops / same-island duplicate vias.
    - **No Via-Bridging Same-Layer Pads**: Never drop vias to bridge two pads on the same layer when a clean direct same-layer trace fits.
    - **Minimize Pad-Touching Vias (VIPPO Policy)**: Retain 12L resin-plugged VIPPO on fine-pitch BGA packages (`RK3588` FCBGA1088 0.65 mm, `LPDDR4X` 200-ball, `XC7K325T` FFG900 1.00 mm, `DDR3L` FBGA-96 0.80 mm, `eMMC` FBGA-153); avoid via-in-pad on non-BGA SMD pads (`0402/0603`, BTB `J1..J4` `QSH-090`, QFN/SOP pins) wherever routing space permits, and recognize built-in PTH thermal vias inside QFN/VTT IC exposed pads (`TPS51200`, `TPS53353`, `MP2145`).

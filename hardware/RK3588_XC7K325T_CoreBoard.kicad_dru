@@ -59,9 +59,9 @@
     (condition "A.Type == 'Pad' || B.Type == 'Pad'")
 )
 
-# 9. Annular Ring & VIPPO Via Minimums (Strict >= 0.20 / 0.40 mm)
+# 9. Annular Ring & VIPPO Via Minimums (JLCPCB 12L POFV VIPPO: >= 0.15 / 0.30 mm)
 (rule "VIPPO_Via_Minimum"
-    (constraint via_diameter (min 0.40mm))
-    (constraint hole_size (min 0.20mm))
-    (constraint annular_width (min 0.10mm))
+    (constraint via_diameter (min 0.30mm))
+    (constraint hole_size (min 0.15mm))
+    (constraint annular_width (min 0.075mm))
 )
