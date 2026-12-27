@@ -15,8 +15,9 @@ These rules apply to all schematic, layout, and routing work in this repository 
    - `0` same-net crossing, overlapping, or `0°` hairpin fold-back track pairs.
    - `0` redundant same-layer signal cycles/loops.
    - `0` dangling dead-end stub tracks/arcs (`残线 = 0`).
-2. **Via Discipline & Cleanliness**:
-   - **Minimum Via Size**: Strictly `>= 0.15 / 0.30 mm` (`0.15 mm` drill / `0.30 mm` pad / `0.075 mm` annular ring, JLCPCB 12L POFV VIPPO standard; or 1-阶 HDI `0.10 / 0.22 mm` laser microvia).
+2. **Via Discipline & Cleanliness (12-Layer Pure Through-Hole ONLY — STRICTLY NO HDI)**:
+   - **Hard Stackup & Process Constraint**: Strictly **12-layer pure through-hole** (`0.15/0.30 mm` JLCPCB 12L POFV VIPPO standard). **HDI (blind/buried/laser microvias) and >12 layers are STRICTLY FORBIDDEN**.
+   - **Minimum Via Size**: Strictly `>= 0.15 / 0.30 mm` (`0.15 mm` drill / `0.30 mm` pad / `0.075 mm` annular ring, pure through-hole only).
    - `0` overlapping or close same-net vias (`>= 0.38 mm` center-to-center).
    - `0` close different-net drills (`>= 0.20 mm` drill-wall-to-drill-wall).
    - **No Dead or Redundant Vias**: `0` single-layer dead-end signal vias (`<= 1` connected copper layer), `0` floating `0`-layer orphan vias, and prune unnecessary double-via layer hops / same-island duplicate vias.

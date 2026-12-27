@@ -47,9 +47,9 @@
     (condition "(A.NetClass == 'DDR3L_SE_50R' || A.NetClass == 'DDR3L_DIFF_100R' || A.NetClass == 'LPDDR4X_SE_40R' || A.NetClass == 'LPDDR4X_DIFF_80R') && (B.NetClass == 'DDR3L_SE_50R' || B.NetClass == 'DDR3L_DIFF_100R' || B.NetClass == 'LPDDR4X_SE_40R' || B.NetClass == 'LPDDR4X_DIFF_80R') && A.Type == 'Track' && B.Type == 'Track' && !A.isCoupledDiffPair(B)")
 )
 
-# 7. Fine-Pitch BGA / QFN / BTB Local Pad Neckdown Exemption (0.65mm RK3588 / 0.50mm QSH-090)
+# 7. Fine-Pitch BGA / QFN / BTB Local Pad Neckdown Exemption (0.65mm RK3588 / 0.35mm RK806 / 0.50mm QSH-090)
 (rule "FinePitch_Pad_Clearance"
-    (constraint clearance (min 0.085mm))
+    (constraint clearance (min 0.075mm))
     (condition "A.Type == 'Pad' || B.Type == 'Pad'")
 )
 
