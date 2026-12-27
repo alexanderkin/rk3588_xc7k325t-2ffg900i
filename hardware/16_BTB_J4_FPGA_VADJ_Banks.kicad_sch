@@ -5,7 +5,7 @@
 	(uuid "a084d58f-d0b9-57f4-a612-7b33efa54c9f")
 	(paper "A3")
 	(title_block
-		(title "16 - BTB J4 (Bottom, 180P): VADJ B13/15/16")
+		(title "16 - BTB J4 (Bottom, 180P): B17(3.3V) + VADJ_2 B15/16")
 		(date "2026-12-22")
 		(rev "V2.0")
 		(company "RK3588 + XC7K325T-2FFG900I CoreBoard")
@@ -5792,7 +5792,7 @@
 		)
 		(uuid "fedda171-8b2a-5f64-ab64-ba205922b645")
 	)
-	(global_label "B16_L21N_T3_DQS"
+	(global_label "B16_L20N_T3"
 		(shape bidirectional)
 		(at 363.22 142.24 0)
 		(effects
@@ -5836,7 +5836,7 @@
 			)
 		)
 	)
-	(global_label "B16_25"
+	(global_label "B16_0"
 		(shape bidirectional)
 		(at 363.22 162.56 0)
 		(effects
@@ -5858,7 +5858,7 @@
 			)
 		)
 	)
-	(global_label "B13_L14P_T2_SRCC"
+	(global_label "B17_L18P_T2"
 		(shape bidirectional)
 		(at 104.14 99.06 0)
 		(effects
@@ -5880,7 +5880,7 @@
 			)
 		)
 	)
-	(global_label "B13_L7N_T1"
+	(global_label "B17_L24N_T3"
 		(shape bidirectional)
 		(at 58.42 132.08 180)
 		(effects
@@ -5902,7 +5902,7 @@
 			)
 		)
 	)
-	(global_label "B16_L15N_T2_DQS"
+	(global_label "B16_L4N_T0"
 		(shape bidirectional)
 		(at 363.22 106.68 0)
 		(effects
@@ -5924,7 +5924,7 @@
 			)
 		)
 	)
-	(global_label "B13_L5N_T0"
+	(global_label "B17_L22N_T3"
 		(shape bidirectional)
 		(at 58.42 119.38 180)
 		(effects
@@ -5946,7 +5946,7 @@
 			)
 		)
 	)
-	(global_label "B15_L20P_T3_A20"
+	(global_label "B15_L18P_T2_A24"
 		(shape bidirectional)
 		(at 233.68 134.62 0)
 		(effects
@@ -5968,7 +5968,7 @@
 			)
 		)
 	)
-	(global_label "B13_L21N_T3_DQS"
+	(global_label "B17_L12N_T1_MRCC"
 		(shape bidirectional)
 		(at 104.14 142.24 0)
 		(effects
@@ -5990,7 +5990,7 @@
 			)
 		)
 	)
-	(global_label "B13_L2P_T0"
+	(global_label "B17_L20P_T3"
 		(shape bidirectional)
 		(at 58.42 99.06 180)
 		(effects
@@ -6012,7 +6012,7 @@
 			)
 		)
 	)
-	(global_label "B16_L23P_T3"
+	(global_label "B16_L18P_T2"
 		(shape bidirectional)
 		(at 363.22 152.4 0)
 		(effects
@@ -6056,7 +6056,7 @@
 			)
 		)
 	)
-	(global_label "B15_L4N_T0_AD9N"
+	(global_label "B15_L3N_T0_DQS_AD1N"
 		(shape bidirectional)
 		(at 187.96 114.3 180)
 		(effects
@@ -6078,7 +6078,7 @@
 			)
 		)
 	)
-	(global_label "B13_L20P_T3"
+	(global_label "B17_L2P_T0"
 		(shape bidirectional)
 		(at 104.14 134.62 0)
 		(effects
@@ -6100,7 +6100,7 @@
 			)
 		)
 	)
-	(global_label "B16_L3N_T0_DQS"
+	(global_label "B16_L12N_T1_MRCC"
 		(shape bidirectional)
 		(at 317.5 106.68 180)
 		(effects
@@ -6122,7 +6122,7 @@
 			)
 		)
 	)
-	(global_label "B13_L11N_T1_SRCC"
+	(global_label "B17_L10N_T1"
 		(shape bidirectional)
 		(at 58.42 154.94 180)
 		(effects
@@ -6144,7 +6144,7 @@
 			)
 		)
 	)
-	(global_label "B13_L1N_T0"
+	(global_label "B17_L15N_T2_DQS"
 		(shape bidirectional)
 		(at 58.42 96.52 180)
 		(effects
@@ -6166,7 +6166,7 @@
 			)
 		)
 	)
-	(global_label "B13_L15P_T2_DQS"
+	(global_label "B17_L5P_T0"
 		(shape bidirectional)
 		(at 104.14 104.14 0)
 		(effects
@@ -6188,7 +6188,7 @@
 			)
 		)
 	)
-	(global_label "B16_L10N_T1"
+	(global_label "B16_L15N_T2_DQS"
 		(shape bidirectional)
 		(at 317.5 149.86 180)
 		(effects
@@ -6210,7 +6210,7 @@
 			)
 		)
 	)
-	(global_label "B13_0"
+	(global_label "B17_0"
 		(shape bidirectional)
 		(at 58.42 162.56 180)
 		(effects
@@ -6232,7 +6232,7 @@
 			)
 		)
 	)
-	(global_label "B16_L14N_T2_SRCC"
+	(global_label "B16_L6N_T0_VREF"
 		(shape bidirectional)
 		(at 363.22 101.6 0)
 		(effects
@@ -6254,7 +6254,7 @@
 			)
 		)
 	)
-	(global_label "B15_L15N_T2_DQS_ADV_B"
+	(global_label "B15_L22N_T3_A16"
 		(shape bidirectional)
 		(at 233.68 106.68 0)
 		(effects
@@ -6276,7 +6276,7 @@
 			)
 		)
 	)
-	(global_label "B13_L19P_T3"
+	(global_label "B17_L6P_T0"
 		(shape bidirectional)
 		(at 104.14 129.54 0)
 		(effects
@@ -6298,7 +6298,7 @@
 			)
 		)
 	)
-	(global_label "B13_L21P_T3_DQS"
+	(global_label "B17_L12P_T1_MRCC"
 		(shape bidirectional)
 		(at 104.14 139.7 0)
 		(effects
@@ -6320,7 +6320,7 @@
 			)
 		)
 	)
-	(global_label "B13_L24P_T3"
+	(global_label "B17_L9P_T1_DQS"
 		(shape bidirectional)
 		(at 104.14 157.48 0)
 		(effects
@@ -6364,7 +6364,7 @@
 			)
 		)
 	)
-	(global_label "B15_L16P_T2_A28"
+	(global_label "B15_L20P_T3_A20"
 		(shape bidirectional)
 		(at 233.68 111.76 0)
 		(effects
@@ -6386,7 +6386,7 @@
 			)
 		)
 	)
-	(global_label "B15_L20N_T3_A19"
+	(global_label "B15_L18N_T2_A23"
 		(shape bidirectional)
 		(at 233.68 137.16 0)
 		(effects
@@ -6408,7 +6408,7 @@
 			)
 		)
 	)
-	(global_label "B15_L15P_T2_DQS"
+	(global_label "B15_L22P_T3_A17"
 		(shape bidirectional)
 		(at 233.68 104.14 0)
 		(effects
@@ -6430,7 +6430,7 @@
 			)
 		)
 	)
-	(global_label "B15_L3P_T0_DQS_AD1P"
+	(global_label "B15_L2P_T0_AD8P"
 		(shape bidirectional)
 		(at 187.96 104.14 180)
 		(effects
@@ -6452,7 +6452,7 @@
 			)
 		)
 	)
-	(global_label "B13_L12P_T1_MRCC"
+	(global_label "B17_L23P_T3"
 		(shape bidirectional)
 		(at 58.42 157.48 180)
 		(effects
@@ -6474,7 +6474,7 @@
 			)
 		)
 	)
-	(global_label "B16_L12P_T1_MRCC"
+	(global_label "B16_L17P_T2"
 		(shape bidirectional)
 		(at 317.5 157.48 180)
 		(effects
@@ -6496,7 +6496,7 @@
 			)
 		)
 	)
-	(global_label "B13_L12N_T1_MRCC"
+	(global_label "B17_L23N_T3"
 		(shape bidirectional)
 		(at 58.42 160.02 180)
 		(effects
@@ -6518,7 +6518,7 @@
 			)
 		)
 	)
-	(global_label "B15_L21N_T3_DQS_A18"
+	(global_label "B15_L16N_T2_A27"
 		(shape bidirectional)
 		(at 233.68 142.24 0)
 		(effects
@@ -6540,7 +6540,7 @@
 			)
 		)
 	)
-	(global_label "B13_L8P_T1"
+	(global_label "B17_L19P_T3"
 		(shape bidirectional)
 		(at 58.42 134.62 180)
 		(effects
@@ -6562,7 +6562,7 @@
 			)
 		)
 	)
-	(global_label "B15_L7P_T1_AD10P"
+	(global_label "B15_L10P_T1_AD4P"
 		(shape bidirectional)
 		(at 187.96 129.54 180)
 		(effects
@@ -6584,7 +6584,7 @@
 			)
 		)
 	)
-	(global_label "B15_L22P_T3_A17"
+	(global_label "B15_L14P_T2_SRCC"
 		(shape bidirectional)
 		(at 233.68 147.32 0)
 		(effects
@@ -6606,7 +6606,7 @@
 			)
 		)
 	)
-	(global_label "B13_L10N_T1"
+	(global_label "B17_L8N_T1"
 		(shape bidirectional)
 		(at 58.42 149.86 180)
 		(effects
@@ -6628,7 +6628,7 @@
 			)
 		)
 	)
-	(global_label "B16_L8P_T1"
+	(global_label "B16_L14P_T2_SRCC"
 		(shape bidirectional)
 		(at 317.5 134.62 180)
 		(effects
@@ -6650,7 +6650,7 @@
 			)
 		)
 	)
-	(global_label "B13_L4P_T0"
+	(global_label "B17_L13P_T2_MRCC"
 		(shape bidirectional)
 		(at 58.42 111.76 180)
 		(effects
@@ -6672,7 +6672,7 @@
 			)
 		)
 	)
-	(global_label "B16_L6N_T0_VREF"
+	(global_label "B16_L13N_T2_MRCC"
 		(shape bidirectional)
 		(at 317.5 124.46 180)
 		(effects
@@ -6694,7 +6694,7 @@
 			)
 		)
 	)
-	(global_label "B15_L14N_T2_SRCC"
+	(global_label "B15_L6N_T0_VREF"
 		(shape bidirectional)
 		(at 233.68 101.6 0)
 		(effects
@@ -6716,7 +6716,7 @@
 			)
 		)
 	)
-	(global_label "B15_L18N_T2_A23"
+	(global_label "B15_L21N_T3_DQS_A18"
 		(shape bidirectional)
 		(at 233.68 124.46 0)
 		(effects
@@ -6760,7 +6760,7 @@
 			)
 		)
 	)
-	(global_label "B15_L12P_T1_MRCC_AD5P"
+	(global_label "B15_L9P_T1_DQS_AD11P"
 		(shape bidirectional)
 		(at 187.96 157.48 180)
 		(effects
@@ -6782,7 +6782,7 @@
 			)
 		)
 	)
-	(global_label "B13_L13P_T2_MRCC"
+	(global_label "B17_L3P_T0_DQS"
 		(shape bidirectional)
 		(at 104.14 93.98 0)
 		(effects
@@ -6804,7 +6804,7 @@
 			)
 		)
 	)
-	(global_label "B15_L10P_T1_AD4P"
+	(global_label "B15_L13P_T2_MRCC"
 		(shape bidirectional)
 		(at 187.96 147.32 180)
 		(effects
@@ -6826,7 +6826,7 @@
 			)
 		)
 	)
-	(global_label "B13_L5P_T0"
+	(global_label "B17_L22P_T3"
 		(shape bidirectional)
 		(at 58.42 116.84 180)
 		(effects
@@ -6848,7 +6848,7 @@
 			)
 		)
 	)
-	(global_label "B15_L6P_T0"
+	(global_label "B15_L12P_T1_MRCC_AD5P"
 		(shape bidirectional)
 		(at 187.96 121.92 180)
 		(effects
@@ -6870,7 +6870,7 @@
 			)
 		)
 	)
-	(global_label "B15_L7N_T1_AD10N"
+	(global_label "B15_L10N_T1_AD4N"
 		(shape bidirectional)
 		(at 187.96 132.08 180)
 		(effects
@@ -6914,7 +6914,7 @@
 			)
 		)
 	)
-	(global_label "B16_L2N_T0"
+	(global_label "B16_L8N_T1"
 		(shape bidirectional)
 		(at 317.5 101.6 180)
 		(effects
@@ -6936,7 +6936,7 @@
 			)
 		)
 	)
-	(global_label "B16_L16N_T2"
+	(global_label "B16_L19N_T3_VREF"
 		(shape bidirectional)
 		(at 363.22 114.3 0)
 		(effects
@@ -6958,7 +6958,7 @@
 			)
 		)
 	)
-	(global_label "B13_L20N_T3"
+	(global_label "B17_L2N_T0"
 		(shape bidirectional)
 		(at 104.14 137.16 0)
 		(effects
@@ -6980,7 +6980,7 @@
 			)
 		)
 	)
-	(global_label "B13_L18P_T2"
+	(global_label "B17_L4P_T0"
 		(shape bidirectional)
 		(at 104.14 121.92 0)
 		(effects
@@ -7002,7 +7002,7 @@
 			)
 		)
 	)
-	(global_label "B13_L2N_T0"
+	(global_label "B17_L20N_T3"
 		(shape bidirectional)
 		(at 58.42 101.6 180)
 		(effects
@@ -7024,7 +7024,7 @@
 			)
 		)
 	)
-	(global_label "B15_L11N_T1_SRCC_AD12N"
+	(global_label "B15_L7N_T1_AD10N"
 		(shape bidirectional)
 		(at 187.96 154.94 180)
 		(effects
@@ -7046,7 +7046,7 @@
 			)
 		)
 	)
-	(global_label "B15_L1P_T0_AD0P"
+	(global_label "B15_L4P_T0_AD9P"
 		(shape bidirectional)
 		(at 187.96 93.98 180)
 		(effects
@@ -7068,7 +7068,7 @@
 			)
 		)
 	)
-	(global_label "B16_L3P_T0_DQS"
+	(global_label "B16_L12P_T1_MRCC"
 		(shape bidirectional)
 		(at 317.5 104.14 180)
 		(effects
@@ -7090,7 +7090,7 @@
 			)
 		)
 	)
-	(global_label "B15_L18P_T2_A24"
+	(global_label "B15_L21P_T3_DQS"
 		(shape bidirectional)
 		(at 233.68 121.92 0)
 		(effects
@@ -7112,7 +7112,7 @@
 			)
 		)
 	)
-	(global_label "B16_L15P_T2_DQS"
+	(global_label "B16_L4P_T0"
 		(shape bidirectional)
 		(at 363.22 104.14 0)
 		(effects
@@ -7134,7 +7134,7 @@
 			)
 		)
 	)
-	(global_label "B16_L23N_T3"
+	(global_label "B16_L18N_T2"
 		(shape bidirectional)
 		(at 363.22 154.94 0)
 		(effects
@@ -7156,7 +7156,7 @@
 			)
 		)
 	)
-	(global_label "B13_L16P_T2"
+	(global_label "B17_L1P_T0"
 		(shape bidirectional)
 		(at 104.14 111.76 0)
 		(effects
@@ -7178,7 +7178,7 @@
 			)
 		)
 	)
-	(global_label "B15_L5P_T0_AD2P"
+	(global_label "B15_L1P_T0_AD0P"
 		(shape bidirectional)
 		(at 187.96 116.84 180)
 		(effects
@@ -7200,7 +7200,7 @@
 			)
 		)
 	)
-	(global_label "B15_L22N_T3_A16"
+	(global_label "B15_L14N_T2_SRCC"
 		(shape bidirectional)
 		(at 233.68 149.86 0)
 		(effects
@@ -7222,7 +7222,7 @@
 			)
 		)
 	)
-	(global_label "B15_L12N_T1_MRCC_AD5N"
+	(global_label "B15_L9N_T1_DQS_AD11N"
 		(shape bidirectional)
 		(at 187.96 160.02 180)
 		(effects
@@ -7244,7 +7244,7 @@
 			)
 		)
 	)
-	(global_label "B16_L2P_T0"
+	(global_label "B16_L8P_T1"
 		(shape bidirectional)
 		(at 317.5 99.06 180)
 		(effects
@@ -7266,7 +7266,7 @@
 			)
 		)
 	)
-	(global_label "B16_L13P_T2_MRCC"
+	(global_label "B16_L2P_T0"
 		(shape bidirectional)
 		(at 363.22 93.98 0)
 		(effects
@@ -7288,7 +7288,7 @@
 			)
 		)
 	)
-	(global_label "B15_L9N_T1_DQS_AD11N"
+	(global_label "B15_L8N_T1_AD3N"
 		(shape bidirectional)
 		(at 187.96 142.24 180)
 		(effects
@@ -7310,7 +7310,7 @@
 			)
 		)
 	)
-	(global_label "B16_L11N_T1_SRCC"
+	(global_label "B16_L16N_T2"
 		(shape bidirectional)
 		(at 317.5 154.94 180)
 		(effects
@@ -7354,7 +7354,7 @@
 			)
 		)
 	)
-	(global_label "B13_L3P_T0_DQS"
+	(global_label "B17_L17P_T2"
 		(shape bidirectional)
 		(at 58.42 104.14 180)
 		(effects
@@ -7376,7 +7376,7 @@
 			)
 		)
 	)
-	(global_label "B16_L11P_T1_SRCC"
+	(global_label "B16_L16P_T2"
 		(shape bidirectional)
 		(at 317.5 152.4 180)
 		(effects
@@ -7398,7 +7398,7 @@
 			)
 		)
 	)
-	(global_label "B16_L20P_T3"
+	(global_label "B16_L21P_T3_DQS"
 		(shape bidirectional)
 		(at 363.22 134.62 0)
 		(effects
@@ -7420,7 +7420,7 @@
 			)
 		)
 	)
-	(global_label "B13_L23P_T3"
+	(global_label "B17_L7P_T1"
 		(shape bidirectional)
 		(at 104.14 152.4 0)
 		(effects
@@ -7442,7 +7442,7 @@
 			)
 		)
 	)
-	(global_label "B13_25"
+	(global_label "B17_25"
 		(shape bidirectional)
 		(at 104.14 162.56 0)
 		(effects
@@ -7464,7 +7464,7 @@
 			)
 		)
 	)
-	(global_label "B15_L8N_T1_AD3N"
+	(global_label "B15_L11N_T1_SRCC_AD12N"
 		(shape bidirectional)
 		(at 187.96 137.16 180)
 		(effects
@@ -7486,7 +7486,7 @@
 			)
 		)
 	)
-	(global_label "B13_L14N_T2_SRCC"
+	(global_label "B17_L18N_T2"
 		(shape bidirectional)
 		(at 104.14 101.6 0)
 		(effects
@@ -7530,7 +7530,7 @@
 			)
 		)
 	)
-	(global_label "B13_L4N_T0"
+	(global_label "B17_L13N_T2_MRCC"
 		(shape bidirectional)
 		(at 58.42 114.3 180)
 		(effects
@@ -7552,7 +7552,7 @@
 			)
 		)
 	)
-	(global_label "B15_L23P_T3_FOE_B"
+	(global_label "B15_L17P_T2_A26"
 		(shape bidirectional)
 		(at 233.68 152.4 0)
 		(effects
@@ -7574,7 +7574,7 @@
 			)
 		)
 	)
-	(global_label "B16_L4P_T0"
+	(global_label "B16_L10P_T1"
 		(shape bidirectional)
 		(at 317.5 111.76 180)
 		(effects
@@ -7596,7 +7596,7 @@
 			)
 		)
 	)
-	(global_label "B13_L8N_T1"
+	(global_label "B17_L19N_T3_VREF"
 		(shape bidirectional)
 		(at 58.42 137.16 180)
 		(effects
@@ -7618,7 +7618,7 @@
 			)
 		)
 	)
-	(global_label "B13_L22P_T3"
+	(global_label "B17_L11P_T1_SRCC"
 		(shape bidirectional)
 		(at 104.14 147.32 0)
 		(effects
@@ -7640,7 +7640,7 @@
 			)
 		)
 	)
-	(global_label "B13_L1P_T0"
+	(global_label "B17_L15P_T2_DQS"
 		(shape bidirectional)
 		(at 58.42 93.98 180)
 		(effects
@@ -7662,7 +7662,7 @@
 			)
 		)
 	)
-	(global_label "B16_L4N_T0"
+	(global_label "B16_L10N_T1"
 		(shape bidirectional)
 		(at 317.5 114.3 180)
 		(effects
@@ -7684,7 +7684,7 @@
 			)
 		)
 	)
-	(global_label "B16_L6P_T0"
+	(global_label "B16_L13P_T2_MRCC"
 		(shape bidirectional)
 		(at 317.5 121.92 180)
 		(effects
@@ -7706,7 +7706,7 @@
 			)
 		)
 	)
-	(global_label "B13_L11P_T1_SRCC"
+	(global_label "B17_L10P_T1"
 		(shape bidirectional)
 		(at 58.42 152.4 180)
 		(effects
@@ -7728,7 +7728,7 @@
 			)
 		)
 	)
-	(global_label "B15_L9P_T1_DQS_AD11P"
+	(global_label "B15_L8P_T1_AD3P"
 		(shape bidirectional)
 		(at 187.96 139.7 180)
 		(effects
@@ -7750,7 +7750,7 @@
 			)
 		)
 	)
-	(global_label "B15_L2P_T0_AD8P"
+	(global_label "B15_L5P_T0_AD2P"
 		(shape bidirectional)
 		(at 187.96 99.06 180)
 		(effects
@@ -7772,7 +7772,7 @@
 			)
 		)
 	)
-	(global_label "B15_L2N_T0_AD8N"
+	(global_label "B15_L5N_T0_AD2N"
 		(shape bidirectional)
 		(at 187.96 101.6 180)
 		(effects
@@ -7794,7 +7794,7 @@
 			)
 		)
 	)
-	(global_label "B13_L9P_T1_DQS"
+	(global_label "B17_L21P_T3_DQS"
 		(shape bidirectional)
 		(at 58.42 139.7 180)
 		(effects
@@ -7816,7 +7816,7 @@
 			)
 		)
 	)
-	(global_label "B15_L16N_T2_A27"
+	(global_label "B15_L20N_T3_A19"
 		(shape bidirectional)
 		(at 233.68 114.3 0)
 		(effects
@@ -7838,7 +7838,7 @@
 			)
 		)
 	)
-	(global_label "B15_L17P_T2_A26"
+	(global_label "B15_L24P_T3_RS1"
 		(shape bidirectional)
 		(at 233.68 116.84 0)
 		(effects
@@ -7860,7 +7860,7 @@
 			)
 		)
 	)
-	(global_label "B16_L16P_T2"
+	(global_label "B16_L19P_T3"
 		(shape bidirectional)
 		(at 363.22 111.76 0)
 		(effects
@@ -7882,7 +7882,7 @@
 			)
 		)
 	)
-	(global_label "B16_L14P_T2_SRCC"
+	(global_label "B16_L6P_T0"
 		(shape bidirectional)
 		(at 363.22 99.06 0)
 		(effects
@@ -7904,7 +7904,7 @@
 			)
 		)
 	)
-	(global_label "B13_L16N_T2"
+	(global_label "B17_L1N_T0"
 		(shape bidirectional)
 		(at 104.14 114.3 0)
 		(effects
@@ -7926,7 +7926,7 @@
 			)
 		)
 	)
-	(global_label "B13_L6N_T0_VREF"
+	(global_label "B17_L14N_T2_SRCC"
 		(shape bidirectional)
 		(at 58.42 124.46 180)
 		(effects
@@ -7948,7 +7948,7 @@
 			)
 		)
 	)
-	(global_label "B15_L24N_T3_RS0"
+	(global_label "B15_L15N_T2_DQS_ADV_B"
 		(shape bidirectional)
 		(at 233.68 160.02 0)
 		(effects
@@ -7970,7 +7970,7 @@
 			)
 		)
 	)
-	(global_label "B13_L22N_T3"
+	(global_label "B17_L11N_T1_SRCC"
 		(shape bidirectional)
 		(at 104.14 149.86 0)
 		(effects
@@ -8014,7 +8014,7 @@
 			)
 		)
 	)
-	(global_label "B15_L17N_T2_A25"
+	(global_label "B15_L24N_T3_RS0"
 		(shape bidirectional)
 		(at 233.68 119.38 0)
 		(effects
@@ -8036,7 +8036,7 @@
 			)
 		)
 	)
-	(global_label "B15_L8P_T1_AD3P"
+	(global_label "B15_L11P_T1_SRCC_AD12P"
 		(shape bidirectional)
 		(at 187.96 134.62 180)
 		(effects
@@ -8058,7 +8058,7 @@
 			)
 		)
 	)
-	(global_label "B13_L23N_T3"
+	(global_label "B17_L7N_T1"
 		(shape bidirectional)
 		(at 104.14 154.94 0)
 		(effects
@@ -8080,7 +8080,7 @@
 			)
 		)
 	)
-	(global_label "B13_L17P_T2"
+	(global_label "B17_L16P_T2"
 		(shape bidirectional)
 		(at 104.14 116.84 0)
 		(effects
@@ -8102,7 +8102,7 @@
 			)
 		)
 	)
-	(global_label "B15_L4P_T0_AD9P"
+	(global_label "B15_L3P_T0_DQS_AD1P"
 		(shape bidirectional)
 		(at 187.96 111.76 180)
 		(effects
@@ -8124,7 +8124,7 @@
 			)
 		)
 	)
-	(global_label "B15_L13N_T2_MRCC"
+	(global_label "B15_L19N_T3_A21_VREF"
 		(shape bidirectional)
 		(at 233.68 96.52 0)
 		(effects
@@ -8146,7 +8146,7 @@
 			)
 		)
 	)
-	(global_label "B15_L10N_T1_AD4N"
+	(global_label "B15_L13N_T2_MRCC"
 		(shape bidirectional)
 		(at 187.96 149.86 180)
 		(effects
@@ -8168,7 +8168,7 @@
 			)
 		)
 	)
-	(global_label "B16_L18N_T2"
+	(global_label "B16_L5N_T0"
 		(shape bidirectional)
 		(at 363.22 124.46 0)
 		(effects
@@ -8190,7 +8190,7 @@
 			)
 		)
 	)
-	(global_label "B13_L7P_T1"
+	(global_label "B17_L24P_T3"
 		(shape bidirectional)
 		(at 58.42 129.54 180)
 		(effects
@@ -8212,7 +8212,7 @@
 			)
 		)
 	)
-	(global_label "B16_L17N_T2"
+	(global_label "B16_L3N_T0_DQS"
 		(shape bidirectional)
 		(at 363.22 119.38 0)
 		(effects
@@ -8234,7 +8234,7 @@
 			)
 		)
 	)
-	(global_label "B16_L18P_T2"
+	(global_label "B16_L5P_T0"
 		(shape bidirectional)
 		(at 363.22 121.92 0)
 		(effects
@@ -8256,7 +8256,7 @@
 			)
 		)
 	)
-	(global_label "B13_L18N_T2"
+	(global_label "B17_L4N_T0"
 		(shape bidirectional)
 		(at 104.14 124.46 0)
 		(effects
@@ -8278,7 +8278,7 @@
 			)
 		)
 	)
-	(global_label "B15_L5N_T0_AD2N"
+	(global_label "B15_L1N_T0_AD0N"
 		(shape bidirectional)
 		(at 187.96 119.38 180)
 		(effects
@@ -8300,7 +8300,7 @@
 			)
 		)
 	)
-	(global_label "B15_L19P_T3_A22"
+	(global_label "B15_L23P_T3_FOE_B"
 		(shape bidirectional)
 		(at 233.68 129.54 0)
 		(effects
@@ -8344,7 +8344,7 @@
 			)
 		)
 	)
-	(global_label "B15_L13P_T2_MRCC"
+	(global_label "B15_L19P_T3_A22"
 		(shape bidirectional)
 		(at 233.68 93.98 0)
 		(effects
@@ -8366,7 +8366,7 @@
 			)
 		)
 	)
-	(global_label "B16_L5N_T0"
+	(global_label "B16_L11N_T1_SRCC"
 		(shape bidirectional)
 		(at 317.5 119.38 180)
 		(effects
@@ -8388,7 +8388,7 @@
 			)
 		)
 	)
-	(global_label "B16_L19P_T3"
+	(global_label "B16_L23P_T3"
 		(shape bidirectional)
 		(at 363.22 129.54 0)
 		(effects
@@ -8410,7 +8410,7 @@
 			)
 		)
 	)
-	(global_label "B16_L5P_T0"
+	(global_label "B16_L11P_T1_SRCC"
 		(shape bidirectional)
 		(at 317.5 116.84 180)
 		(effects
@@ -8432,7 +8432,7 @@
 			)
 		)
 	)
-	(global_label "B15_L6N_T0_VREF"
+	(global_label "B15_L12N_T1_MRCC_AD5N"
 		(shape bidirectional)
 		(at 187.96 124.46 180)
 		(effects
@@ -8454,7 +8454,7 @@
 			)
 		)
 	)
-	(global_label "B15_L11P_T1_SRCC_AD12P"
+	(global_label "B15_L7P_T1_AD10P"
 		(shape bidirectional)
 		(at 187.96 152.4 180)
 		(effects
@@ -8476,7 +8476,7 @@
 			)
 		)
 	)
-	(global_label "B16_0"
+	(global_label "B16_25"
 		(shape bidirectional)
 		(at 317.5 162.56 180)
 		(effects
@@ -8498,7 +8498,7 @@
 			)
 		)
 	)
-	(global_label "B16_L8N_T1"
+	(global_label "B16_L14N_T2_SRCC"
 		(shape bidirectional)
 		(at 317.5 137.16 180)
 		(effects
@@ -8520,7 +8520,7 @@
 			)
 		)
 	)
-	(global_label "B13_L3N_T0_DQS"
+	(global_label "B17_L17N_T2"
 		(shape bidirectional)
 		(at 58.42 106.68 180)
 		(effects
@@ -8564,7 +8564,7 @@
 			)
 		)
 	)
-	(global_label "B15_L1N_T0_AD0N"
+	(global_label "B15_L4N_T0_AD9N"
 		(shape bidirectional)
 		(at 187.96 96.52 180)
 		(effects
@@ -8586,7 +8586,7 @@
 			)
 		)
 	)
-	(global_label "B13_L9N_T1_DQS"
+	(global_label "B17_L21N_T3_DQS"
 		(shape bidirectional)
 		(at 58.42 142.24 180)
 		(effects
@@ -8608,7 +8608,7 @@
 			)
 		)
 	)
-	(global_label "B16_L17P_T2"
+	(global_label "B16_L3P_T0_DQS"
 		(shape bidirectional)
 		(at 363.22 116.84 0)
 		(effects
@@ -8630,7 +8630,7 @@
 			)
 		)
 	)
-	(global_label "B15_L24P_T3_RS1"
+	(global_label "B15_L15P_T2_DQS"
 		(shape bidirectional)
 		(at 233.68 157.48 0)
 		(effects
@@ -8652,7 +8652,7 @@
 			)
 		)
 	)
-	(global_label "B16_L10P_T1"
+	(global_label "B16_L15P_T2_DQS"
 		(shape bidirectional)
 		(at 317.5 147.32 180)
 		(effects
@@ -8674,7 +8674,7 @@
 			)
 		)
 	)
-	(global_label "B16_L19N_T3_VREF"
+	(global_label "B16_L23N_T3"
 		(shape bidirectional)
 		(at 363.22 132.08 0)
 		(effects
@@ -8718,7 +8718,7 @@
 			)
 		)
 	)
-	(global_label "B16_L21P_T3_DQS"
+	(global_label "B16_L20P_T3"
 		(shape bidirectional)
 		(at 363.22 139.7 0)
 		(effects
@@ -8740,7 +8740,7 @@
 			)
 		)
 	)
-	(global_label "B13_L19N_T3_VREF"
+	(global_label "B17_L6N_T0_VREF"
 		(shape bidirectional)
 		(at 104.14 132.08 0)
 		(effects
@@ -8762,7 +8762,7 @@
 			)
 		)
 	)
-	(global_label "B15_L3N_T0_DQS_AD1N"
+	(global_label "B15_L2N_T0_AD8N"
 		(shape bidirectional)
 		(at 187.96 106.68 180)
 		(effects
@@ -8784,7 +8784,7 @@
 			)
 		)
 	)
-	(global_label "B13_L24N_T3"
+	(global_label "B17_L9N_T1_DQS"
 		(shape bidirectional)
 		(at 104.14 160.02 0)
 		(effects
@@ -8828,7 +8828,7 @@
 			)
 		)
 	)
-	(global_label "B13_L13N_T2_MRCC"
+	(global_label "B17_L3N_T0_DQS"
 		(shape bidirectional)
 		(at 104.14 96.52 0)
 		(effects
@@ -8850,7 +8850,7 @@
 			)
 		)
 	)
-	(global_label "B13_L10P_T1"
+	(global_label "B17_L8P_T1"
 		(shape bidirectional)
 		(at 58.42 147.32 180)
 		(effects
@@ -8872,7 +8872,7 @@
 			)
 		)
 	)
-	(global_label "B13_L15N_T2_DQS"
+	(global_label "B17_L5N_T0"
 		(shape bidirectional)
 		(at 104.14 106.68 0)
 		(effects
@@ -8894,7 +8894,7 @@
 			)
 		)
 	)
-	(global_label "B16_L13N_T2_MRCC"
+	(global_label "B16_L2N_T0"
 		(shape bidirectional)
 		(at 363.22 96.52 0)
 		(effects
@@ -8916,7 +8916,7 @@
 			)
 		)
 	)
-	(global_label "B16_L12N_T1_MRCC"
+	(global_label "B16_L17N_T2"
 		(shape bidirectional)
 		(at 317.5 160.02 180)
 		(effects
@@ -8938,7 +8938,7 @@
 			)
 		)
 	)
-	(global_label "B15_L19N_T3_A21_VREF"
+	(global_label "B15_L23N_T3_FWE_B"
 		(shape bidirectional)
 		(at 233.68 132.08 0)
 		(effects
@@ -8960,7 +8960,7 @@
 			)
 		)
 	)
-	(global_label "B15_L21P_T3_DQS"
+	(global_label "B15_L16P_T2_A28"
 		(shape bidirectional)
 		(at 233.68 139.7 0)
 		(effects
@@ -8982,7 +8982,7 @@
 			)
 		)
 	)
-	(global_label "B13_L17N_T2"
+	(global_label "B17_L16N_T2"
 		(shape bidirectional)
 		(at 104.14 119.38 0)
 		(effects
@@ -9004,7 +9004,7 @@
 			)
 		)
 	)
-	(global_label "B15_L23N_T3_FWE_B"
+	(global_label "B15_L17N_T2_A25"
 		(shape bidirectional)
 		(at 233.68 154.94 0)
 		(effects
@@ -9026,7 +9026,7 @@
 			)
 		)
 	)
-	(global_label "B16_L20N_T3"
+	(global_label "B16_L21N_T3_DQS"
 		(shape bidirectional)
 		(at 363.22 137.16 0)
 		(effects
@@ -9048,7 +9048,7 @@
 			)
 		)
 	)
-	(global_label "B13_L6P_T0"
+	(global_label "B17_L14P_T2_SRCC"
 		(shape bidirectional)
 		(at 58.42 121.92 180)
 		(effects
@@ -9070,7 +9070,7 @@
 			)
 		)
 	)
-	(global_label "B15_L14P_T2_SRCC"
+	(global_label "B15_L6P_T0"
 		(shape bidirectional)
 		(at 233.68 99.06 0)
 		(effects
