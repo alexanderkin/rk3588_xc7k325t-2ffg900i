@@ -437,9 +437,10 @@ def run_audit(pcb_path, run_drc=False):
             print("    DANGLING_STUB:", x)
 
     # ------------------------------------------------------------------
-    # 5. PAD-CENTER TERMINATION AUDIT (grouped by footprint + pad number)
+    # 5. PAD-CENTER TERMINATION AUDIT (ZERO LOOPHOLES: exact center <=0.015mm
+    #    for EVERY pad incl. large pads, plus 0 degree-1 pad-boundary stops!)
     # ------------------------------------------------------------------
-    centered_pads, off_center_pads = 0, []
+    centered_pads, off_center_pads, deg1_edge_stops = 0, [], []
     for fp in footprints:
         pads_by_num = defaultdict(list)
         for pad in fp.Pads():
@@ -447,27 +448,36 @@ def run_audit(pcb_path, run_drc=False):
                 pads_by_num[pad.GetNumber()].append(pad)
         for pnum, plist in pads_by_num.items():
             net = plist[0].GetNetname()
+            vlist_net = vias_by_net_stub.get(net, ())
             for lay in (pcbnew.F_Cu, pcbnew.B_Cu):
                 sub_on_lay = [p for p in plist if p.IsOnLayer(lay)]
                 if not sub_on_lay:
                     continue
+                segs_nl = nl_segs.get((net, lay), ())
+                arcs_nl = nl_arcs.get((net, lay), ())
                 touched = False
                 at_center = False
                 best_d = 999.0
-                max_dim = 0.0
                 for pad in sub_on_lay:
                     px, py = to_mm(pad.GetPosition().x), to_mm(pad.GetPosition().y)
-                    sx, sy = to_mm(pad.GetSize().x), to_mm(pad.GetSize().y)
-                    max_dim = max(max_dim, sx, sy)
-                    rot = pad.GetOrientationDegrees() % 180
-                    hx, hy = (sy * 0.5, sx * 0.5) if abs(rot - 90) < 45 else (sx * 0.5, sy * 0.5)
-                    for idx, a1, a2, w in nl_segs.get((net, lay), ()):
+                    bb = pad.GetBoundingBox()
+                    x0, y0, x1, y1 = to_mm(bb.GetLeft()), to_mm(bb.GetTop()), to_mm(bb.GetRight()), to_mm(bb.GetBottom())
+                    hx, hy = (x1 - x0) * 0.5, (y1 - y0) * 0.5
+                    for idx, a1, a2, w in segs_nl:
                         if idx in gusset_ids:
                             continue
-                        if (
-                            (abs(a1[0] - px) <= hx + w * 0.5 + 0.02 and abs(a1[1] - py) <= hy + w * 0.5 + 0.02)
-                            or (abs(a2[0] - px) <= hx + w * 0.5 + 0.02 and abs(a2[1] - py) <= hy + w * 0.5 + 0.02)
-                        ):
+                        if max(a1[0], a2[0]) < x0 - w * 0.5 - 0.02 or min(a1[0], a2[0]) > x1 + w * 0.5 + 0.02:
+                            continue
+                        if max(a1[1], a2[1]) < y0 - w * 0.5 - 0.02 or min(a1[1], a2[1]) > y1 + w * 0.5 + 0.02:
+                            continue
+                        in_a1 = (abs(a1[0] - px) <= hx + w * 0.5 + 0.01 and abs(a1[1] - py) <= hy + w * 0.5 + 0.01)
+                        in_a2 = (abs(a2[0] - px) <= hx + w * 0.5 + 0.01 and abs(a2[1] - py) <= hy + w * 0.5 + 0.01)
+                        dx_s, dy_s = a2[0] - a1[0], a2[1] - a1[1]
+                        l2_s = dx_s * dx_s + dy_s * dy_s
+                        t_s = max(0.0, min(1.0, ((px - a1[0]) * dx_s + (py - a1[1]) * dy_s) / l2_s)) if l2_s > 1e-12 else 0.0
+                        cx_s, cy_s = a1[0] + t_s * dx_s, a1[1] + t_s * dy_s
+                        in_mid = (abs(cx_s - px) <= hx + w * 0.5 and abs(cy_s - py) <= hy + w * 0.5)
+                        if in_a1 or in_a2 or in_mid:
                             touched = True
                             d_center = min(
                                 math.hypot(a1[0] - px, a1[1] - py),
@@ -478,20 +488,39 @@ def run_audit(pcb_path, run_drc=False):
                                 best_d = d_center
                             if d_center <= 0.015:
                                 at_center = True
-                                break
-                    if at_center:
-                        break
+                            # Check for true degree-1 endpoint stopping off-center inside pad boundary!
+                            for pt_e, is_in in ((a1, in_a1), (a2, in_a2)):
+                                if not is_in:
+                                    continue
+                                d_e = math.hypot(pt_e[0] - px, pt_e[1] - py)
+                                if d_e <= 0.015:
+                                    continue
+                                conn_other = any(
+                                    j != idx and pt_seg_dist(pt_e[0], pt_e[1], oa1, oa2) <= 0.015
+                                    for j, oa1, oa2, _ in segs_nl
+                                ) or any(
+                                    math.hypot(pt_e[0] - ap1[0], pt_e[1] - ap1[1]) <= 0.015
+                                    or math.hypot(pt_e[0] - ap2[0], pt_e[1] - ap2[1]) <= 0.015
+                                    for _, ap1, _, ap2, _, _ in arcs_nl
+                                ) or any(
+                                    math.hypot(pt_e[0] - vx, pt_e[1] - vy) <= 0.05
+                                    for vx, vy, _ in vlist_net
+                                )
+                                if not conn_other:
+                                    deg1_edge_stops.append((f"{fp.GetReference()}.{pnum}", net, board.GetLayerName(lay), round(d_e, 3), pt_key(pt_e)))
                 if touched:
-                    if at_center or (max_dim > 1.5 and best_d <= max_dim * 0.25):
+                    if at_center:
                         centered_pads += 1
                     else:
-                        off_center_pads.append((f"{fp.GetReference()}.{pnum}", net, round(best_d, 3)))
+                        off_center_pads.append((f"{fp.GetReference()}.{pnum}", net, board.GetLayerName(lay), round(best_d, 3)))
 
-    print(f"[3] PAD-CENTER TERMINATION: centered={centered_pads}, off_center={len(off_center_pads)}")
-    if off_center_pads:
-        failures.append(f"Off-center pad terminations: {len(off_center_pads)}")
+    print(f"[3] PAD-CENTER TERMINATION: centered={centered_pads}, off_center={len(off_center_pads)}, deg1_edge_stops={len(deg1_edge_stops)}")
+    if off_center_pads or deg1_edge_stops:
+        failures.append(f"Off-center pad terminations: off_center={len(off_center_pads)}, deg1_edge_stops={len(deg1_edge_stops)}")
         for x in off_center_pads[:10]:
             print("    OFF-CENTER:", x)
+        for x in deg1_edge_stops[:10]:
+            print("    DEG1-EDGE-STOP:", x)
 
     # ------------------------------------------------------------------
     # 6. TRACK WIDTH CONTINUITY
