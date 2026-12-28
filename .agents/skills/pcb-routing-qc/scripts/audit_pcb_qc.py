@@ -189,18 +189,30 @@ def run_audit(pcb_path, run_drc=False):
 
     # Dead/orphan via check (0-layer floating vias or <=1-layer signal vias)
     plane_nets = {
-        "GND", "VIN_12V", "12V_MAIN", "SYS_5V", "FPGA_VCCINT", "FPGA_1V8",
-        "FPGA_VCCAUX_IO", "FPGA_DDR3L_1V35", "FPGA_VCCO_3V3", "FPGA_VADJ_1",
-        "FPGA_VADJ_2", "MGTAVCC", "MGTAVTT", "MGTVCCAUX", "MGT_PRE_1V35",
-        "MGT_PRE_1V55", "DDR3_VTT", "DDR3_VREF", "VDD_CPU_BIG0_S0",
-        "VDD_CPU_BIG1_S0", "VDD_CPU_LIT_S0", "VDD_NPU_S0", "VDD_GPU_S0",
-        "VDD_LOGIC_S0", "VDD_DDR_S0", "VDDQ_DDR_S0", "VDD2_DDR_S3",
-        "VDD_VDENC_S0", "VCC_3V3_S3", "VCC_3V3_S0", "VCC_1V8_S3", "VCC_1V8_S0",
-        "VCC_1V1_NLDO_S3", "VCC_3V3_SB", "VCC1V8_PMU_DDR_S3", "VCC_0V75_S3",
-        "VCC_0V85_S0", "VCC_2V0_PLDO_S3", "VCCA_1V8_S0", "VCCA_3V3_S0",
-        "VCC_0V6_DDR_S3", "VDD_0V75_S0", "AVDD_0V75_S0", "AVDD_1V8_S0",
-        "RTC_VDD", "FTDI_3V3", "FTDI_VCORE", "PHY1_DVDD10", "PHY2_DVDD10",
+        "GND", "GNDADC", "VIN_12V", "12V_MAIN", "VIN_12V_SW", "SYS_5V",
+        "FPGA_VCCINT", "FPGA_VCCO_3V3", "FPGA_1V8", "FPGA_DDR3L", "FPGA_DDR3L_1V35",
+        "FPGA_VCCAUX_IO", "FPGA_VCCADC", "FPGA_VADJ_1", "FPGA_VADJ_2",
+        "DDR3L_VTT", "DDR3L_VREF", "DDR3_VTT", "DDR3_VREF",
+        "MGTAVCC", "MGTAVTT", "MGTVCCAUX", "MGT_PRE_1V35", "MGT_PRE_1V55",
+        "MGTAVCC_Q115", "MGTAVCC_Q116", "MGTAVCC_Q117", "MGTAVCC_Q118",
+        "MGTAVTT_Q115", "MGTAVTT_Q116", "MGTAVTT_Q117", "MGTAVTT_Q118",
+        "VDD_CPU_BIG0_S0", "VDD_CPU_BIG1_S0", "VDD_CPU_LIT_S0", "VDD_NPU_S0",
+        "VDD_GPU_S0", "VDD_LOG_S0", "VDD_LOGIC_S0", "VDD_DDR_S0", "VDDQ_DDR_S0",
+        "VDD2_DDR_S3", "VDD_VDENC_S0", "VDD_0V75_S0", "VDD_0V75_S3",
+        "VCC_3V3_S3", "VCC_3V3_S0", "VCC_1V8_S3", "VCC_1V8_S0", "VCC_1V1_NLDO_S3",
+        "VCC_3V3_SB", "3V3_SB", "VCC1V8_PMU_DDR_S3", "VCC_0V75_S3", "VCC_0V85_S0",
+        "VCC_2V0_PLDO_S3", "VCCA_1V8_S0", "VCCA_3V3_S0", "VCC_0V6_DDR_S3",
+        "VDDA_0V75_S0", "VDDA_0V85_S0", "VDDA_1V2_S0", "VDDA_DDR_PLL_S0",
+        "AVDD_0V75_S0", "AVDD_1V8_S0", "RTC_VDD", "FTDI_3V3", "FTDI_VCORE",
+        "PHY1_AVDD10", "PHY2_AVDD10", "PHY1_DVDD10", "PHY2_DVDD10",
     }
+    zones_by_net = defaultdict(list)
+    zones_by_nl = defaultdict(list)
+    for z in board.Zones():
+        zn = z.GetNetname()
+        if zn:
+            zones_by_net[zn].append(z)
+            zones_by_nl[(zn, z.GetLayer())].append(z)
     tr_by_net_v = defaultdict(list)
     for tr in tracks:
         tr_by_net_v[tr.GetNetname()].append((tr.GetLayer(), (to_mm(tr.GetStart().x), to_mm(tr.GetStart().y)), (to_mm(tr.GetEnd().x), to_mm(tr.GetEnd().y))))
@@ -237,6 +249,11 @@ def run_audit(pcb_path, run_drc=False):
         for px, py, hx, hy, plays in pads_by_net_v.get(net, ()):
             if abs(vx - px) <= hx + 0.20 and abs(vy - py) <= hy + 0.20:
                 lays.update(plays)
+        if net in zones_by_net:
+            vp = pcbnew.VECTOR2I(pcbnew.FromMM(vx), pcbnew.FromMM(vy))
+            for z in zones_by_net[net]:
+                if z.HitTestFilledArea(z.GetLayer(), vp, 0):
+                    lays.add(z.GetLayer())
         if net in plane_nets or net.startswith("GND"):
             if len(lays) == 0:
                 orphan_plane_vias += 1
@@ -317,7 +334,7 @@ def run_audit(pcb_path, run_drc=False):
     pwr_prefixes = ("GND", "+", "V_", "VBUS", "VCC", "VADJ", "3V3", "MGT", "PL_DDRVTT", "PS_DDRVTT", "PL_VTT", "PS_VTT", "PHY_VDD")
     cycle_nets = set()
     for (net, lay), lst in nl_segs.items():
-        if any(net.startswith(p) for p in pwr_prefixes):
+        if net in plane_nets or any(net.startswith(p) for p in pwr_prefixes):
             continue
         parent = {}
 
@@ -371,6 +388,12 @@ def run_audit(pcb_path, run_drc=False):
             for vx, vy, vr in vlist_n:
                 if math.hypot(px - vx, py - vy) <= vr + 0.06:
                     return True
+            zlist_nl = zones_by_nl.get((net, lay), ())
+            if zlist_nl:
+                pt_i = pcbnew.VECTOR2I(pcbnew.FromMM(px), pcbnew.FromMM(py))
+                for z in zlist_nl:
+                    if z.HitTestFilledArea(lay, pt_i, 0):
+                        return True
             for s_idx, a1, a2, _ in segs_nl:
                 if s_idx == skip_seg_idx:
                     continue
