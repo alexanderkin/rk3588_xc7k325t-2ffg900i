@@ -438,9 +438,10 @@ def run_audit(pcb_path, run_drc=False):
 
     # ------------------------------------------------------------------
     # 5. PAD-CENTER TERMINATION AUDIT (ZERO LOOPHOLES: exact center <=0.015mm
-    #    for EVERY pad incl. large pads, plus 0 degree-1 pad-boundary stops!)
+    #    for EVERY pad incl. large pads, 0 degree-1 pad-boundary stops,
+    #    and 0 pass-through off-center pad-edge grazes on non-EPAD/blade pads!)
     # ------------------------------------------------------------------
-    centered_pads, off_center_pads, deg1_edge_stops = 0, [], []
+    centered_pads, off_center_pads, deg1_edge_stops, passthru_grazes = 0, [], [], []
     for fp in footprints:
         pads_by_num = defaultdict(list)
         for pad in fp.Pads():
@@ -460,6 +461,9 @@ def run_audit(pcb_path, run_drc=False):
                 best_d = 999.0
                 for pad in sub_on_lay:
                     px, py = to_mm(pad.GetPosition().x), to_mm(pad.GetPosition().y)
+                    sx_p, sy_p = to_mm(pad.GetSize().x), to_mm(pad.GetSize().y)
+                    ang_p = pad.GetOrientation().AsRadians()
+                    is_circ_p = (pad.GetShape() == pcbnew.PAD_SHAPE_CIRCLE) or (abs(sx_p - sy_p) < 0.01 and pad.GetShape() == pcbnew.PAD_SHAPE_OVAL)
                     bb = pad.GetBoundingBox()
                     x0, y0, x1, y1 = to_mm(bb.GetLeft()), to_mm(bb.GetTop()), to_mm(bb.GetRight()), to_mm(bb.GetBottom())
                     hx, hy = (x1 - x0) * 0.5, (y1 - y0) * 0.5
@@ -488,6 +492,36 @@ def run_audit(pcb_path, run_drc=False):
                                 best_d = d_center
                             if d_center <= 0.015:
                                 at_center = True
+                            # Check pass-through off-center pad-edge grazing on non-EPAD/blade pads (max_dim < 2.0mm)!
+                            if max(sx_p, sy_p) < 2.0 and d_center > 0.025:
+                                ca_p, sa_p = math.cos(-ang_p), math.sin(-ang_p)
+                                la1 = ((a1[0] - px) * ca_p - (a1[1] - py) * sa_p, (a1[0] - px) * sa_p + (a1[1] - py) * ca_p)
+                                la2 = ((a2[0] - px) * ca_p - (a2[1] - py) * sa_p, (a2[0] - px) * sa_p + (a2[1] - py) * ca_p)
+                                hx_l, hy_l = sx_p * 0.5 + 0.015, sy_p * 0.5 + 0.015
+                                e1_in = (math.hypot(*la1) <= hx_l) if is_circ_p else (abs(la1[0]) <= hx_l and abs(la1[1]) <= hy_l)
+                                e2_in = (math.hypot(*la2) <= hx_l) if is_circ_p else (abs(la2[0]) <= hx_l and abs(la2[1]) <= hy_l)
+                                if (not e1_in) and (not e2_in):
+                                    # Exact segment-vs-pad body intersection in local coords
+                                    if is_circ_p:
+                                        body_hit = (d_center <= hx_l)
+                                    else:
+                                        tmin, tmax = 0.0, 1.0
+                                        body_hit = True
+                                        for p0_l, dd_l, hh_l in ((la1[0], la2[0] - la1[0], hx_l), (la1[1], la2[1] - la1[1], hy_l)):
+                                            if abs(dd_l) < 1e-12:
+                                                if abs(p0_l) > hh_l:
+                                                    body_hit = False
+                                                    break
+                                            else:
+                                                tt1, tt2 = (-hh_l - p0_l) / dd_l, (hh_l - p0_l) / dd_l
+                                                if tt1 > tt2:
+                                                    tt1, tt2 = tt2, tt1
+                                                tmin, tmax = max(tmin, tt1), min(tmax, tt2)
+                                                if tmin > tmax:
+                                                    body_hit = False
+                                                    break
+                                    if body_hit:
+                                        passthru_grazes.append((f"{fp.GetReference()}.{pnum}", net, board.GetLayerName(lay), round(d_center, 3), pt_key(a1), pt_key(a2)))
                             # Check for true degree-1 endpoint stopping off-center inside pad boundary!
                             for pt_e, is_in in ((a1, in_a1), (a2, in_a2)):
                                 if not is_in:
@@ -514,13 +548,15 @@ def run_audit(pcb_path, run_drc=False):
                     else:
                         off_center_pads.append((f"{fp.GetReference()}.{pnum}", net, board.GetLayerName(lay), round(best_d, 3)))
 
-    print(f"[3] PAD-CENTER TERMINATION: centered={centered_pads}, off_center={len(off_center_pads)}, deg1_edge_stops={len(deg1_edge_stops)}")
-    if off_center_pads or deg1_edge_stops:
-        failures.append(f"Off-center pad terminations: off_center={len(off_center_pads)}, deg1_edge_stops={len(deg1_edge_stops)}")
+    print(f"[3] PAD-CENTER TERMINATION: centered={centered_pads}, off_center={len(off_center_pads)}, deg1_edge_stops={len(deg1_edge_stops)}, passthru_grazes={len(passthru_grazes)}")
+    if off_center_pads or deg1_edge_stops or passthru_grazes:
+        failures.append(f"Off-center pad terminations: off_center={len(off_center_pads)}, deg1_edge_stops={len(deg1_edge_stops)}, passthru_grazes={len(passthru_grazes)}")
         for x in off_center_pads[:10]:
             print("    OFF-CENTER:", x)
         for x in deg1_edge_stops[:10]:
             print("    DEG1-EDGE-STOP:", x)
+        for x in passthru_grazes[:10]:
+            print("    PASSTHRU-GRAZE:", x)
 
     # ------------------------------------------------------------------
     # 6. TRACK WIDTH CONTINUITY
@@ -700,8 +736,8 @@ def run_audit(pcb_path, run_drc=False):
             v_cnt = len(drc_data.get("violations", []))
             u_cnt = len(drc_data.get("unconnected_items", []))
             print(f"[7] KICAD 10 DRC: violations={v_cnt}, unconnected_items={u_cnt}")
-            if v_cnt > 0:
-                failures.append(f"KiCad 10 DRC violations: {v_cnt}")
+            if v_cnt > 0 or u_cnt > 0:
+                failures.append(f"KiCad 10 DRC violations={v_cnt}, unconnected_items={u_cnt}")
 
     # ------------------------------------------------------------------
     # 8. TRUE SIGNAL CONNECTIVITY AUDIT (non-plane nets with >=2 pins)
