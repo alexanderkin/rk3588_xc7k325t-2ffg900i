@@ -1,0 +1,331 @@
+{
+  "Header": {
+    "GenerationSoftware": {
+      "Vendor": "KiCad",
+      "Application": "Pcbnew",
+      "Version": "10.0.8"
+    },
+    "CreationDate": "2026-12-30T00:52:59+08:00"
+  },
+  "GeneralSpecs": {
+    "ProjectId": {
+      "Name": "RK3588_XC7K325T_CoreBoard",
+      "GUID": "524b3335-3838-45f5-9843-374b33323554",
+      "Revision": "V2.0-Stage4"
+    },
+    "Size": {
+      "X": 126.15,
+      "Y": 98.15
+    },
+    "LayerNumber": 12,
+    "BoardThickness": 2.0,
+    "Finish": "ENIG",
+    "ImpedanceControlled": true
+  },
+  "DesignRules": [
+    {
+      "Layers": "Outer",
+      "PadToPad": 0.075,
+      "PadToTrack": 0.075,
+      "TrackToTrack": 0.078,
+      "MinLineWidth": 0.08,
+      "TrackToRegion": 0.085,
+      "RegionToRegion": 0.085
+    },
+    {
+      "Layers": "Inner",
+      "PadToPad": 0.0,
+      "PadToTrack": 0.0,
+      "TrackToTrack": 0.078,
+      "MinLineWidth": 0.08,
+      "TrackToRegion": 0.09,
+      "RegionToRegion": 0.09
+    }
+  ],
+  "FilesAttributes": [
+    {
+      "Path": "RK3588_XC7K325T_CoreBoard-L1_TOP.gtl",
+      "FileFunction": "Copper,L1,Top",
+      "FilePolarity": "Positive"
+    },
+    {
+      "Path": "RK3588_XC7K325T_CoreBoard-L2_GND1.g1",
+      "FileFunction": "Copper,L2,Inr",
+      "FilePolarity": "Positive"
+    },
+    {
+      "Path": "RK3588_XC7K325T_CoreBoard-L3_SIG1_HS_PCIE.g2",
+      "FileFunction": "Copper,L3,Inr",
+      "FilePolarity": "Positive"
+    },
+    {
+      "Path": "RK3588_XC7K325T_CoreBoard-L4_GND2.g3",
+      "FileFunction": "Copper,L4,Inr",
+      "FilePolarity": "Positive"
+    },
+    {
+      "Path": "RK3588_XC7K325T_CoreBoard-L5_SIG2_DDR_DQ.g4",
+      "FileFunction": "Copper,L5,Inr",
+      "FilePolarity": "Positive"
+    },
+    {
+      "Path": "RK3588_XC7K325T_CoreBoard-L6_PWR1_MAIN.g5",
+      "FileFunction": "Copper,L6,Inr",
+      "FilePolarity": "Positive"
+    },
+    {
+      "Path": "RK3588_XC7K325T_CoreBoard-L7_PWR2_SPLIT.g6",
+      "FileFunction": "Copper,L7,Inr",
+      "FilePolarity": "Positive"
+    },
+    {
+      "Path": "RK3588_XC7K325T_CoreBoard-L8_SIG3_DDR_AC_RGMII.g7",
+      "FileFunction": "Copper,L8,Inr",
+      "FilePolarity": "Positive"
+    },
+    {
+      "Path": "RK3588_XC7K325T_CoreBoard-L9_GND3.g8",
+      "FileFunction": "Copper,L9,Inr",
+      "FilePolarity": "Positive"
+    },
+    {
+      "Path": "RK3588_XC7K325T_CoreBoard-L10_SIG4_GTX_12G5.g9",
+      "FileFunction": "Copper,L10,Inr",
+      "FilePolarity": "Positive"
+    },
+    {
+      "Path": "RK3588_XC7K325T_CoreBoard-L11_GND4.g10",
+      "FileFunction": "Copper,L11,Inr",
+      "FilePolarity": "Positive"
+    },
+    {
+      "Path": "RK3588_XC7K325T_CoreBoard-L12_BOT_BTB_DECAP.gbl",
+      "FileFunction": "Copper,L12,Bot",
+      "FilePolarity": "Positive"
+    },
+    {
+      "Path": "RK3588_XC7K325T_CoreBoard-F_Paste.gtp",
+      "FileFunction": "SolderPaste,Top",
+      "FilePolarity": "Positive"
+    },
+    {
+      "Path": "RK3588_XC7K325T_CoreBoard-B_Paste.gbp",
+      "FileFunction": "SolderPaste,Bot",
+      "FilePolarity": "Positive"
+    },
+    {
+      "Path": "RK3588_XC7K325T_CoreBoard-F_Silkscreen.gto",
+      "FileFunction": "Legend,Top",
+      "FilePolarity": "Positive"
+    },
+    {
+      "Path": "RK3588_XC7K325T_CoreBoard-B_Silkscreen.gbo",
+      "FileFunction": "Legend,Bot",
+      "FilePolarity": "Positive"
+    },
+    {
+      "Path": "RK3588_XC7K325T_CoreBoard-F_Mask.gts",
+      "FileFunction": "SolderMask,Top",
+      "FilePolarity": "Negative"
+    },
+    {
+      "Path": "RK3588_XC7K325T_CoreBoard-B_Mask.gbs",
+      "FileFunction": "SolderMask,Bot",
+      "FilePolarity": "Negative"
+    },
+    {
+      "Path": "RK3588_XC7K325T_CoreBoard-Edge_Cuts.gm1",
+      "FileFunction": "Profile",
+      "FilePolarity": "Positive"
+    }
+  ],
+  "MaterialStackup": [
+    {
+      "Type": "Legend",
+      "Name": "Top Silk Screen"
+    },
+    {
+      "Type": "SolderPaste",
+      "Name": "Top Solder Paste"
+    },
+    {
+      "Type": "SolderMask",
+      "Color": "Green",
+      "Thickness": 0.02,
+      "Name": "Top Solder Mask"
+    },
+    {
+      "Type": "Copper",
+      "Thickness": 0.035,
+      "Name": "L1_TOP"
+    },
+    {
+      "Type": "Dielectric",
+      "Thickness": 0.09,
+      "Material": "TU-872SLK",
+      "DielectricConstant": "3.85",
+      "LossTangent": "0.01",
+      "Name": "L1_TOP/L2_GND1",
+      "Notes": "Type: dielectric layer 1 (from L1_TOP to L2_GND1)"
+    },
+    {
+      "Type": "Copper",
+      "Thickness": 0.035,
+      "Name": "L2_GND1"
+    },
+    {
+      "Type": "Dielectric",
+      "Thickness": 0.13,
+      "Material": "TU-872SLK",
+      "DielectricConstant": "3.95",
+      "LossTangent": "0.01",
+      "Name": "L2_GND1/L3_SIG1_HS_PCIE",
+      "Notes": "Type: dielectric layer 2 (from L2_GND1 to L3_SIG1_HS_PCIE)"
+    },
+    {
+      "Type": "Copper",
+      "Thickness": 0.018,
+      "Name": "L3_SIG1_HS_PCIE"
+    },
+    {
+      "Type": "Dielectric",
+      "Thickness": 0.18,
+      "Material": "TU-872SLK",
+      "DielectricConstant": "3.9",
+      "LossTangent": "0.01",
+      "Name": "L3_SIG1_HS_PCIE/L4_GND2",
+      "Notes": "Type: dielectric layer 3 (from L3_SIG1_HS_PCIE to L4_GND2)"
+    },
+    {
+      "Type": "Copper",
+      "Thickness": 0.018,
+      "Name": "L4_GND2"
+    },
+    {
+      "Type": "Dielectric",
+      "Thickness": 0.13,
+      "Material": "TU-872SLK",
+      "DielectricConstant": "3.95",
+      "LossTangent": "0.01",
+      "Name": "L4_GND2/L5_SIG2_DDR_DQ",
+      "Notes": "Type: dielectric layer 4 (from L4_GND2 to L5_SIG2_DDR_DQ)"
+    },
+    {
+      "Type": "Copper",
+      "Thickness": 0.018,
+      "Name": "L5_SIG2_DDR_DQ"
+    },
+    {
+      "Type": "Dielectric",
+      "Thickness": 0.16,
+      "Material": "TU-872SLK",
+      "DielectricConstant": "3.9",
+      "LossTangent": "0.01",
+      "Name": "L5_SIG2_DDR_DQ/L6_PWR1_MAIN",
+      "Notes": "Type: dielectric layer 5 (from L5_SIG2_DDR_DQ to L6_PWR1_MAIN)"
+    },
+    {
+      "Type": "Copper",
+      "Thickness": 0.05,
+      "Name": "L6_PWR1_MAIN"
+    },
+    {
+      "Type": "Dielectric",
+      "Thickness": 0.25,
+      "Material": "TU-872SLK",
+      "DielectricConstant": "4",
+      "LossTangent": "0.01",
+      "Name": "L6_PWR1_MAIN/L7_PWR2_SPLIT",
+      "Notes": "Type: dielectric layer 6 (from L6_PWR1_MAIN to L7_PWR2_SPLIT)"
+    },
+    {
+      "Type": "Copper",
+      "Thickness": 0.035,
+      "Name": "L7_PWR2_SPLIT"
+    },
+    {
+      "Type": "Dielectric",
+      "Thickness": 0.16,
+      "Material": "TU-872SLK",
+      "DielectricConstant": "3.9",
+      "LossTangent": "0.01",
+      "Name": "L7_PWR2_SPLIT/L8_SIG3_DDR_AC_RGMII",
+      "Notes": "Type: dielectric layer 7 (from L7_PWR2_SPLIT to L8_SIG3_DDR_AC_RGMII)"
+    },
+    {
+      "Type": "Copper",
+      "Thickness": 0.018,
+      "Name": "L8_SIG3_DDR_AC_RGMII"
+    },
+    {
+      "Type": "Dielectric",
+      "Thickness": 0.13,
+      "Material": "TU-872SLK",
+      "DielectricConstant": "3.95",
+      "LossTangent": "0.01",
+      "Name": "L8_SIG3_DDR_AC_RGMII/L9_GND3",
+      "Notes": "Type: dielectric layer 8 (from L8_SIG3_DDR_AC_RGMII to L9_GND3)"
+    },
+    {
+      "Type": "Copper",
+      "Thickness": 0.018,
+      "Name": "L9_GND3"
+    },
+    {
+      "Type": "Dielectric",
+      "Thickness": 0.18,
+      "Material": "TU-872SLK",
+      "DielectricConstant": "3.9",
+      "LossTangent": "0.01",
+      "Name": "L9_GND3/L10_SIG4_GTX_12G5",
+      "Notes": "Type: dielectric layer 9 (from L9_GND3 to L10_SIG4_GTX_12G5)"
+    },
+    {
+      "Type": "Copper",
+      "Thickness": 0.018,
+      "Name": "L10_SIG4_GTX_12G5"
+    },
+    {
+      "Type": "Dielectric",
+      "Thickness": 0.13,
+      "Material": "TU-872SLK",
+      "DielectricConstant": "3.95",
+      "LossTangent": "0.01",
+      "Name": "L10_SIG4_GTX_12G5/L11_GND4",
+      "Notes": "Type: dielectric layer 10 (from L10_SIG4_GTX_12G5 to L11_GND4)"
+    },
+    {
+      "Type": "Copper",
+      "Thickness": 0.035,
+      "Name": "L11_GND4"
+    },
+    {
+      "Type": "Dielectric",
+      "Thickness": 0.09,
+      "Material": "TU-872SLK",
+      "DielectricConstant": "3.85",
+      "LossTangent": "0.01",
+      "Name": "L11_GND4/L12_BOT_BTB_DECAP",
+      "Notes": "Type: dielectric layer 11 (from L11_GND4 to L12_BOT_BTB_DECAP)"
+    },
+    {
+      "Type": "Copper",
+      "Thickness": 0.035,
+      "Name": "L12_BOT_BTB_DECAP"
+    },
+    {
+      "Type": "SolderMask",
+      "Color": "Green",
+      "Thickness": 0.02,
+      "Name": "Bottom Solder Mask"
+    },
+    {
+      "Type": "SolderPaste",
+      "Name": "Bottom Solder Paste"
+    },
+    {
+      "Type": "Legend",
+      "Name": "Bottom Silk Screen"
+    }
+  ]
+}
