@@ -709,7 +709,7 @@ def run_audit(pcb_path, run_drc=False):
         ref = fp.GetReference()
         models = list(fp.Models())
         if not models:
-            if not (ref.startswith("MH") or ref.startswith("TP") or (ref.startswith("H") and ref[1:].isdigit())):
+            if not (ref.startswith("MH") or ref.startswith("TP") or ref.startswith("FID") or (ref.startswith("H") and ref[1:].isdigit())):
                 missing_3d.append(ref)
         else:
             for m in models:
