@@ -1,5 +1,5 @@
 Drill report for RK3588_XC7K325T_CoreBoard.kicad_pcb
-Created on 2026-12-30T11:11:21
+Created on 2026-12-30T13:38:31
 
 Copper Layer Stackup:
     =============================================================
@@ -20,14 +20,14 @@ Copper Layer Stackup:
 Drill file 'RK3588_XC7K325T_CoreBoard-PTH.drl' contains
     plated through holes:
     =============================================================
-    T1  0.150mm  0.0059"  (5351 holes))
+    T1  0.150mm  0.0059"  (5348 holes))
     T2  0.200mm  0.0079"  (87 holes))
     T3  0.250mm  0.0098"  (2 holes))
     T4  0.300mm  0.0118"  (1 hole)
     T5  0.500mm  0.0197"  (32 holes))
     T6  3.200mm  0.1260"  (4 holes))
 
-    Total plated holes count 5477
+    Total plated holes count 5474
 
 
 Drill file 'RK3588_XC7K325T_CoreBoard-NPTH.drl' contains
