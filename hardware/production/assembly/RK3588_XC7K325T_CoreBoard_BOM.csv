@@ -648,7 +648,7 @@
 "U50","SN74AVC8T245PWR","Package_SO:TSSOP-24_4.4x7.8mm_P0.65mm","1",""
 "U51","PI6C557-05BLE","Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm","1",""
 "XO1","200.000MHz_LVDS","RK3588_K7_FP:Osc_SMD_5032_6Pin","1",""
-"Y1","24.000MHz_12pF","Crystal:Crystal_SMD_2520-4Pin_2.5x2.0mm","1",""
+"Y1","24.000MHz_12pF","Crystal:Crystal_SMD_2016-4Pin_2.0x1.6mm","1",""
 "Y2","25.000MHz","Crystal:Crystal_SMD_2520-4Pin_2.5x2.0mm","1",""
 "Y3","48.000MHz","Crystal:Crystal_SMD_2520-4Pin_2.5x2.0mm","1",""
 "Y4","12.000MHz","Crystal:Crystal_SMD_2520-4Pin_2.5x2.0mm","1",""

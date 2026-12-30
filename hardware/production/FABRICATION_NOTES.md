@@ -22,18 +22,18 @@
 
 | 层序 | KiCad 层名 | Gerber 文件 | 功能定义 | 铜皮占比 |
 | :---: | :--- | :--- | :--- | :---: |
-| L1 | `L1_TOP` | `*-L1_TOP.gtl` | 顶层器件、RK3588 / XC7K325T BGA、局部电源岛与铺地 | 58.5% |
+| L1 | `L1_TOP` | `*-L1_TOP.gtl` | 顶层器件、RK3588 / XC7K325T BGA、全高速主晶振（含 `Y1` `24.000 MHz` `2016`）、局部电源岛与铺地 | 58.5% |
 | L2 | `L2_GND1` | `*-L2_GND1.g1` | **完整参考地平面 1**（0 条非地走线穿越） | 91.2% |
 | L3 | `L3_SIG1_HS_PCIE` | `*-L3_SIG1_HS_PCIE.g2` | 高速信号层 1（PCIe Gen2 x4、时钟、LPDDR4X/DDR3L，双地夹心） | 15.9% |
 | L4 | `L4_GND2` | `*-L4_GND2.g3` | **完整参考地平面 2**（0 条非地走线穿越） | 91.2% |
 | L5 | `L5_SIG2_DDR_DQ` | `*-L5_SIG2_DDR_DQ.g4` | 信号层 2（DDR3L / LPDDR4X 数据组与中速互联） | 8.2% |
-| L6 | `L6_PWR1_MAIN` | `*-L6_PWR1_MAIN.g5` | 主电源分割层 1（`FPGA_VCCINT`, `VDD_GPU`, `VDD_CPU_BIG0`, `VDD_NPU`, `VIN_12V_SW`, `SYS_5V`, `FPGA_DDR3L`） | 75.1% |
+| L6 | `L6_PWR1_MAIN` | `*-L6_PWR1_MAIN.g5` | 主电源分割层 1（`FPGA_VCCINT`, `VDD_GPU`, `VDD_CPU_BIG0`, `VDD_NPU`, `VIN_12V_SW`, `SYS_5V`, `FPGA_DDR3L`） | 75.2% |
 | L7 | `L7_PWR2_SPLIT` | `*-L7_PWR2_SPLIT.g6` | 主电源分割层 2（`12V_MAIN`, `VDD_CPU_BIG1`, `VDD_CPU_LIT`, `VDD_LOG`, `MGTAVCC`, `MGTAVTT`, `FPGA_1V8`） | 72.8% |
 | L8 | `L8_SIG3_DDR_AC_RGMII` | `*-L8_SIG3_DDR_AC_RGMII.g7` | 信号层 3（DDR 地址控制、RGMII、BTB 高速 I/O） | 19.5% |
 | L9 | `L9_GND3` | `*-L9_GND3.g8` | **完整参考地平面 3**（0 条非地走线穿越） | 91.2% |
 | L10 | `L10_SIG4_GTX_12G5` | `*-L10_SIG4_GTX_12G5.g9` | **12× 12.5 Gbps GTX 专属信号层**（Quad 115/117/118，L9/L11 双地夹心，免背钻） | 17.7% |
 | L11 | `L11_GND4` | `*-L11_GND4.g10` | **完整参考地平面 4**（0 条非地走线穿越） | 91.2% |
-| L12 | `L12_BOT_BTB_DECAP` | `*-L12_BOT_BTB_DECAP.gbl` | 底层 BTB（`J1..J4` `QSH-090`）、BGA 底部 0201 去耦电容与铺地（BTB 周边限高 `<= 1.5 mm`） | 61.3% |
+| L12 | `L12_BOT_BTB_DECAP` | `*-L12_BOT_BTB_DECAP.gbl` | 底层 BTB（`J1..J4` `QSH-090`）、RTC（`U19` + `Y7` `32.768 kHz`）、BGA 底部去耦电容与铺地（BTB 周边限高 `<= 1.5 mm`） | 61.1% |
 
 ---
 
@@ -81,11 +81,12 @@
 
 ---
 
-## 6. 放行前质量门禁签核（9 轮循环审计 / 连续 5 轮零缺陷通过）
+## 6. 放行前质量门禁签核（含 Y1 主晶振迁至正面更新复核）
 
 - **原理图 ERC (`--severity-all`)**：`0` 违规
 - **PCB DRC (`--severity-all`)**：`0` 违规、`0` 未连接
 - **自定义几何/布线 QC (`audit_pcb_qc.py --drc`)**：`ALL PCB QC GATES PASSED (0 VIOLATIONS)`
+- **主晶振与时钟布局**：`Y1`（`24.000 MHz` RK3588 主晶振）已改为 `Crystal_SMD_2016-4Pin_2.0x1.6mm` 并置于正面 `L1_TOP (65.00, 35.40)`，下方 `L2_GND1` 参考面覆盖率 **100.0%（25/25）**；`Y7`（`32.768 kHz`）保留在背面 `U19`（`HYM8563S` RTC）旁，相邻地覆盖率 `96.0%`
 - **网表与 FPGA 管脚一致性**：`657/657` 原理图-PCB 一致（`0` 差异）；`173/173` Vivado XDC ↔ `U5` 一致（`0` 差异）
 - **高速差分端到端等长**：`85/85`（100%）通道对内长度差 `<= 0.054 mm`（`84/85 <= 0.050 mm`）
 - **大电流 PDN 实心平面连通**：`20/20 SOLID_OK`；`20/20` 电源 IC 接地/EPAD 热过孔全部达标

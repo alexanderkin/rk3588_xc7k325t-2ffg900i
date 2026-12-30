@@ -1,5 +1,5 @@
 Drill report for RK3588_XC7K325T_CoreBoard.kicad_pcb
-Created on 2026-12-30T00:53:01
+Created on 2026-12-30T10:23:51
 
 Copper Layer Stackup:
     =============================================================
